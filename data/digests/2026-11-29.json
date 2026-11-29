@@ -1,0 +1,243 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T05:34:30.003Z",
+ "wordCount": 509,
+ "readingMinutes": 3,
+ "overview": {
+  "text": "Today's developments span novel architectural concepts, practical tool releases, and broader societal questions about automation and trust. Discussions on Hacker News focus on dynamic application reprogramming in Clojure during runtime, real-world liability and eviction issues stemming from flawed landlord AI assistant guidance, foundational fears surrounding rapid AI advancement, and economic questions regarding consumer purchasing power in a heavily automated labor market. In the release and open-source ecosystem, new projects include the AtomicChat/Inkling-2-Mini-Uncensored-GGUF model, Vulkan-accelerated upscaling tools, and automated vertical video generation agents. Additionally, analysis highlights new plugin releases for datasette-charts, while deep evaluations assess recent model releases on GDPx, noting specific performance trade-offs across intelligence, cost, and software engineering capabilities for major architectures.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "4cd1d23279af403f",
+     "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+     "url": "https://github.com/RiccardoSottini/AffrescoUI",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50677861",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Explores live application reprogramming in Clojure by humans or AI while software actively runs.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-28T14:09:39.000Z",
+     "category": "news",
+     "score": 11.2
+    },
+    {
+     "id": "37881cc6652cee73",
+     "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+     "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50673521",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights critical real-world liabilities when landlord AI assistants provide incorrect rent delay instructions to tenants.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-28T01:32:56.000Z",
+     "category": "news",
+     "score": 10.57
+    },
+    {
+     "id": "117d78644729ba21",
+     "title": "I'm Scared of AI",
+     "url": "https://thesoapbox.email/archive/3",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50669561",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Captures growing industry and community anxiety regarding the broader trajectory of artificial intelligence capabilities.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T17:45:31.000Z",
+     "category": "news",
+     "score": 10.35
+    },
+    {
+     "id": "a2d076bc663efa7a",
+     "title": "If AI takes every job who will buy things?",
+     "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50679023",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Examines macroeconomic concerns about consumer demand and purchasing power if automation displaces human labor.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-28T16:09:11.000Z",
+     "category": "news",
+     "score": 10.3
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": []
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "d4687905ee9aa345",
+     "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 1,110 likes · 1,297,386 downloads",
+     "why": "Provides a new image-text-to-text model release with notable community downloads and like activity.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-20T20:42:23.000Z",
+     "category": "releases",
+     "score": 9.06
+    },
+    {
+     "id": "ca1feee6288773eb",
+     "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+     "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+     "sourceIds": [
+      "gh-trending-ml"
+     ],
+     "sourceNames": [
+      "GitHub new repos: machine-learning"
+     ],
+     "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks. · C++",
+     "why": "Offers a free Windows image upscaler and photo denoiser powered by Vulkan and ncnn neural networks.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T15:17:56.000Z",
+     "category": "releases",
+     "score": 7.37
+    },
+    {
+     "id": "4afe5cf687e211bd",
+     "title": "lumtekvn/lumreels",
+     "url": "https://github.com/lumtekvn/lumreels",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents. · Python",
+     "why": "Enables text-to-vertical-video generation using AI-coded scenes and multi-language voice integration for agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T17:34:40.000Z",
+     "category": "releases",
+     "score": 7.34
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "26a48ef67e2ddeb1",
+     "title": "datasette-charts-pie 0.1a0",
+     "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!",
+     "why": "Introduces new plugin architecture flexibility for extending chart types within the Datasette ecosystem.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-28T06:28:23.000Z",
+     "category": "blogs",
+     "score": 2.56,
+     "readMinutes": 1
+    },
+    {
+     "id": "9e4ae7f8dcf438b2",
+     "title": "datasette-charts 0.4a0",
+     "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet.",
+     "why": "Expands chart visualization hooks to allow external plugins to define custom chart types easily.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T23:57:17.000Z",
+     "category": "blogs",
+     "score": 2.26,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "fa1137363cb5a194",
+     "title": "Evaluating Recent Model Releases on GDPx",
+     "url": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+     "sourceIds": [
+      "semianalysis"
+     ],
+     "sourceNames": [
+      "SemiAnalysis"
+     ],
+     "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
+     "why": "Evaluates recent frontier model releases on GDPx, detailing specific strengths and software engineering weaknesses.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-26T00:05:35.000Z",
+     "category": "blogs",
+     "score": 1.57,
+     "readMinutes": 14
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "4cd1d23279af403f",
+  "37881cc6652cee73",
+  "117d78644729ba21",
+  "a2d076bc663efa7a",
+  "d4687905ee9aa345",
+  "ca1feee6288773eb",
+  "4afe5cf687e211bd",
+  "26a48ef67e2ddeb1",
+  "9e4ae7f8dcf438b2",
+  "fa1137363cb5a194"
+ ],
+ "deepReadId": "fa1137363cb5a194",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
