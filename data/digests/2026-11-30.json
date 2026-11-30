@@ -1,0 +1,279 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T06:07:20.690Z",
+ "wordCount": 665,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments showcase notable advancements across theoretical cryptanalysis, recursive self-improvement, world-action models, and specialized evaluation benchmarks. Anthropic has achieved a major breakthrough in theoretical cryptanalysis, pushing boundaries in security research. In model training and autonomy, BaseRSI introduces recursive self-improvement of a base vision-language model via training-free harness internalization, shifting capability into the model itself. Meanwhile, practical applications and foundational evaluations progress with EponaX offering recipes for training and deploying world-action models in the real world, and LongWM-Bench providing a rigorous new benchmark for persistent and navigable worlds over long-horizon interaction. Finally, domain-specific tooling expands through releases like MediaStormBench-CameraLog, LightDecision-1, and local inference packages.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "090d8ba26feb9723",
+     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50691466",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Anthropic's breakthrough in theoretical cryptanalysis opens critical new directions for security research and foundational model capabilities.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-29T19:54:02.000Z",
+     "category": "news",
+     "score": 13.35
+    },
+    {
+     "id": "arxiv:2611.24578",
+     "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+     "url": "https://arxiv.org/abs/2611.24578",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself.",
+     "why": "BaseRSI moves recursive self-improvement from prompts and tools directly into the base vision-language model.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-18T00:00:00.000Z",
+     "category": "research",
+     "score": 12.84
+    },
+    {
+     "id": "59e083d4ab06643a",
+     "title": "Claude and I found a dwarf planet candidate",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50693649",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Claude and human collaboration successfully identified a dwarf planet candidate, demonstrating novel scientific discovery workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-29T23:39:37.000Z",
+     "category": "news",
+     "score": 12.83
+    },
+    {
+     "id": "arxiv:2611.35081",
+     "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+     "url": "https://arxiv.org/abs/2611.35081",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget.",
+     "why": "EponaX provides concrete recipes for deploying world-action models under real-world vehicle computation budgets.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-25T00:00:00.000Z",
+     "category": "research",
+     "score": 12.78
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2611.36088",
+     "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+     "url": "https://arxiv.org/abs/2611.36088",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds.",
+     "why": "LongWM-Bench introduces target rollouts to evaluate whether interactive world models remain reliable during extended use.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-26T00:00:00.000Z",
+     "category": "research",
+     "score": 12.32
+    },
+    {
+     "id": "arxiv:2611.32172",
+     "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+     "url": "https://arxiv.org/abs/2611.32172",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work.",
+     "why": "MediaStormBench-CameraLog brings specialized multimodal evaluation to real-world film and television production tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-24T00:00:00.000Z",
+     "category": "research",
+     "score": 11.97
+    },
+    {
+     "id": "arxiv:2611.37375",
+     "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+     "url": "https://arxiv.org/abs/2611.37375",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions.",
+     "why": "LightDecision-1 offers an open-vocabulary probabilistic multimodal decision model for fast, scene-grounded visual agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T00:00:00.000Z",
+     "category": "research",
+     "score": 11.87
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "559a6559571f3e26",
+     "title": "mays69426/oobabooga-webui",
+     "url": "https://github.com/mays69426/oobabooga-webui",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4). · Python",
+     "why": "Provides a standalone local inference runner and portable WebUI workspace for Windows environments.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T03:35:52.000Z",
+     "category": "releases",
+     "score": 8.69
+    },
+    {
+     "id": "e13daa2ac72cb32b",
+     "title": "closure5573/facefusion-fp8",
+     "url": "https://github.com/closure5573/facefusion-fp8",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8). · Python",
+     "why": "Delivers a standalone Windows local CUDA inference runner and portable WebUI workspace implementation.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T03:33:24.000Z",
+     "category": "releases",
+     "score": 8.39
+    },
+    {
+     "id": "c34f7a3402252952",
+     "title": "lrahimi24/applio-fp8",
+     "url": "https://github.com/lrahimi24/applio-fp8",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Applio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.6). · Python",
+     "why": "Offers an updated standalone Windows local inference runner and portable WebUI workspace package.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T03:42:48.000Z",
+     "category": "releases",
+     "score": 8.33
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "e079ec726cf17149",
+     "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April.",
+     "why": "Simon Willison discusses the evolving landscape of software engineering and coding capabilities on Lenny's Podcast.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-29T23:58:09.000Z",
+     "category": "blogs",
+     "score": 3.55,
+     "readMinutes": 3
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "4d43692557b330ab",
+     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+     "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+     "sourceIds": [
+      "semianalysis"
+     ],
+     "sourceNames": [
+      "SemiAnalysis"
+     ],
+     "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
+     "why": "A deep dive into AWS Trainium3 inference and microarchitecture analyzing performance and total cost of ownership.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T15:54:59.000Z",
+     "category": "blogs",
+     "score": 2.11,
+     "readMinutes": 38
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "090d8ba26feb9723",
+  "arxiv:2611.24578",
+  "59e083d4ab06643a",
+  "arxiv:2611.35081",
+  "arxiv:2611.36088",
+  "arxiv:2611.32172",
+  "arxiv:2611.37375",
+  "559a6559571f3e26",
+  "e13daa2ac72cb32b",
+  "c34f7a3402252952",
+  "e079ec726cf17149",
+  "4d43692557b330ab"
+ ],
+ "deepReadId": "4d43692557b330ab",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
