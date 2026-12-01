@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T01:00:28.344Z",
+ "wordCount": 740,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments span AI safety proposals, open-source infrastructure, cryptographic research, and new model releases. OpenAI has proposed a starting point for shared AI safety standards to help ensure people remain in control as systems become more capable. In open-source software and infrastructure, Nvdriver has emerged as a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs, alongside significant community attention on a cryptanalytic result from Anthropic. In research, new papers address agent learning from single-feedback deployment experience and step-by-step visual claim verification for on-policy distillation. Additionally, open releases like black-forest-labs/flux-3-image-klein-comfy, facebook/sam-3d-body-dinov3, and higurashi-ai/Haru-4B provide new capabilities in image, 3D body, and audio processing. These updates collectively highlight ongoing efforts to secure infrastructure, advance small-scale agent self-improvement, establish safety guardrails, and expand multimodal model options for researchers and developers building practical applications across diverse domains.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "ed36a6f663ddfbb0",
+     "title": "People must remain in control of the future",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50704063",
+     "sourceIds": [
+      "openai",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+     "why": "Provides baseline industry standards to help ensure human control over increasingly capable artificial intelligence systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "category": "labs",
+     "score": 17.46,
+     "readMinutes": 1
+    },
+    {
+     "id": "7e71db0ab743dfa7",
+     "title": "Cryptanalytic result from Anthropic: paper title leaked",
+     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50701252",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "A major cryptanalytic research finding from Anthropic that drew heavy interest across the technical community.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T15:41:36.000Z",
+     "category": "news",
+     "score": 14.19
+    },
+    {
+     "id": "f9823cb7d478b63d",
+     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50698903",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Offers a clean-room open-source Rust Linux kernel driver specifically built for Nvidia GPUs.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T12:24:47.000Z",
+     "category": "news",
+     "score": 13.93
+    },
+    {
+     "id": "arxiv:2611.35765",
+     "title": "Agent Learning from Single-Feedback Deployment Experience",
+     "url": "https://arxiv.org/abs/2611.35765",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work.",
+     "why": "Explores how small self-hosted user assistants can continuously improve through single-feedback deployment experience.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-26T00:00:00.000Z",
+     "category": "research",
+     "score": 13.83
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2611.35321",
+     "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+     "url": "https://arxiv.org/abs/2611.35321",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student.",
+     "why": "Addresses how on-policy distillation transfers teacher visual errors to students during vision-language reasoning.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-25T00:00:00.000Z",
+     "category": "research",
+     "score": 11.76
+    },
+    {
+     "id": "arxiv:2611.37118",
+     "title": "HABI-12K: A Synthetic Indoor World Dataset",
+     "url": "https://arxiv.org/abs/2611.37118",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors.",
+     "why": "Introduces a large-scale synthetic dataset containing thousands of indoor scenes for scene-level three-dimensional learning.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T00:00:00.000Z",
+     "category": "research",
+     "score": 11.53
+    },
+    {
+     "id": "arxiv:2611.35051",
+     "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
+     "url": "https://arxiv.org/abs/2611.35051",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.LG"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.LG"
+     ],
+     "summary": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one model-based component of that rule.",
+     "why": "Measures answer-gate selection and held-out accuracy when expanding multimodal training data with generated counting tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-25T00:00:00.000Z",
+     "category": "research",
+     "score": 11.44
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "5a9bda72c1d1f834",
+     "title": "black-forest-labs/flux-3-image-klein-comfy",
+     "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-to-image · diffusion-single-file · 4,990 likes · 811,799 downloads",
+     "why": "A newly trending single-file diffusion model for image-to-image generation tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-10-14T12:00:13.000Z",
+     "category": "releases",
+     "score": 10.14
+    },
+    {
+     "id": "3c59ab5785012918",
+     "title": "facebook/sam-3d-body-dinov3",
+     "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "sam-3d-body · 2,385 likes · 23,083 downloads",
+     "why": "A trending model release focused on three-dimensional body processing workflows.",
+     "whySource": "llm",
+     "publishedAt": "2025-11-17T18:44:24.000Z",
+     "category": "releases",
+     "score": 9.61
+    },
+    {
+     "id": "5419a8b213cd4f4a",
+     "title": "higurashi-ai/Haru-4B",
+     "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "audio-to-audio · 1,270 likes · 12,732 downloads",
+     "why": "A new audio-to-audio model gaining traction among open-source machine learning practitioners.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-12T11:05:59.000Z",
+     "category": "releases",
+     "score": 9.16
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "e8ade8d5cf9c3da9",
+     "title": "Bringing climate risk into focus with GenFocal",
+     "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+     "sourceIds": [
+      "google-research"
+     ],
+     "sourceNames": [
+      "Google Research"
+     ],
+     "summary": "Climate & Sustainability",
+     "why": "Google Research introduces a new approach to bring climate risk into sharper focus.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T19:25:53.000Z",
+     "category": "labs",
+     "score": 5.39,
+     "readMinutes": 1
+    },
+    {
+     "id": "c342853d324ffd16",
+     "title": "Netomi unlocks the agentic web for the enterprise",
+     "url": "https://openai.com/business/customer-stories/netomi-2026",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+     "why": "Netomi utilizes frontier intelligence to unlock the agentic web for enterprise digital customer experiences.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T08:00:00.000Z",
+     "category": "labs",
+     "score": 5.05,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "1877b674252f3b94",
+     "title": "My recent talks on the state of post-training & open models",
+     "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+     "sourceIds": [
+      "interconnects"
+     ],
+     "sourceNames": [
+      "Interconnects"
+     ],
+     "summary": "Some things I’ve spent a lot of time on in the last few months.",
+     "why": "Analyzes the current state of post-training methodologies and open models based on recent expert talks.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T14:15:28.000Z",
+     "category": "blogs",
+     "score": 5.69,
+     "readMinutes": 5
+    },
+    {
+     "id": "6ecf876bf2b2e528",
+     "title": "Cybersecurity Monday: The COVID Moment Is Here",
+     "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+     "sourceIds": [
+      "semianalysis"
+     ],
+     "sourceNames": [
+      "SemiAnalysis"
+     ],
+     "summary": "Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Upgrades, and Implications",
+     "why": "Examines critical cybersecurity challenges including encryption cracking, rising vulnerabilities, and supply chain attacks.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T13:22:31.000Z",
+     "category": "blogs",
+     "score": 5.6,
+     "readMinutes": 38
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "382d3408aacf24ba",
+     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+     "sourceIds": [
+      "importai"
+     ],
+     "sourceNames": [
+      "Import AI"
+     ],
+     "summary": "What else reaches back in time besides AI?",
+     "why": "Explores autonomous electrical engineering, self-healing datacenters, and the intersection of AI with the scientific method.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T13:31:36.000Z",
+     "category": "blogs",
+     "score": 4.81,
+     "readMinutes": 17
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "ed36a6f663ddfbb0",
+  "7e71db0ab743dfa7",
+  "f9823cb7d478b63d",
+  "arxiv:2611.35765",
+  "arxiv:2611.35321",
+  "arxiv:2611.37118",
+  "arxiv:2611.35051",
+  "5a9bda72c1d1f834",
+  "3c59ab5785012918",
+  "5419a8b213cd4f4a",
+  "e8ade8d5cf9c3da9",
+  "c342853d324ffd16",
+  "1877b674252f3b94",
+  "6ecf876bf2b2e528",
+  "382d3408aacf24ba"
+ ],
+ "deepReadId": "382d3408aacf24ba",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
