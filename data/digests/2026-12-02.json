@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T01:10:56.692Z",
+ "wordCount": 687,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments span open-weights model releases, rigorous agent benchmarking, and evolving industry standards for infrastructure and evaluation. Amazon introduced Amazon-FMR/Ergo, a fast and cost-effective open-weights model gaining traction on Hugging Face and Hacker News. In agentic engineering, NL2Repo-Pro addresses multilingual production-scale library development by testing feature-by-feature capabilities, while research into compact MoE models reveals how coding harnesses impact repository task outcomes. Infrastructure economics also came under scrutiny through comparative analyses of Claude and GPT prompt caching costs, alongside discussions on operational reliability following platform suspension incidents. Finally, foundational discussions advanced as OpenAI proposed base model log-perplexity as a central measure of intelligence for frontier models, offering researchers a clearer metric for pretraining loss.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "dcd9c52ade1fb48b",
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50718402",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Provides researchers and founders with a fast, cost-effective open-weights model option for scalable deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T17:52:30.000Z",
+     "category": "news",
+     "score": 14.56
+    },
+    {
+     "id": "arxiv:2611.38050",
+     "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+     "url": "https://arxiv.org/abs/2611.38050",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements.",
+     "why": "Offers a rigorous framework for benchmarking multilingual production-scale library development feature by feature.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-25T00:00:00.000Z",
+     "category": "research",
+     "score": 13.33
+    },
+    {
+     "id": "f703f48cf0ebf82b",
+     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50717029",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights the operational cost implications of choosing between different provider prompt cache durations.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T16:27:59.000Z",
+     "category": "news",
+     "score": 12.96
+    },
+    {
+     "id": "90d01c48af2c3c62",
+     "title": "Anthropic suspended us in the busiest week of the year",
+     "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50716345",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Emphasizes the business risks and continuity challenges of relying heavily on single-vendor ecosystem APIs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T15:41:50.000Z",
+     "category": "news",
+     "score": 12.77
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2611.35456",
+     "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+     "url": "https://arxiv.org/abs/2611.35456",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision.",
+     "why": "Introduces adaptive-fidelity memory management to optimize streaming video vision-language model performance.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-26T00:00:00.000Z",
+     "category": "research",
+     "score": 12.73
+    },
+    {
+     "id": "arxiv:2611.38385",
+     "title": "What Compact MoE Models Reveal About Coding Harnesses",
+     "url": "https://arxiv.org/abs/2611.38385",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Why does the same compact model solve a repository issue in one coding harness but fail in another? Similar scores can conceal different solved issues for the same coding model.",
+     "why": "Exposes how different coding harnesses drastically affect compact model success on repository issues.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-28T00:00:00.000Z",
+     "category": "research",
+     "score": 11.42
+    },
+    {
+     "id": "arxiv:2611.37452",
+     "title": "When Does Temporal Grounding Help Video Reasoning?",
+     "url": "https://arxiv.org/abs/2611.37452",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question.",
+     "why": "Analyzes when temporally grounded reasoning effectively improves video question-answering accuracy.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-27T00:00:00.000Z",
+     "category": "research",
+     "score": 11.06
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "59a89b432895de11",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 792 likes · 206 downloads",
+     "why": "Adds a new image-text-to-text model option to the open transformer ecosystem.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-25T03:40:42.000Z",
+     "category": "releases",
+     "score": 8.82
+    },
+    {
+     "id": "c3885bfd56234a6b",
+     "title": "Amazon-FMR/Ergo",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · transformers · 660 likes · 41 downloads",
+     "why": "Releases a new text-generation transformer model for developer integration.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-23T19:59:25.000Z",
+     "category": "releases",
+     "score": 8.68
+    },
+    {
+     "id": "f100bf856ab76fa1",
+     "title": "sherwinvishesh/clara",
+     "url": "https://github.com/sherwinvishesh/clara",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. · TypeScript",
+     "why": "Integrates markdown project management boards directly into repositories for human-agent collaboration.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-26T23:46:06.000Z",
+     "category": "releases",
+     "score": 8.57
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "738ebf8532ddb2c9",
+     "title": "Anthropic education report how university students use claude",
+     "url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
+     "sourceIds": [
+      "anthropic"
+     ],
+     "sourceNames": [
+      "Anthropic"
+     ],
+     "summary": "",
+     "why": "Provides empirical insight into how university students adopt and utilize Claude in academic settings.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T13:27:44.421Z",
+     "category": "labs",
+     "score": 6.38
+    },
+    {
+     "id": "9f3535ece7e97d1c",
+     "title": "Anthropic public record",
+     "url": "https://www.anthropic.com/research/anthropic-public-record",
+     "sourceIds": [
+      "anthropic"
+     ],
+     "sourceNames": [
+      "Anthropic"
+     ],
+     "summary": "",
+     "why": "Maintains transparency regarding organizational developments and public records at Anthropic.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T13:25:00.777Z",
+     "category": "labs",
+     "score": 6.38
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "bd489b9249742c79",
+     "title": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
+     "url": "https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "In honor of Giving Tuesday, I’m going to hand this blog over to Balsa Research and my colleague Jennifer Chen for our 2026 update and fundraising letter, which I will reproduce in full here.",
+     "why": "Offers industry perspective on research funding and outlooks during Giving Tuesday updates.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T15:08:12.000Z",
+     "category": "blogs",
+     "score": 4.12,
+     "readMinutes": 18
+    },
+    {
+     "id": "3a1de30a38f6210c",
+     "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+     "url": "https://latent.space/p/canva/",
+     "sourceIds": [
+      "latentspace"
+     ],
+     "sourceNames": [
+      "Latent Space"
+     ],
+     "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+     "why": "Details production AI strategies, custom models, and evaluation frameworks used at Canva.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T15:00:00.000Z",
+     "category": "blogs",
+     "score": 2.59,
+     "readMinutes": 8
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "10e9695aac8fd2da",
+     "title": "OpenAI Shares Perplexity As Measure of Intelligence",
+     "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss.",
+     "why": "Proposes base model log-perplexity as a standardized measure of intelligence for frontier models.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T13:32:04.000Z",
+     "category": "blogs",
+     "score": 2.52,
+     "readMinutes": 32
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "dcd9c52ade1fb48b",
+  "arxiv:2611.38050",
+  "f703f48cf0ebf82b",
+  "90d01c48af2c3c62",
+  "arxiv:2611.35456",
+  "arxiv:2611.38385",
+  "arxiv:2611.37452",
+  "59a89b432895de11",
+  "c3885bfd56234a6b",
+  "f100bf856ab76fa1",
+  "738ebf8532ddb2c9",
+  "9f3535ece7e97d1c",
+  "bd489b9249742c79",
+  "3a1de30a38f6210c",
+  "10e9695aac8fd2da"
+ ],
+ "deepReadId": "10e9695aac8fd2da",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
