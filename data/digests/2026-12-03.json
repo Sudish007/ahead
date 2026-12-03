@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T06:13:21.443Z",
+ "wordCount": 765,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments span discussions on internal frontier models, post-quantum cryptography standards, and new open releases for vision and agent tools. Major tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing the U.S. call for faster adoption of NIST's post-quantum cryptography standards. Meanwhile, discussions highlighted the growing gap between internal and external AI systems, and new research introduced methods like MemRSI for self-improving memory agents and fwDiT for boosting diffusion transformers. In open-source releases, facebook/sam3 and the pure-Rust headless Blender rewrite wrong-nebula/forma emerged for AI agents, alongside new analysis on frontier intelligence demand and organizational AI adoption.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "89948834ef1a07fa",
+     "title": "Anthropic & OpenAI should release their secret internal models",
+     "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
+     "sourceIds": [
+      "pod-dwarkesh",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Dwarkesh Podcast",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only…",
+     "why": "Explores the growing capability gap between internal AI systems and publicly available models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T19:23:03.000Z",
+     "category": "media",
+     "score": 18.08,
+     "readMinutes": 1
+    },
+    {
+     "id": "5bd1befd09e03063",
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50740554",
+     "sourceIds": [
+      "openai",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+     "why": "Major tech companies back the U.S. call for faster post-quantum cryptography adoption.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T08:00:00.000Z",
+     "category": "labs",
+     "score": 17.87,
+     "readMinutes": 1
+    },
+    {
+     "id": "4c2c7dfad467dffb",
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50740295",
+     "sourceIds": [
+      "anthropic",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "Hacker News"
+     ],
+     "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+     "why": "Outlines Anthropic's mission to build reliable, interpretable, and steerable AI systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "category": "labs",
+     "score": 15.95
+    },
+    {
+     "id": "arxiv:2611.36706",
+     "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+     "url": "https://arxiv.org/abs/2611.36706",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies.",
+     "why": "Introduces reinforcement learning policies for self-improving memory management in personalized agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-26T00:00:00.000Z",
+     "category": "research",
+     "score": 15.56
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.02632",
+     "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+     "url": "https://arxiv.org/abs/2612.02632",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own drawbacks.",
+     "why": "Boosts diffusion transformers with cross-step feature forwarding to improve visual generation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T00:00:00.000Z",
+     "category": "research",
+     "score": 13.4
+    },
+    {
+     "id": "arxiv:2612.03471",
+     "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+     "url": "https://arxiv.org/abs/2612.03471",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Video generators can render a convincing bouncing ball, but its motion rarely follows the prompt. Recent agents simulate the motion first and have a generator render it, but none checks the delivered video against its simulation, and the generator can drift from it.",
+     "why": "Presents a video generation agent that simulates motion before rendering and measures physics.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "category": "research",
+     "score": 12.81
+    },
+    {
+     "id": "arxiv:2612.02942",
+     "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+     "url": "https://arxiv.org/abs/2612.02942",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Playable generative worlds must preserve the appearance of previously rendered surfaces across long-horizon revisits during real-time exploration -- a capability we call interactive appearance persistence.",
+     "why": "Enables interactive appearance persistence for playable generative worlds during real-time exploration.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "category": "research",
+     "score": 12.81
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "f2bc736c0ee71119",
+     "title": "facebook/sam3",
+     "url": "https://huggingface.co/facebook/sam3",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "mask-generation · transformers · 7,619 likes · 1,637,839 downloads",
+     "why": "New mask-generation model release trending on Hugging Face.",
+     "whySource": "llm",
+     "publishedAt": "2025-11-07T05:17:48.000Z",
+     "category": "releases",
+     "score": 10.45
+    },
+    {
+     "id": "e47cdef8cdf9b251",
+     "title": "wrong-nebula/forma",
+     "url": "https://github.com/wrong-nebula/forma",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust",
+     "why": "A pure-Rust rewrite of headless Blender built for AI agents and -dimensional modeling.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T18:09:07.000Z",
+     "category": "releases",
+     "score": 9.39
+    },
+    {
+     "id": "c4766e997cf55369",
+     "title": "llamaindex/OCRia-nano-1",
+     "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-to-text · liteparse · 434 likes · 20,043 downloads",
+     "why": "New image-to-text liteparse model release on Hugging Face.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-03T21:44:40.000Z",
+     "category": "releases",
+     "score": 8.38
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "cb268dfcb2ffdabc",
+     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+     "url": "https://openai.com/business/customer-stories/leave-a-nest",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+     "why": "Examines practical executive use cases for AI assistants in corporate IT workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T20:00:00.000Z",
+     "category": "labs",
+     "score": 5.75,
+     "readMinutes": 1
+    },
+    {
+     "id": "b29cd02dde08de01",
+     "title": "The demand for frontier intelligence",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+     "why": "Analyzes how business utilization of frontier reasoning models is currently growing across roles.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T20:00:00.000Z",
+     "category": "labs",
+     "score": 5.75,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "c59d5cc9e835842c",
+     "title": "On Dario’s Second Pacing the Frontier Essay",
+     "url": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "What does it mean to pace the frontier? What concrete steps must be taken?",
+     "why": "Analyzes concrete steps required for pacing the artificial intelligence frontier.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T20:18:08.000Z",
+     "category": "blogs",
+     "score": 4.13,
+     "readMinutes": 24
+    },
+    {
+     "id": "2f13771013b3b2cb",
+     "title": "Quoting Matthew Prince",
+     "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Do not ignore this. Do not underestimate it.",
+     "why": "Highlights critical industry commentary that should not be underestimated or ignored.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T05:06:41.000Z",
+     "category": "blogs",
+     "score": 3.92,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "c014002de8536804",
+     "title": "The Organizational AI Gap",
+     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+     "sourceIds": [
+      "oneusefulthing"
+     ],
+     "sourceNames": [
+      "One Useful Thing"
+     ],
+     "summary": "Single-player AIs in a multiplayer world",
+     "why": "Examines the challenges of deploying single-player artificial intelligence within multiplayer organizational environments.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-30T22:03:20.000Z",
+     "category": "blogs",
+     "score": 1.36,
+     "readMinutes": 20
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "89948834ef1a07fa",
+  "5bd1befd09e03063",
+  "4c2c7dfad467dffb",
+  "arxiv:2611.36706",
+  "arxiv:2612.02632",
+  "arxiv:2612.03471",
+  "arxiv:2612.02942",
+  "f2bc736c0ee71119",
+  "e47cdef8cdf9b251",
+  "c4766e997cf55369",
+  "cb268dfcb2ffdabc",
+  "b29cd02dde08de01",
+  "c59d5cc9e835842c",
+  "2f13771013b3b2cb",
+  "c014002de8536804"
+ ],
+ "deepReadId": "c014002de8536804",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
