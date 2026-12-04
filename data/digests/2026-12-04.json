@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T07:30:42.703Z",
- "wordCount": 795,
+ "generatedAt": "2026-12-04T20:18:19.944Z",
+ "wordCount": 695,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's key developments highlight significant progress in model efficiency, agent architectures, and specialized hardware. The release of Qwen4-35B-A3B and its unsloth quantization offers new capabilities in image-text-to-text tasks, while architectural innovations like the Recurloop Transformer push efficiency limits at fixed parameter counts. In agent research, DR Tulu 2 addresses the challenge of scaling simulated environments for deep research, and PixelProof introduces visual question generation via forward-inverse agreement. Meanwhile, industry labs continue to expand application boundaries, with Mistral introducing Mistral Crash Dynamics for predicting vehicle crash trajectories, Intuit and OpenAI partnering on NightFalcon for workflow security, and Amazon advancing low-latency silicon at AWS Re:Invent with Trainium3SR and Trainium4. Together, these releases and research directions demonstrate a continuous focus on optimizing performance, reducing computational bottlenecks, and deploying specialized models across diverse domains.",
+  "text": "Today's key developments span new model releases, hardware expansions, and agent efficiency research. In model releases, Qwen4-35B-A3B, Qwen/Qwen3.8-27B, Lightricks/LTX-2.5, and openbmb/MiniCPM5-15B-A2.5B arrive as significant image-text-to-text, image-to-video, and text-generation updates. In lab and systems updates, Mistral AI introduced Mistral Crash Dynamics, also known as Crashtral, to predict full-vehicle crash trajectories rapidly with millimeter-scale accuracy, while Amazon expanded its hardware offerings with Trainium3SR, Trainium4, Graviton5, and Annapurna Silicon. Meanwhile, research papers like the Recurloop Transformer and DR Tulu 2 tackle efficiency through superposition across depth and tokens, and scaling simulated environments for deep research agents.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,11 +29,31 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 2,008 likes · 12 downloads",
-     "why": "This image-text-to-text model release provides researchers with new baseline capabilities for multimodal tasks.",
+     "why": "Offers a new image-text-to-text transformer model gaining traction among developers.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T02:45:46.000Z",
      "category": "releases",
-     "score": 23.72
+     "score": 23.74
+    },
+    {
+     "id": "6e69e73d94364069",
+     "title": "Measuring model capabilities for pacing the frontier",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50765700",
+     "sourceIds": [
+      "anthropic",
+      "hn-front"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "HN front page"
+     ],
+     "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+     "why": "Provides insight into Anthropic's pretraining loss curve and frontier AI pacing strategies.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "labs",
+     "score": 15.11
     },
     {
      "id": "arxiv:2612.03907",
@@ -48,12 +68,38 @@
       "arXiv cs.CL"
      ],
      "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes.",
-     "why": "This architecture pushes efficiency limits at a fixed parameter count across different data regimes.",
+     "why": "Explores pushing model efficiency via superposition across depth and tokens at fixed parameter counts.",
      "whySource": "llm",
      "publishedAt": "2026-12-02T00:00:00.000Z",
      "category": "research",
-     "score": 16.38
+     "score": 14.87
     },
+    {
+     "id": "98356b0beb3c783e",
+     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+     "url": "https://an.dywa.ng/ecc.html",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Sparks community discussion regarding potential cryptographic attacks rediscovered by artificial intelligence.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T16:00:11.000Z",
+     "category": "news",
+     "score": 14.25
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.02821",
      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
@@ -67,11 +113,11 @@
       "arXiv cs.CL"
      ],
      "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.",
-     "why": "This approach scales simulated environments to overcome the high cost of live web search rollouts.",
+     "why": "Addresses the high cost and difficulty of scaling reinforcement learning for deep research agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-01T00:00:00.000Z",
      "category": "research",
-     "score": 15.01
+     "score": 13.5
     },
     {
      "id": "arxiv:2612.04657",
@@ -86,22 +132,16 @@
       "arXiv cs.CV"
      ],
      "summary": "From pre-training on human-written tokens to reinforcement learning on verifiable rewards (RLVR), obtaining cheaply verifiable data is the fuel for current large language models.",
-     "why": "This method generates cheap verifiable visual question data for reinforcement learning on verifiable rewards.",
+     "why": "Examines visual question generation through forward-inverse agreement for verifiable reward data.",
      "whySource": "llm",
      "publishedAt": "2026-12-02T00:00:00.000Z",
      "category": "research",
-     "score": 14.21
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
+     "score": 12.96
+    },
     {
-     "id": "arxiv:2612.04946",
-     "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
-     "url": "https://arxiv.org/abs/2612.04946",
+     "id": "arxiv:2612.04874",
+     "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+     "url": "https://arxiv.org/abs/2612.04874",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.AI"
@@ -110,46 +150,12 @@
       "HF Daily Papers",
       "arXiv cs.AI"
      ],
-     "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation.",
-     "why": "This world model predicts product-level changes rather than immediate observations to aid coding agents.",
+     "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion.",
+     "why": "Enables studying reward hacking efficiently using academic compute for terminal post-training.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T00:00:00.000Z",
      "category": "research",
-     "score": 13.62
-    },
-    {
-     "id": "arxiv:2611.41659",
-     "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-     "url": "https://arxiv.org/abs/2611.41659",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption.",
-     "why": "This work evaluates visual grounding efficiency relative to humans for practical GUI agent adoption.",
-     "whySource": "llm",
-     "publishedAt": "2026-11-30T00:00:00.000Z",
-     "category": "research",
-     "score": 12.88
-    },
-    {
-     "id": "arxiv:2612.05086",
-     "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-     "url": "https://arxiv.org/abs/2612.05086",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it.",
-     "why": "This agentic simulation framework models complex real city scenarios from the ground to the sky.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 12.81
+     "score": 12.54
     }
    ]
   },
@@ -158,55 +164,55 @@
    "title": "Releases & tools",
    "entries": [
     {
-     "id": "fb828fc93bb9d0c8",
-     "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "id": "ca26bca182f697df",
+     "title": "Qwen/Qwen3.8-27B",
+     "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "text-generation · llama.cpp · 1,183 likes · 962,541 downloads",
-     "why": "This quantized model release enables efficient local deployment for text generation workflows.",
+     "summary": "image-text-to-text · transformers · 20,989 likes · 4,634,656 downloads",
+     "why": "Delivers a heavily downloaded and liked image-text-to-text transformer model release.",
      "whySource": "llm",
-     "publishedAt": "2026-11-24T16:32:20.000Z",
+     "publishedAt": "2026-08-05T08:22:59.000Z",
      "category": "releases",
-     "score": 9.1
+     "score": 11.18
     },
     {
-     "id": "1ceec18528e49475",
-     "title": "unsloth/Qwen4-35B-A3B-GGUF",
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "id": "92c1824269f45469",
+     "title": "Lightricks/LTX-2.5",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "image-text-to-text · 570 likes · 0 downloads",
-     "why": "This GGUF format variant makes the Qwen model accessible for optimized local execution environments.",
+     "summary": "image-to-video · diffusion-single-file · 14,135 likes · 3,030,400 downloads",
+     "why": "Introduces a trending single-file diffusion model for image-to-video generation tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T04:11:31.000Z",
+     "publishedAt": "2026-07-23T07:55:24.000Z",
      "category": "releases",
-     "score": 8.58
+     "score": 10.89
     },
     {
-     "id": "dbbfa2bd4a90e4b8",
-     "title": "LumineResearch/Lumine2",
-     "url": "https://huggingface.co/LumineResearch/Lumine2",
+     "id": "8eb5062b143a8a3b",
+     "title": "openbmb/MiniCPM5-15B-A2.5B",
+     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "image-text-to-text · 307 likes · 1,208 downloads",
-     "why": "This image-text-to-text model provides additional options for multimodal community deployments and experiments.",
+     "summary": "text-generation · transformers · 653 likes · 15 downloads",
+     "why": "Expands text-generation transformer options with a new openbmb release.",
      "whySource": "llm",
-     "publishedAt": "2026-12-02T00:04:35.000Z",
+     "publishedAt": "2026-11-18T12:49:58.000Z",
      "category": "releases",
-     "score": 8.13
+     "score": 8.68
     }
    ]
   },
@@ -228,29 +234,29 @@
       "Hacker News"
      ],
      "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
-     "why": "This system predicts full-vehicle crash trajectories rapidly with high spatial precision.",
+     "why": "Predicts full-vehicle crash trajectories rapidly with millimeter-scale accuracy.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T12:00:09.000Z",
      "category": "labs",
-     "score": 14.2,
+     "score": 13.26,
      "readMinutes": 1
     },
     {
-     "id": "4cb875fa8c036c79",
-     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-     "url": "https://openai.com/business/customer-stories/intuit",
+     "id": "7dd96501f27b5a89",
+     "title": "Expanding AI access for California’s public servants",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
      "sourceIds": [
       "openai"
      ],
      "sourceNames": [
       "OpenAI"
      ],
-     "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-     "why": "This collaboration combines business context with cyber capabilities to secure complex automated workflows.",
+     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+     "why": "Provides eligible California agencies with discounted access to enterprise AI tools.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T14:00:00.000Z",
+     "publishedAt": "2026-12-04T16:00:00.000Z",
      "category": "labs",
-     "score": 5,
+     "score": 6.44,
      "readMinutes": 1
     }
    ]
@@ -270,30 +276,30 @@
       "SemiAnalysis"
      ],
      "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
-     "why": "This hardware wrap details new low latency silicon and infrastructure announcements from AWS Re:Invent.",
+     "why": "Details new custom silicon releases including Trainium and Graviton processors.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T04:01:50.000Z",
      "category": "blogs",
-     "score": 6.55,
+     "score": 5.12,
      "readMinutes": 36
     },
     {
-     "id": "44fdf71423a37588",
-     "title": "AI #197: Beware the Handover",
-     "url": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+     "id": "014b21c5b90843e0",
+     "title": "Being Against Handoverism",
+     "url": "https://thezvi.substack.com/p/being-against-handoverism",
      "sourceIds": [
       "zvi"
      ],
      "sourceNames": [
       "Don't Worry About the Vase"
      ],
-     "summary": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
-     "why": "This analysis discusses industry updates and operational challenges following a return from vacation.",
+     "summary": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to ‘our AIs take over the world, except, you know, for the right reasons, and it’s good’?",
+     "why": "Examines the philosophical and functional implications of AI lab takeover strategies.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T15:29:32.000Z",
+     "publishedAt": "2026-12-04T13:41:06.000Z",
      "category": "blogs",
-     "score": 3.67,
-     "readMinutes": 112
+     "score": 4.4,
+     "readMinutes": 44
     }
    ]
   },
@@ -302,44 +308,44 @@
    "title": "One deep read",
    "entries": [
     {
-     "id": "4c4e326866d1de51",
-     "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-     "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+     "id": "63d37159a6e2b89b",
+     "title": "My AGI safety research: 2026 review, ’27 plans",
+     "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
      "sourceIds": [
       "alignmentforum"
      ],
      "sourceNames": [
       "Alignment Forum"
      ],
-     "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics.",
-     "why": "This post explores a science of reinforcement learning dynamics using trait selection decomposition.",
+     "summary": "Previous: 2025, 2024, 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” –attributed to DL Moody JASON: “We can get mythical animals?",
+     "why": "Reviews alignment research progress and outlines upcoming safety plans.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T16:57:23.000Z",
+     "publishedAt": "2026-12-04T15:11:24.000Z",
      "category": "blogs",
-     "score": 3.02,
-     "readMinutes": 227
+     "score": 3.62,
+     "readMinutes": 23
     }
    ]
   }
  ],
  "itemIds": [
   "479aad624a0c9377",
+  "6e69e73d94364069",
   "arxiv:2612.03907",
+  "98356b0beb3c783e",
   "arxiv:2612.02821",
   "arxiv:2612.04657",
-  "arxiv:2612.04946",
-  "arxiv:2611.41659",
-  "arxiv:2612.05086",
-  "fb828fc93bb9d0c8",
-  "1ceec18528e49475",
-  "dbbfa2bd4a90e4b8",
+  "arxiv:2612.04874",
+  "ca26bca182f697df",
+  "92c1824269f45469",
+  "8eb5062b143a8a3b",
   "1ccb733e36ad74d3",
-  "4cb875fa8c036c79",
+  "7dd96501f27b5a89",
   "7a02f286fd5c6986",
-  "44fdf71423a37588",
-  "4c4e326866d1de51"
+  "014b21c5b90843e0",
+  "63d37159a6e2b89b"
  ],
- "deepReadId": "4c4e326866d1de51",
+ "deepReadId": "63d37159a6e2b89b",
  "llm": {
   "enabled": true,
   "ok": true
