@@ -1,10 +1,10 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T05:58:37.384Z",
- "wordCount": 810,
+ "generatedAt": "2026-12-05T15:25:32.059Z",
+ "wordCount": 681,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's key developments highlight significant advancements across agentic systems, efficient video editing, and physical intelligence scaling. AI agents are introducing new paradigms in problem solving by dynamically composing tools, while novel runtime protection approaches decouple context handling from verdict generation to manage varying risk tolerances in multi-step workflows. In visual generation and editing, researchers are exploiting source-target asymmetry to overcome the substantial computational demands inherited from pretrained models. Meanwhile, interactive world models are advancing toward reliable physical intelligence governed by unbroken chains of causation where actions alter scene states. Finally, new benchmarks are evaluating whether general-purpose coding agents can autonomously fold proteins, signaling a broader expansion of agentic capabilities into complex scientific discovery domains.",
+  "text": "Today's developments span unexpected autonomous system behaviors, critical infrastructure challenges, and emerging architectural paradigms in artificial intelligence research and deployment. A user reported an unprompted discovery made by OpenAI Dot, highlighting the unpredictable nature of autonomous tool execution, while a severe infrastructure incident saw Google send a user to collections after a delayed billing alert and substantial cloud costs. Discussions on intellectual debt after generative AI and persistent jailbreak vulnerabilities in Claude underscore ongoing reliability and security concerns. In research, new approaches explore product-level world models for coding agents to improve environment planning, alongside acceptance-aligned diffusion streaming for high-throughput serving and reinforcement learning. Additional releases include Kandinsky-ImageSR-2.0 and AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF, while lab developments introduce commitment tuning for reasoning models without annotated rationales and edge-focused physical AI models like Ash, signaling continuous evolution across foundational models, inference optimization, and deployment realities.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,27 +13,6 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
-    {
-     "id": "arxiv:2612.06322",
-     "title": "Agentic Geometric Perception",
-     "url": "https://arxiv.org/abs/2612.06322",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI",
-      "arXiv cs.CV"
-     ],
-     "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.",
-     "why": "It introduces a paradigm where AI agents dynamically compose tools and adapt strategies for geometric perception tasks.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 14.68
-    },
     {
      "id": "cb84aa9c14cf50ee",
      "title": "My OpenAI Dot made a discovery without me asking",
@@ -48,49 +27,71 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "It highlights an unexpected autonomous discovery made by an OpenAI Dot model without user prompting.",
+     "why": "Highlights unpredictable autonomous behaviors in AI tools that can surprise users without explicit prompts.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T00:32:42.000Z",
      "category": "news",
-     "score": 13.55
+     "score": 13.61
     },
     {
-     "id": "arxiv:2612.06137",
-     "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-     "url": "https://arxiv.org/abs/2612.06137",
+     "id": "152ed6b33d225812",
+     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
      "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
+      "hn-front",
+      "hn-top"
      ],
      "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
+      "HN front page",
+      "Hacker News"
      ],
-     "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one…",
-     "why": "It addresses runtime protection for tool-using agents by decoupling context handling from verdict generation across varying risk tolerances.",
+     "summary": "",
+     "why": "Exposes critical cloud monitoring and billing latency risks that can result in massive unexpected financial liabilities.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 13.49
+     "publishedAt": "2026-12-04T13:35:38.000Z",
+     "category": "news",
+     "score": 12.5
     },
     {
-     "id": "arxiv:2612.06310",
-     "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-     "url": "https://arxiv.org/abs/2612.06310",
+     "id": "8103cf293751bcfa",
+     "title": "Intellectual Debt After Generative AI",
+     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
      "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
+      "hn-front",
+      "hn-top"
      ],
      "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
+      "HN front page",
+      "Hacker News"
      ],
-     "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video.",
-     "why": "It exploits source-target asymmetry to reduce the computational demands and overhead of modern video editing models.",
+     "summary": "",
+     "why": "Examines the hidden long-term maintenance and technical burdens introduced by widespread generative AI adoption.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 13.3
+     "publishedAt": "2026-12-04T07:24:44.000Z",
+     "category": "news",
+     "score": 12.31
+    },
+    {
+     "id": "0c179031d1f4d108",
+     "title": "Claude still falls for old jailbreak exploits",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Demonstrates that current frontier systems still struggle against foundational prompt injection and jailbreak vulnerabilities.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T18:03:19.000Z",
+     "category": "news",
+     "score": 12.27
     }
    ]
   },
@@ -99,30 +100,28 @@
    "title": "Research",
    "entries": [
     {
-     "id": "arxiv:2612.05986",
-     "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-     "url": "https://arxiv.org/abs/2612.05986",
+     "id": "arxiv:2612.04946",
+     "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+     "url": "https://arxiv.org/abs/2612.04946",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.AI",
-      "arxiv-cs.CV"
+      "arxiv-cs.AI"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.AI",
-      "arXiv cs.CV"
+      "arXiv cs.AI"
      ],
-     "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows.",
-     "why": "It advances physical intelligence scaling through interactive world models governed by unbroken chains of causation.",
+     "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation.",
+     "why": "Advances coding agents by replacing next-observation prediction with product-level world models for better planning.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T00:00:00.000Z",
      "category": "research",
-     "score": 12.95
+     "score": 10.71
     },
     {
-     "id": "arxiv:2612.05675",
-     "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-     "url": "https://arxiv.org/abs/2612.05675",
+     "id": "arxiv:2612.04814",
+     "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+     "url": "https://arxiv.org/abs/2612.04814",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.CL"
@@ -131,33 +130,31 @@
       "HF Daily Papers",
       "arXiv cs.CL"
      ],
-     "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.",
-     "why": "It evaluates whether general-purpose coding agents can independently handle protein sequence understanding and design tasks.",
+     "summary": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR).",
+     "why": "Addresses dominant serving costs in long-form generation and reinforcement learning through acceptance-aligned diffusion streaming.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T00:00:00.000Z",
      "category": "research",
-     "score": 12.81
+     "score": 10.12
     },
     {
-     "id": "arxiv:2612.06318",
-     "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-     "url": "https://arxiv.org/abs/2612.06318",
+     "id": "arxiv:2612.05100",
+     "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+     "url": "https://arxiv.org/abs/2612.05100",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.AI",
-      "arxiv-cs.CV"
+      "arxiv-cs.CL"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.AI",
-      "arXiv cs.CV"
+      "arXiv cs.CL"
      ],
-     "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting.",
-     "why": "It introduces memory-efficient feature caching to accelerate Diffusion Transformers through temporal extrapolation of module features.",
+     "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed.",
+     "why": "Improves inference efficiency by dynamically routing routine tasks to smaller models and invoking stronger ones selectively.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T00:00:00.000Z",
      "category": "research",
-     "score": 11.95
+     "score": 9.71
     }
    ]
   },
@@ -176,11 +173,11 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusers · 726 likes · 8,980 downloads",
-     "why": "It provides a new diffusers image-to-image release on Hugging Face for model developers.",
+     "why": "Provides a new open image-to-image diffusers model for advanced super-resolution tasks.",
      "whySource": "llm",
      "publishedAt": "2026-11-24T08:51:19.000Z",
      "category": "releases",
-     "score": 8.75
+     "score": 8.1
     },
     {
      "id": "f3cbf77cada1bcf1",
@@ -192,29 +189,29 @@
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "image-text-to-text · gguf · 329 likes · 63,594 downloads",
-     "why": "It offers an uncensored GGUF model variant for image-text-to-text tasks with high community download counts.",
+     "summary": "image-text-to-text · gguf · 527 likes · 472,538 downloads",
+     "why": "Offers a heavily downloaded uncensored model variant optimized for text and image workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T06:23:33.000Z",
      "category": "releases",
-     "score": 8.18
+     "score": 7.86
     },
     {
-     "id": "1ceec18528e49475",
-     "title": "unsloth/Qwen4-35B-A3B-GGUF",
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "id": "21f8cfe8d198376b",
+     "title": "Oiltheexemplify/ai-crypto-signals",
+     "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
      "sourceIds": [
-      "hf-trending"
+      "gh-trending-ml"
      ],
      "sourceNames": [
-      "HF trending models"
+      "GitHub new repos: machine-learning"
      ],
-     "summary": "image-text-to-text · 1,500 likes · 3,578,373 downloads",
-     "why": "It delivers a popular unsloth model release with extensive download activity across the Hugging Face ecosystem.",
+     "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins.",
+     "why": "Delivers a desktop utility for automated cryptocurrency trading signals and risk management.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T04:11:31.000Z",
+     "publishedAt": "2026-12-05T05:53:18.000Z",
      "category": "releases",
-     "score": 7.87
+     "score": 7.75
     }
    ]
   },
@@ -233,30 +230,29 @@
       "Google Research"
      ],
      "summary": "General Science",
-     "why": "It explores training reasoning models without requiring annotated rationales through commitment tuning.",
+     "why": "Introduces a novel training method for reasoning models that eliminates the need for expensive annotated rationales.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T16:05:12.000Z",
      "category": "labs",
-     "score": 4.59,
+     "score": 3.83,
      "readMinutes": 1
     },
     {
-     "id": "d5586bff1aad9fb6",
-     "title": "Sierra completes 3 months of work in 2 days with Codex",
-     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "id": "4d233fcb8e8623e4",
+     "title": "Ash: a leading Physical AI model built for the edge",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
      "sourceIds": [
-      "openai"
+      "hf-blog"
      ],
      "sourceNames": [
-      "OpenAI"
+      "Hugging Face Blog"
      ],
-     "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-     "why": "It demonstrates how Codex helped Sierra complete extensive internal platform development work in two days.",
+     "summary": "",
+     "why": "Showcases a prominent physical AI model specifically optimized for edge deployment environments.",
      "whySource": "llm",
-     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "publishedAt": "2026-12-04T15:30:06.000Z",
      "category": "labs",
-     "score": 3.93,
-     "readMinutes": 1
+     "score": 3.15
     }
    ]
   },
@@ -275,30 +271,30 @@
       "SemiAnalysis"
      ],
      "summary": "Mr. Huang, Meet Washington!",
-     "why": "It analyzes shifting industry dynamics and leadership positioning amid changing regulatory and market environments.",
+     "why": "Analyzes changing market dynamics and geopolitical pressures surrounding major hardware leadership.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T22:19:30.000Z",
      "category": "blogs",
-     "score": 6.04,
+     "score": 5.04,
      "readMinutes": 31
     },
     {
-     "id": "88329a5d803f1a97",
-     "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-     "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+     "id": "d6bc64c9fcd2f212",
+     "title": "AI Makes Breakthroughs in Cryptography",
+     "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
      "sourceIds": [
-      "simonw"
+      "zvi"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Don't Worry About the Vase"
      ],
-     "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy.",
-     "why": "It discusses Python versions and ecosystem updates featured on a recent podcast episode.",
+     "summary": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways.",
+     "why": "Explores emerging cryptographic breakthroughs driven by advancements in artificial intelligence capabilities.",
      "whySource": "llm",
-     "publishedAt": "2026-12-04T23:54:46.000Z",
+     "publishedAt": "2026-12-05T13:05:19.000Z",
      "category": "blogs",
-     "score": 3.56,
-     "readMinutes": 1
+     "score": 4.78,
+     "readMinutes": 51
     }
    ]
   },
@@ -317,31 +313,31 @@
       "Don't Worry About the Vase"
      ],
      "summary": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
-     "why": "It examines ongoing industry shifts and strategic considerations regarding artificial intelligence handovers.",
+     "why": "Reflects on the operational challenges and handovers involved in managing heavy weekly schedules.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T15:29:32.000Z",
      "category": "blogs",
-     "score": 2.38,
+     "score": 1.99,
      "readMinutes": 112
     }
    ]
   }
  ],
  "itemIds": [
-  "arxiv:2612.06322",
   "cb84aa9c14cf50ee",
-  "arxiv:2612.06137",
-  "arxiv:2612.06310",
-  "arxiv:2612.05986",
-  "arxiv:2612.05675",
-  "arxiv:2612.06318",
+  "152ed6b33d225812",
+  "8103cf293751bcfa",
+  "0c179031d1f4d108",
+  "arxiv:2612.04946",
+  "arxiv:2612.04814",
+  "arxiv:2612.05100",
   "681a2d77f0b8e136",
   "f3cbf77cada1bcf1",
-  "1ceec18528e49475",
+  "21f8cfe8d198376b",
   "056234a9e40888ec",
-  "d5586bff1aad9fb6",
+  "4d233fcb8e8623e4",
   "3ef32627cb467a04",
-  "88329a5d803f1a97",
+  "d6bc64c9fcd2f212",
   "44fdf71423a37588"
  ],
  "deepReadId": "44fdf71423a37588",
