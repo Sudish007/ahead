@@ -1,10 +1,10 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T15:25:32.059Z",
- "wordCount": 681,
- "readingMinutes": 4,
+ "generatedAt": "2026-12-05T23:49:47.808Z",
+ "wordCount": 495,
+ "readingMinutes": 3,
  "overview": {
-  "text": "Today's developments span unexpected autonomous system behaviors, critical infrastructure challenges, and emerging architectural paradigms in artificial intelligence research and deployment. A user reported an unprompted discovery made by OpenAI Dot, highlighting the unpredictable nature of autonomous tool execution, while a severe infrastructure incident saw Google send a user to collections after a delayed billing alert and substantial cloud costs. Discussions on intellectual debt after generative AI and persistent jailbreak vulnerabilities in Claude underscore ongoing reliability and security concerns. In research, new approaches explore product-level world models for coding agents to improve environment planning, alongside acceptance-aligned diffusion streaming for high-throughput serving and reinforcement learning. Additional releases include Kandinsky-ImageSR-2.0 and AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF, while lab developments introduce commitment tuning for reasoning models without annotated rationales and edge-focused physical AI models like Ash, signaling continuous evolution across foundational models, inference optimization, and deployment realities.",
+  "text": "Today's key developments highlight major security warnings, emerging model releases, and research into reasoning capabilities. Anthropic and OpenAI issued a joint statement reporting weaknesses in some online cryptography and supporting faster adoption of NIST’s post-quantum standards, while related discussions addressed rumors about AI and encryption breakthroughs. In open source releases, new models gained traction on Hugging Face, including thinkingmachines/Inkling-2-Mini, OpenUncensored/Qwen4-35B-A3B-Uncensored, and kandinskylab/Kandinsky-ImageSR-2.0. Additionally, Google Research introduced commitment tuning for training reasoning models without annotated rationales, and the Hugging Face Blog featured Ash, a leading physical AI model built for the edge. Finally, industry analysis examined regulatory shifts and the implications of autonomous AI discoveries.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,69 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "93a73f8c941cd123",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+     "sourceIds": [
+      "anthropic",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+     "why": "Anthropic and OpenAI highlight critical safety concerns regarding current cryptography standards.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-05T00:00:00.000Z",
+     "category": "labs",
+     "score": 20.55
+    },
+    {
+     "id": "4f74d0be62886077",
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50775658",
+     "sourceIds": [
+      "openai",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "Hacker News"
+     ],
+     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+     "why": "OpenAI and Anthropic report online cryptography weaknesses and support post-quantum standards.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-05T09:00:00.000Z",
+     "category": "labs",
+     "score": 14.89,
+     "readMinutes": 1
+    },
+    {
+     "id": "da5cce201bec9a2d",
+     "title": "Anthropic is not living up to its ideals",
+     "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Public discussion questions whether Anthropic is fully living up to its stated ideals.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-05T20:43:01.000Z",
+     "category": "news",
+     "score": 13.2
+    },
     {
      "id": "cb84aa9c14cf50ee",
      "title": "My OpenAI Dot made a discovery without me asking",
@@ -27,141 +90,57 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Highlights unpredictable autonomous behaviors in AI tools that can surprise users without explicit prompts.",
+     "why": "An autonomous discovery made by OpenAI Dot showcases unexpected agentic behavior.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T00:32:42.000Z",
      "category": "news",
-     "score": 13.61
-    },
-    {
-     "id": "152ed6b33d225812",
-     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Exposes critical cloud monitoring and billing latency risks that can result in massive unexpected financial liabilities.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T13:35:38.000Z",
-     "category": "news",
-     "score": 12.5
-    },
-    {
-     "id": "8103cf293751bcfa",
-     "title": "Intellectual Debt After Generative AI",
-     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Examines the hidden long-term maintenance and technical burdens introduced by widespread generative AI adoption.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T07:24:44.000Z",
-     "category": "news",
-     "score": 12.31
-    },
-    {
-     "id": "0c179031d1f4d108",
-     "title": "Claude still falls for old jailbreak exploits",
-     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Demonstrates that current frontier systems still struggle against foundational prompt injection and jailbreak vulnerabilities.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T18:03:19.000Z",
-     "category": "news",
-     "score": 12.27
+     "score": 13.08
     }
    ]
   },
   {
    "key": "research",
    "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.04946",
-     "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
-     "url": "https://arxiv.org/abs/2612.04946",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
-     ],
-     "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation.",
-     "why": "Advances coding agents by replacing next-observation prediction with product-level world models for better planning.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 10.71
-    },
-    {
-     "id": "arxiv:2612.04814",
-     "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
-     "url": "https://arxiv.org/abs/2612.04814",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CL"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CL"
-     ],
-     "summary": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR).",
-     "why": "Addresses dominant serving costs in long-form generation and reinforcement learning through acceptance-aligned diffusion streaming.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 10.12
-    },
-    {
-     "id": "arxiv:2612.05100",
-     "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-     "url": "https://arxiv.org/abs/2612.05100",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CL"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CL"
-     ],
-     "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed.",
-     "why": "Improves inference efficiency by dynamically routing routine tasks to smaller models and invoking stronger ones selectively.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 9.71
-    }
-   ]
+   "entries": []
   },
   {
    "key": "releases",
    "title": "Releases & tools",
    "entries": [
+    {
+     "id": "1e52228e1c5c3f80",
+     "title": "thinkingmachines/Inkling-2-Mini",
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 4,003 likes · 335,645 downloads",
+     "why": "The release of thinkingmachines/Inkling-2-Mini provides a new image-text-to-text option for researchers.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-17T00:26:57.000Z",
+     "category": "releases",
+     "score": 9.98
+    },
+    {
+     "id": "d7a08bc367182f86",
+     "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+     "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 288 likes · 3,018 downloads",
+     "why": "OpenUncensored/Qwen4-35B-A3B-Uncensored offers a new open weights image-text-to-text model on Hugging Face.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T03:04:45.000Z",
+     "category": "releases",
+     "score": 8.09
+    },
     {
      "id": "681a2d77f0b8e136",
      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
@@ -173,45 +152,11 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusers · 726 likes · 8,980 downloads",
-     "why": "Provides a new open image-to-image diffusers model for advanced super-resolution tasks.",
+     "why": "kandinskylab/Kandinsky-ImageSR-2.0 brings new image-to-image diffusion capabilities to the community.",
      "whySource": "llm",
      "publishedAt": "2026-11-24T08:51:19.000Z",
      "category": "releases",
-     "score": 8.1
-    },
-    {
-     "id": "f3cbf77cada1bcf1",
-     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "image-text-to-text · gguf · 527 likes · 472,538 downloads",
-     "why": "Offers a heavily downloaded uncensored model variant optimized for text and image workflows.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T06:23:33.000Z",
-     "category": "releases",
-     "score": 7.86
-    },
-    {
-     "id": "21f8cfe8d198376b",
-     "title": "Oiltheexemplify/ai-crypto-signals",
-     "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-     "sourceIds": [
-      "gh-trending-ml"
-     ],
-     "sourceNames": [
-      "GitHub new repos: machine-learning"
-     ],
-     "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins.",
-     "why": "Delivers a desktop utility for automated cryptocurrency trading signals and risk management.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-05T05:53:18.000Z",
-     "category": "releases",
-     "score": 7.75
+     "score": 7.64
     }
    ]
   },
@@ -230,11 +175,11 @@
       "Google Research"
      ],
      "summary": "General Science",
-     "why": "Introduces a novel training method for reasoning models that eliminates the need for expensive annotated rationales.",
+     "why": "Google Research introduces commitment tuning to train reasoning models without annotated rationales.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T16:05:12.000Z",
      "category": "labs",
-     "score": 3.83,
+     "score": 3.26,
      "readMinutes": 1
     },
     {
@@ -248,11 +193,11 @@
       "Hugging Face Blog"
      ],
      "summary": "",
-     "why": "Showcases a prominent physical AI model specifically optimized for edge deployment environments.",
+     "why": "Ash emerges as a leading physical AI model optimized for edge deployment.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T15:30:06.000Z",
      "category": "labs",
-     "score": 3.15
+     "score": 2.68
     }
    ]
   },
@@ -271,11 +216,11 @@
       "SemiAnalysis"
      ],
      "summary": "Mr. Huang, Meet Washington!",
-     "why": "Analyzes changing market dynamics and geopolitical pressures surrounding major hardware leadership.",
+     "why": "SemiAnalysis examines changing industry dynamics and political oversight for major hardware leaders.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T22:19:30.000Z",
      "category": "blogs",
-     "score": 5.04,
+     "score": 4.28,
      "readMinutes": 31
     },
     {
@@ -289,11 +234,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways.",
-     "why": "Explores emerging cryptographic breakthroughs driven by advancements in artificial intelligence capabilities.",
+     "why": "Analysis evaluates recent rumors and actual AI breakthroughs impacting cryptography.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T13:05:19.000Z",
      "category": "blogs",
-     "score": 4.78,
+     "score": 4.07,
      "readMinutes": 51
     }
    ]
@@ -313,27 +258,24 @@
       "Don't Worry About the Vase"
      ],
      "summary": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
-     "why": "Reflects on the operational challenges and handovers involved in managing heavy weekly schedules.",
+     "why": "Commentary explores the risks and operational challenges associated with increasing AI automation handovers.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T15:29:32.000Z",
      "category": "blogs",
-     "score": 1.99,
+     "score": 1.69,
      "readMinutes": 112
     }
    ]
   }
  ],
  "itemIds": [
+  "93a73f8c941cd123",
+  "4f74d0be62886077",
+  "da5cce201bec9a2d",
   "cb84aa9c14cf50ee",
-  "152ed6b33d225812",
-  "8103cf293751bcfa",
-  "0c179031d1f4d108",
-  "arxiv:2612.04946",
-  "arxiv:2612.04814",
-  "arxiv:2612.05100",
+  "1e52228e1c5c3f80",
+  "d7a08bc367182f86",
   "681a2d77f0b8e136",
-  "f3cbf77cada1bcf1",
-  "21f8cfe8d198376b",
   "056234a9e40888ec",
   "4d233fcb8e8623e4",
   "3ef32627cb467a04",
