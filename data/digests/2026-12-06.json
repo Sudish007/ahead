@@ -1,10 +1,10 @@
 {
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T05:46:50.329Z",
- "wordCount": 545,
+ "generatedAt": "2026-12-06T15:15:03.497Z",
+ "wordCount": 508,
  "readingMinutes": 3,
  "overview": {
-  "text": "Today's developments span coding agents, regulatory pressures, and new open model tooling. Mistral Vibe emerges as a dedicated coding agent designed for managing large codebases. Meanwhile, regulatory scrutiny highlights accountability as Brazil issues a bill to Google regarding YouTube's fake AI doctors, and discussions arise around Claude refusing to share personal information about Dario Amodei's wife, alongside a creative experiment where a drone is controlled via instructions given to Claude. In model releases, Qwen4-35B-A3B variants such as strata-engine/Qwen4-35B-A3B-Strata, sliderforthewin/Looped-Qwen4-35B-A3B, and AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF gain traction across platforms. In infrastructure and analysis, NVIDIA demonstrates how NIM Tuning delivers higher throughput for open models, while Datasette Agent and datasette-llm 0.2a0 expand AI-driven data exploration capabilities for SQLite databases. Finally, the Alignment Forum shares insights on reinforcement learning dynamics through trait selection decomposition.",
+  "text": "Today's AI developments highlight practical engineering challenges, new coding tools, and evolving data interfaces. In user interfaces, discussions focus on LLM UI smells and how to avoid them. For developers, Mistral Vibe emerges as a coding agent designed for chonky codebases, while experimental applications showcase Claude operating a drone and instructions. Regulatory friction continues as Brazil sends Google the bill for YouTube's fake AI doctors. Model releases feature new variants including ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF and strata-engine/Qwen4-35B-A3B-Strata, alongside agentic repositories like HKUDS/Game-Anything. In data analysis, Simon Willison introduces Datasette Agent and releases datasette-llm 0.2a0 to integrate AI assistants directly into SQLite workflows. Finally, theoretical research advances through the Alignment Forum's exploration of trait selection decomposition toward a science of reinforcement learning dynamics. These updates collectively illustrate the rapid expansion of coding agents, database tooling, and reinforcement learning alignment methodologies for researchers and engineers.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,26 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "a433a1cb678b1666",
+     "title": "LLM UI Smells and How to Avoid Them",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Identifies recurring interface antipatterns to help engineers design better user experiences for language model applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T13:36:11.000Z",
+     "category": "news",
+     "score": 12.3
+    },
     {
      "id": "415333925118b1a8",
      "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -27,31 +47,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Offers a specialized coding agent tailored for navigating and modifying large, complex codebases effectively.",
+     "why": "Provides a specialized coding agent aimed at handling large, complex codebases efficiently.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T15:38:36.000Z",
      "category": "news",
-     "score": 12.48
-    },
-    {
-     "id": "e2b0e5e39def0229",
-     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Demonstrates escalating legal and financial accountability for platform operators hosting misleading artificial intelligence content.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-05T21:20:56.000Z",
-     "category": "news",
-     "score": 12.02
+     "score": 12.01
     },
     {
      "id": "dcdb472b1120b108",
@@ -67,17 +67,17 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Highlights practical, physical-world orchestration of hardware using natural language instructions given to an advanced assistant.",
+     "why": "Demonstrates physical world integration by combining an AI model with hardware instructions.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T23:13:03.000Z",
      "category": "news",
-     "score": 11.5
+     "score": 11.93
     },
     {
-     "id": "da462dec4ef67c96",
-     "title": "Claude refuses to share information on Dario Amodei's wife",
-     "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
+     "id": "e2b0e5e39def0229",
+     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
      "sourceIds": [
       "hn-front",
       "hn-top"
@@ -87,11 +87,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Reflects boundary enforcement regarding personal privacy and information restrictions within conversational model guardrails.",
+     "why": "Highlights growing regulatory and financial liabilities facing major platforms over generative misinformation.",
      "whySource": "llm",
-     "publishedAt": "2026-12-05T14:04:26.000Z",
+     "publishedAt": "2026-12-05T21:20:56.000Z",
      "category": "news",
-     "score": 11.36
+     "score": 11.32
     }
    ]
   },
@@ -105,6 +105,42 @@
    "title": "Releases & tools",
    "entries": [
     {
+     "id": "1a0b3b89eb0d40e0",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · gguf · 239 likes · 0 downloads",
+     "why": "Offers a new quantized model variant for local deployment and text generation tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-05T18:27:15.000Z",
+     "category": "releases",
+     "score": 7.95
+    },
+    {
+     "id": "363d2064f64dc150",
+     "title": "HKUDS/Game-Anything",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "sourceIds": [
+      "gh-trending-agents",
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents",
+      "GitHub new repos: llm"
+     ],
+     "summary": "Game-Anything: Play Games. Learn Anything · JavaScript",
+     "why": "Presents a novel repository exploring interactive game-based learning paradigms for agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T05:12:35.000Z",
+     "category": "releases",
+     "score": 7.67
+    },
+    {
      "id": "3f82bc9938c4e38d",
      "title": "strata-engine/Qwen4-35B-A3B-Strata",
      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
@@ -115,71 +151,18 @@
       "HF trending models"
      ],
      "summary": "text-generation · 226 likes · 273,879 downloads",
-     "why": "Provides a newly trending open model variant for text generation tasks among researchers.",
+     "why": "Delivers a popular trending model weight update with significant download activity on Hugging Face.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T05:44:10.000Z",
      "category": "releases",
-     "score": 7.91
-    },
-    {
-     "id": "566c899ffa75d4e0",
-     "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
-     "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "safetensors · 188 likes · 0 downloads",
-     "why": "Introduces a looped structural variation of the base architecture for experimentation.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-05T00:03:40.000Z",
-     "category": "releases",
-     "score": 7.78
-    },
-    {
-     "id": "f3cbf77cada1bcf1",
-     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "image-text-to-text · gguf · 527 likes · 472,538 downloads",
-     "why": "Delivers an uncensored GGUF format version attracting significant download activity and community interest.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T06:23:33.000Z",
-     "category": "releases",
-     "score": 7.33
+     "score": 7.36
     }
    ]
   },
   {
    "key": "labs",
    "title": "From the labs",
-   "entries": [
-    {
-     "id": "173dc41b4f6961ff",
-     "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-     "sourceIds": [
-      "nvidia-dev"
-     ],
-     "sourceNames": [
-      "NVIDIA Technical Blog"
-     ],
-     "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
-     "why": "Outlines technical optimization methods for improving production inference throughput of open weights models.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T17:49:23.000Z",
-     "category": "labs",
-     "score": 2,
-     "readMinutes": 1
-    }
-   ]
+   "entries": []
   },
   {
    "key": "analysis",
@@ -196,11 +179,11 @@
       "Simon Willison"
      ],
      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.",
-     "why": "Introduces an artificial intelligence assistant designed specifically for conversational data analysis inside SQLite databases.",
+     "why": "Introduces a specialized AI assistant designed for seamless data exploration within SQLite databases.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T23:57:34.000Z",
      "category": "blogs",
-     "score": 3.58,
+     "score": 2.98,
      "readMinutes": 1
     },
     {
@@ -214,11 +197,11 @@
       "Simon Willison"
      ],
      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
-     "why": "Expands functionality by integrating standard command line tools directly into the ecosystem.",
+     "why": "Exposes standard language model commands directly inside the Datasette ecosystem via a new sub-command release.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T23:12:52.000Z",
      "category": "blogs",
-     "score": 3.52,
+     "score": 2.94,
      "readMinutes": 1
     }
    ]
@@ -238,25 +221,24 @@
       "Alignment Forum"
      ],
      "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics.",
-     "why": "Advances the theoretical understanding of reinforcement learning dynamics through trait selection decomposition.",
+     "why": "Advances theoretical understanding of reinforcement learning dynamics through trait selection decomposition.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T16:57:23.000Z",
      "category": "blogs",
-     "score": 1.24,
+     "score": 1.03,
      "readMinutes": 227
     }
    ]
   }
  ],
  "itemIds": [
+  "a433a1cb678b1666",
   "415333925118b1a8",
-  "e2b0e5e39def0229",
   "dcdb472b1120b108",
-  "da462dec4ef67c96",
+  "e2b0e5e39def0229",
+  "1a0b3b89eb0d40e0",
+  "363d2064f64dc150",
   "3f82bc9938c4e38d",
-  "566c899ffa75d4e0",
-  "f3cbf77cada1bcf1",
-  "173dc41b4f6961ff",
   "bca1cbf98923deb0",
   "09824f11674c20af",
   "4c4e326866d1de51"
