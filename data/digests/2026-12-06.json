@@ -1,10 +1,10 @@
 {
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T15:15:03.497Z",
- "wordCount": 508,
+ "generatedAt": "2026-12-06T23:55:19.875Z",
+ "wordCount": 446,
  "readingMinutes": 3,
  "overview": {
-  "text": "Today's AI developments highlight practical engineering challenges, new coding tools, and evolving data interfaces. In user interfaces, discussions focus on LLM UI smells and how to avoid them. For developers, Mistral Vibe emerges as a coding agent designed for chonky codebases, while experimental applications showcase Claude operating a drone and instructions. Regulatory friction continues as Brazil sends Google the bill for YouTube's fake AI doctors. Model releases feature new variants including ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF and strata-engine/Qwen4-35B-A3B-Strata, alongside agentic repositories like HKUDS/Game-Anything. In data analysis, Simon Willison introduces Datasette Agent and releases datasette-llm 0.2a0 to integrate AI assistants directly into SQLite workflows. Finally, theoretical research advances through the Alignment Forum's exploration of trait selection decomposition toward a science of reinforcement learning dynamics. These updates collectively illustrate the rapid expansion of coding agents, database tooling, and reinforcement learning alignment methodologies for researchers and engineers.",
+  "text": "Today's AI developments highlight a mix of regulatory scrutiny, financial disclosures, and technical releases relevant to builders and researchers. Key developments include OpenAI's CFO revealing that a three billion dollar ad run rate was annualized off a single day, and Lutnick allegedly meddling in Nvidia probes to the point where deputies approached the FBI. On the technical and tooling front, Mistral Vibe emerged as a coding agent designed for large codebases, alongside discussions on LLM UI anti-patterns and the case for AI systems engineering. Additional releases feature the compact Qwen4-35B-A3B-GSQ-RCO-GGUF model and a tiny chess transformer named pawn. These events collectively underscore the growing complexity of deploying AI systems, managing corporate disclosures, and navigating regulatory landscapes across the industry.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -15,7 +15,7 @@
    "entries": [
     {
      "id": "a433a1cb678b1666",
-     "title": "LLM UI Smells and How to Avoid Them",
+     "title": "LLM UI smells and how to avoid them",
      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
      "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
      "sourceIds": [
@@ -27,11 +27,49 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Identifies recurring interface antipatterns to help engineers design better user experiences for language model applications.",
+     "why": "Learn to identify and eliminate common user interface smells to build better LLM applications.",
      "whySource": "llm",
      "publishedAt": "2026-12-06T13:36:11.000Z",
      "category": "news",
-     "score": 12.3
+     "score": 13.73
+    },
+    {
+     "id": "51f17c9e819cda79",
+     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50787332",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Understand the regulatory and political pressures surrounding major hardware providers like Nvidia.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T20:21:36.000Z",
+     "category": "news",
+     "score": 13.71
+    },
+    {
+     "id": "1340e8f9aae7659f",
+     "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+     "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Examine how financial metrics and projections are reported and scrutinized in leading AI firms.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T14:46:23.000Z",
+     "category": "news",
+     "score": 12.25
     },
     {
      "id": "415333925118b1a8",
@@ -47,51 +85,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Provides a specialized coding agent aimed at handling large, complex codebases efficiently.",
+     "why": "Explore a new coding agent built specifically to handle large and complex software codebases.",
      "whySource": "llm",
      "publishedAt": "2026-12-05T15:38:36.000Z",
      "category": "news",
-     "score": 12.01
-    },
-    {
-     "id": "dcdb472b1120b108",
-     "title": "I gave Claude a $100 drone and some instructions",
-     "url": "https://oleksgorpynich.com/blog/claude-drone",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Demonstrates physical world integration by combining an AI model with hardware instructions.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-05T23:13:03.000Z",
-     "category": "news",
-     "score": 11.93
-    },
-    {
-     "id": "e2b0e5e39def0229",
-     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Highlights growing regulatory and financial liabilities facing major platforms over generative misinformation.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-05T21:20:56.000Z",
-     "category": "news",
-     "score": 11.32
+     "score": 11.42
     }
    ]
   },
@@ -105,23 +103,6 @@
    "title": "Releases & tools",
    "entries": [
     {
-     "id": "1a0b3b89eb0d40e0",
-     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "text-generation · gguf · 239 likes · 0 downloads",
-     "why": "Offers a new quantized model variant for local deployment and text generation tasks.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-05T18:27:15.000Z",
-     "category": "releases",
-     "score": 7.95
-    },
-    {
      "id": "363d2064f64dc150",
      "title": "HKUDS/Game-Anything",
      "url": "https://github.com/HKUDS/Game-Anything",
@@ -134,28 +115,45 @@
       "GitHub new repos: llm"
      ],
      "summary": "Game-Anything: Play Games. Learn Anything · JavaScript",
-     "why": "Presents a novel repository exploring interactive game-based learning paradigms for agents.",
+     "why": "Discover a new repository exploring interactive learning and gaming paradigms using AI agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-06T05:12:35.000Z",
      "category": "releases",
-     "score": 7.67
+     "score": 8.06
     },
     {
-     "id": "3f82bc9938c4e38d",
-     "title": "strata-engine/Qwen4-35B-A3B-Strata",
-     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+     "id": "1a0b3b89eb0d40e0",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "text-generation · 226 likes · 273,879 downloads",
-     "why": "Delivers a popular trending model weight update with significant download activity on Hugging Face.",
+     "summary": "text-generation · gguf · 239 likes · 0 downloads",
+     "why": "Evaluate the latest trending open-weights model release for local text generation tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-04T05:44:10.000Z",
+     "publishedAt": "2026-12-05T18:27:15.000Z",
      "category": "releases",
-     "score": 7.36
+     "score": 7.89
+    },
+    {
+     "id": "024d7b5083f872a7",
+     "title": "d3xvn/pawn",
+     "url": "https://github.com/d3xvn/pawn",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark · Python",
+     "why": "Analyze how a sub-million parameter chess transformer performs complex puzzle benchmarks without search.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T10:39:07.000Z",
+     "category": "releases",
+     "score": 7.4
     }
    ]
   },
@@ -169,40 +167,40 @@
    "title": "Analysis worth reading",
    "entries": [
     {
-     "id": "bca1cbf98923deb0",
-     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-     "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "id": "261e674bd0077213",
+     "title": "The Case for AI Systems Engineering",
+     "url": "https://latent.space/p/aisys/",
      "sourceIds": [
-      "simonw"
+      "latentspace"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Latent Space"
      ],
-     "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.",
-     "why": "Introduces a specialized AI assistant designed for seamless data exploration within SQLite databases.",
+     "summary": "A systems thinking approach to AI Engineering",
+     "why": "Adopt a rigorous systems thinking approach to tackle the challenges of modern AI engineering.",
      "whySource": "llm",
-     "publishedAt": "2026-12-05T23:57:34.000Z",
+     "publishedAt": "2026-12-06T21:52:58.000Z",
      "category": "blogs",
-     "score": 2.98,
-     "readMinutes": 1
+     "score": 4.81,
+     "readMinutes": 10
     },
     {
-     "id": "09824f11674c20af",
-     "title": "datasette-llm 0.2a0",
-     "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "id": "e92df5f350ff19bb",
+     "title": "Congress Roasts Jensen Huang",
+     "url": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
      "sourceIds": [
-      "simonw"
+      "zvi"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Don't Worry About the Vase"
      ],
-     "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
-     "why": "Exposes standard language model commands directly inside the Datasette ecosystem via a new sub-command release.",
+     "summary": "Jensen Huang was never going to have a good time testifying before Congress.",
+     "why": "Review the political dynamics and challenges faced by industry leaders testifying before Congress.",
      "whySource": "llm",
-     "publishedAt": "2026-12-05T23:12:52.000Z",
+     "publishedAt": "2026-12-06T16:53:15.000Z",
      "category": "blogs",
-     "score": 2.94,
-     "readMinutes": 1
+     "score": 4.37,
+     "readMinutes": 51
     }
    ]
   },
@@ -221,11 +219,11 @@
       "Alignment Forum"
      ],
      "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics.",
-     "why": "Advances theoretical understanding of reinforcement learning dynamics through trait selection decomposition.",
+     "why": "Dive into advanced reinforcement learning dynamics and trait selection decomposition for alignment research.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T16:57:23.000Z",
      "category": "blogs",
-     "score": 1.03,
+     "score": 0.87,
      "readMinutes": 227
     }
    ]
@@ -233,14 +231,14 @@
  ],
  "itemIds": [
   "a433a1cb678b1666",
+  "51f17c9e819cda79",
+  "1340e8f9aae7659f",
   "415333925118b1a8",
-  "dcdb472b1120b108",
-  "e2b0e5e39def0229",
-  "1a0b3b89eb0d40e0",
   "363d2064f64dc150",
-  "3f82bc9938c4e38d",
-  "bca1cbf98923deb0",
-  "09824f11674c20af",
+  "1a0b3b89eb0d40e0",
+  "024d7b5083f872a7",
+  "261e674bd0077213",
+  "e92df5f350ff19bb",
   "4c4e326866d1de51"
  ],
  "deepReadId": "4c4e326866d1de51",
