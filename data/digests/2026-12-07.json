@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T06:10:08.582Z",
+ "wordCount": 670,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments span agent safety, infrastructure policy, developer tooling, and architectural modeling. Mobile-use agents are advancing with new benchmarks like MobileWorld-Safety to test compliant smartphone operations. In policy and platform ecosystems, the NSA is weighing restrictions on AI-powered cryptography work, while developers navigate workflow changes where Claude consumes user tokens to prepare bug reports. On the research and release front, MiniMax Sparse Attention 2 introduces hardware-efficient long-context modeling at frontier scale, addressing the gap between theoretical FLOP reductions and actual end-to-end speedups. Additionally, open-source releases like OpenSwarm allow developers to turn coding agents into coordinated teams across various clients, and infrastructural analyses highlight AWS expanding into low-latency silicon with new hardware releases.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "arxiv:2612.07271",
+     "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+     "url": "https://arxiv.org/abs/2612.07271",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants.",
+     "why": "Provides essential safety and compliance benchmarks as mobile-use agents transition into commercial personal assistants.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "research",
+     "score": 14.41
+    },
+    {
+     "id": "80a81712645ac02b",
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Signals potential government oversight and regulatory constraints impacting AI-powered cryptography research and development.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T20:29:13.000Z",
+     "category": "news",
+     "score": 12.96
+    },
+    {
+     "id": "0bd986effd759336",
+     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights changes in token economics and developer workflows when automated assistants prepare bug reports.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T22:53:09.000Z",
+     "category": "news",
+     "score": 12.65
+    },
+    {
+     "id": "arxiv:2612.07890",
+     "title": "CodeV: Taming Video Generation via Agentic Coding",
+     "url": "https://arxiv.org/abs/2612.07890",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control.",
+     "why": "Shifts video generation paradigms from coarse synthesis toward fine-grained agentic directorial control.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "research",
+     "score": 12.01
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.07395",
+     "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+     "url": "https://arxiv.org/abs/2612.07395",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups.",
+     "why": "Tackles the gap between theoretical FLOP reductions and real-world speedups for long-context modeling.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "research",
+     "score": 11.8
+    },
+    {
+     "id": "arxiv:2612.03822",
+     "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+     "url": "https://arxiv.org/abs/2612.03822",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging.",
+     "why": "Bridges generative 3D assets and 4D dynamics with real-time visual effects used in games and film.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "category": "research",
+     "score": 11.5
+    },
+    {
+     "id": "arxiv:2612.07628",
+     "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+     "url": "https://arxiv.org/abs/2612.07628",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history.",
+     "why": "Addresses long-horizon consistency challenges in video world models trained on interactive role-playing games.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "research",
+     "score": 11.43
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "b63b51eae1b101e4",
+     "title": "aporiafox/AI-Xue",
+     "url": "https://github.com/aporiafox/AI-Xue",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0） · Typst",
+     "why": "Offers open-source curriculum resources for high school artificial intelligence general education.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T04:57:01.000Z",
+     "category": "releases",
+     "score": 7.01
+    },
+    {
+     "id": "8741ab486f21573f",
+     "title": "neumyor/OpenSwarm",
+     "url": "https://github.com/neumyor/OpenSwarm",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Turn any coding agent into a team. Swarm mode for Claude Code, Codex, DeepSeek Harness, Cursor, Gemini CLI and every MCP client. · Python",
+     "why": "Enables multi-agent swarm coordination across major coding assistants and Model Context Protocol clients.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T14:39:59.000Z",
+     "category": "releases",
+     "score": 6.97
+    },
+    {
+     "id": "c73c2b9da757395b",
+     "title": "Eas00000n/persona-loop",
+     "url": "https://github.com/Eas00000n/persona-loop",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human. · Python",
+     "why": "Automates persona tuning loops to make AI character outputs sound more naturally human.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T09:39:11.000Z",
+     "category": "releases",
+     "score": 6.94
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "28c43d2154a2bcc2",
+     "title": "LLM UI Smells & How to Avoid Them",
+     "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc.",
+     "why": "Identifies common stylistic tells and interface smells in LLM-generated text and applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T05:33:18.000Z",
+     "category": "blogs",
+     "score": 3.95,
+     "readMinutes": 2
+    },
+    {
+     "id": "24c259f4c9d09747",
+     "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+     "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.",
+     "why": "Introduces sandboxed HTML and JavaScript applications running directly against structured data in Datasette.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T21:40:29.000Z",
+     "category": "blogs",
+     "score": 3.4,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "7a02f286fd5c6986",
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "sourceIds": [
+      "semianalysis"
+     ],
+     "sourceNames": [
+      "SemiAnalysis"
+     ],
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "why": "Outlines major cloud silicon advancements including low-latency hardware and custom accelerator architectures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T04:01:50.000Z",
+     "category": "blogs",
+     "score": 1.68,
+     "readMinutes": 36
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "arxiv:2612.07271",
+  "80a81712645ac02b",
+  "0bd986effd759336",
+  "arxiv:2612.07890",
+  "arxiv:2612.07395",
+  "arxiv:2612.03822",
+  "arxiv:2612.07628",
+  "b63b51eae1b101e4",
+  "8741ab486f21573f",
+  "c73c2b9da757395b",
+  "28c43d2154a2bcc2",
+  "24c259f4c9d09747",
+  "7a02f286fd5c6986"
+ ],
+ "deepReadId": "7a02f286fd5c6986",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
