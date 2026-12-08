@@ -1,10 +1,10 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T01:14:45.975Z",
- "wordCount": 801,
+ "generatedAt": "2026-12-08T17:39:39.999Z",
+ "wordCount": 788,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments span novel agent capabilities, architectural adjustments, and impactful open releases for the artificial intelligence community. VideoPkg introduces Code-as-Action to smaller video agents, allowing efficient execution on memory-constrained devices. In memory systems, Asynchronous Agentic Poisoning highlights vulnerabilities tied to self-evolving agent memories. For foundational architectures, Level of Detail Attention replaces traditional sparsity by allocating resolution, avoiding key omission issues. Meanwhile, ORGWorld benchmarks autonomous agents acting as collaborative coworkers in realistic company environments, testing their ability to handle shifting workplace conditions. In tooling, wrong-nebula/sculta delivers a lightweight pure-Rust rewrite of headless Blender tailored for AI agents, while Ai2 introduces Vernier, a model that significantly increases the resolution of operational weather forecasts using terrain and embeddings. These releases collectively highlight ongoing progress in balancing deployment constraints, multi-agent coordination, and architectural efficiency across research and production environments.",
+  "text": "Today's developments span unified generative objectives, model editing frameworks, and specialized open releases tailored for autonomous agents and efficient deployment. First, researchers address the training friction in multimodal systems by proposing unified continuous diffusion to reconcile text and vision generation objectives. Second, new work on knowledge circuits tackles factual updates in large language models while preserving unrelated capabilities. Third, the introduction of a six-level framework for embodied intelligence offers a structured roadmap toward self-evolving robots. Additionally, releases like the lightweight Rust 3D modeling engine wrong-nebula/sculta and quantized variants such as SC117/Qwen4-35B-A3B-abliterated-UD-GGUF highlight ongoing infrastructure tooling for agents and multimodal workflows. Finally, architectural studies like aggressive speculative decoding for looped transformers aim to mitigate latency issues in compact recurrence models, collectively driving practical improvements across research and engineering.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -14,42 +14,59 @@
    "title": "Must know",
    "entries": [
     {
-     "id": "arxiv:2612.06392",
-     "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-     "url": "https://arxiv.org/abs/2612.06392",
+     "id": "arxiv:2612.06732",
+     "title": "Unified Continuous Diffusion for Multimodal Modeling",
+     "url": "https://arxiv.org/abs/2612.06732",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.CV"
+      "arxiv-cs.AI"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.CV"
+      "arXiv cs.AI"
      ],
-     "summary": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices.",
-     "why": "Enables efficient code execution for small video agents on memory-constrained hardware devices.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 13.74
-    },
-    {
-     "id": "arxiv:2612.06851",
-     "title": "Asynchronous Agentic Poisoning",
-     "url": "https://arxiv.org/abs/2612.06851",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.LG"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.LG"
-     ],
-     "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory.",
-     "why": "Examines security risks associated with self-evolving memory architectures in deployed LLM agents.",
+     "summary": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training.",
+     "why": "This paper resolves objective competition in multimodal models by unifying language and vision generation into continuous diffusion.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T00:00:00.000Z",
      "category": "research",
-     "score": 13.32
+     "score": 14.69
+    },
+    {
+     "id": "arxiv:2612.09775",
+     "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+     "url": "https://arxiv.org/abs/2612.09775",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities.",
+     "why": "Researchers gain precise control over factual updates in large language models without disrupting broader capabilities or requiring full retraining.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "category": "research",
+     "score": 13.97
+    },
+    {
+     "id": "arxiv:2612.05701",
+     "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+     "url": "https://arxiv.org/abs/2612.05701",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities.",
+     "why": "The six-level framework provides roboticists with a clear roadmap to evaluate and develop self-evolving embodied intelligence systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T00:00:00.000Z",
+     "category": "research",
+     "score": 12.59
     },
     {
      "id": "1f700d41f830aaca",
@@ -65,31 +82,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Discusses community debates regarding the diminishing or shifting value of traditional AI skills.",
+     "why": "Practitioners debate the evolving relevance of foundational human skills as automation capabilities advance across complex workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-07T15:39:06.000Z",
      "category": "news",
-     "score": 12.2
-    },
-    {
-     "id": "arxiv:2612.07426",
-     "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
-     "url": "https://arxiv.org/abs/2612.07426",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50797112",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Provides a deep dive into the backhaul infrastructure supporting residential proxies.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-07T16:26:54.000Z",
-     "category": "news",
-     "score": 12.09
+     "score": 12.43
     }
    ]
   },
@@ -98,61 +95,57 @@
    "title": "Research",
    "entries": [
     {
-     "id": "arxiv:2612.06330",
-     "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
-     "url": "https://arxiv.org/abs/2612.06330",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CL",
-      "arxiv-cs.LG"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CL",
-      "arXiv cs.LG"
-     ],
-     "summary": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization.",
-     "why": "Allocates attention resolution instead of sparsity to prevent errors caused by ignoring key subsets.",
-     "whySource": "llm",
-     "publishedAt": "2026-11-04T00:00:00.000Z",
-     "category": "research",
-     "score": 12
-    },
-    {
-     "id": "arxiv:2612.04464",
-     "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-     "url": "https://arxiv.org/abs/2612.04464",
+     "id": "arxiv:2612.11222",
+     "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+     "url": "https://arxiv.org/abs/2612.11222",
      "sourceIds": [
       "hf-papers"
      ],
      "sourceNames": [
       "HF Daily Papers"
      ],
-     "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints.",
-     "why": "Benchmarks collaborative AI agents operating unsupervised within realistic corporate environments.",
+     "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images.",
+     "why": "This work extends real-world city world models beyond mere appearance to fully programmable driving environments.",
      "whySource": "llm",
-     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
      "category": "research",
-     "score": 11.31
+     "score": 12.37
     },
     {
-     "id": "arxiv:2612.06945",
-     "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-     "url": "https://arxiv.org/abs/2612.06945",
+     "id": "arxiv:2612.11533",
+     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+     "url": "https://arxiv.org/abs/2612.11533",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size.",
+     "why": "Engineers can address recurrence-induced decoding latency in looped transformers using aggressive speculative decoding techniques.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "category": "research",
+     "score": 11.62
+    },
+    {
+     "id": "arxiv:2612.08354",
+     "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
+     "url": "https://arxiv.org/abs/2612.08354",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.AI"
+      "arxiv-cs.LG"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.AI"
+      "arXiv cs.LG"
      ],
-     "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant.",
-     "why": "Characterizes the complex privacy and utility tradeoffs inherent in open-ended multi-agent ecosystems.",
+     "summary": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality.",
+     "why": "This channel-theoretic analysis investigates whether cross-modal representations genuinely converge toward a shared model of reality at scale.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T00:00:00.000Z",
      "category": "research",
-     "score": 11
+     "score": 11.27
     }
    ]
   },
@@ -170,46 +163,46 @@
      "sourceNames": [
       "GitHub new repos: ai-agents"
      ],
-     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust",
-     "why": "Provides a compact Rust-based headless Blender engine designed specifically for AI agents and MCP servers.",
+     "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust",
+     "why": "AI agents gain a dedicated B-rep modeling engine written in pure Rust as a headless alternative to Blender.",
      "whySource": "llm",
      "publishedAt": "2026-12-02T18:09:07.000Z",
      "category": "releases",
-     "score": 10.82
+     "score": 9.79
     },
     {
-     "id": "07ad02f323b7b0e0",
-     "title": "liebridunin1973/meshmuse",
-     "url": "https://github.com/liebridunin1973/meshmuse",
-     "sourceIds": [
-      "gh-trending-llm"
-     ],
-     "sourceNames": [
-      "GitHub new repos: llm"
-     ],
-     "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-     "why": "Connects local or cloud models directly to Blender for automated scene creation and editing.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-07T01:16:07.000Z",
-     "category": "releases",
-     "score": 8.36
-    },
-    {
-     "id": "6db4baca74358cd1",
-     "title": "CohereLabs/cohere-transcribe-2.0",
-     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "id": "eacd9c32bf7b6e5c",
+     "title": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+     "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "automatic-speech-recognition · transformers · 210 likes · 10 downloads",
-     "why": "Offers a new automatic speech recognition model release for transformer-based pipelines.",
+     "summary": "image-text-to-text · transformers · 468 likes · 147,799 downloads",
+     "why": "This image-text-to-text transformer release offers researchers a new model option with significant community downloads.",
      "whySource": "llm",
-     "publishedAt": "2026-12-04T16:26:20.000Z",
+     "publishedAt": "2026-12-04T06:33:16.000Z",
      "category": "releases",
-     "score": 7.86
+     "score": 8.44
+    },
+    {
+     "id": "90f2a1d82c4456b0",
+     "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+     "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · gguf · 397 likes · 2,251,329 downloads",
+     "why": "This GGUF format release provides efficient deployment options for the corresponding image-text-to-text architecture.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T14:01:48.000Z",
+     "category": "releases",
+     "score": 8.32
     }
    ]
   },
@@ -218,38 +211,38 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "3195e21e91f72428",
-     "title": "Can coding agents accelerate social science?",
-     "url": "https://www.anthropic.com/research/social-science-rct",
+     "id": "d8b919d25b6982d0",
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
      "sourceIds": [
-      "anthropic"
+      "deepmind"
      ],
      "sourceNames": [
-      "Anthropic"
+      "Google DeepMind"
      ],
-     "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
-     "why": "Measures how coding assistant access changes empirical project output among social scientists.",
+     "summary": "",
+     "why": "Google DeepMind introduces precise creative control features for image generation through Nano Banana 3.",
      "whySource": "llm",
-     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "publishedAt": "2026-12-08T14:20:38.000Z",
      "category": "labs",
-     "score": 4.92
+     "score": 6.57
     },
     {
-     "id": "c5cb875ea43b34f9",
-     "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
-     "url": "https://allenai.org/blog/weather-downscaling",
+     "id": "9d9823e93f22dcd6",
+     "title": "Millennium expands access to OpenAI models and expertise",
+     "url": "https://openai.com/index/millennium-expands-openai-access",
      "sourceIds": [
-      "allenai"
+      "openai"
      ],
      "sourceNames": [
-      "Ai2"
+      "OpenAI"
      ],
-     "summary": "Vernier increases the resolution of NOAA’s operational forecasts 30-fold, using OlmoEarth embeddings and terrain, trained only on weather stations.",
-     "why": "Increases operational weather forecast resolution using terrain data and OlmoEarth embeddings.",
+     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+     "why": "Millennium secures expanded multiyear access to OpenAI models alongside embedded engineering collaboration.",
      "whySource": "llm",
-     "publishedAt": "2026-12-07T08:00:00.000Z",
+     "publishedAt": "2026-12-08T05:00:00.000Z",
      "category": "labs",
-     "score": 3.59,
+     "score": 5.49,
      "readMinutes": 1
     }
    ]
@@ -269,13 +262,37 @@
       "Interconnects"
      ],
      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
-     "why": "Explores how human emotions and organizational contributions are overlooked within the AI industry.",
+     "why": "Industry analysts examine the under-appreciated role of human emotions and organizational contributions within AI development.",
      "whySource": "llm",
      "publishedAt": "2026-12-07T22:01:39.000Z",
      "category": "blogs",
-     "score": 6.58,
+     "score": 4.8,
      "readMinutes": 9
     },
+    {
+     "id": "123c1a98fb81ded4",
+     "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+     "url": "https://latent.space/p/time-travel/",
+     "sourceIds": [
+      "latentspace"
+     ],
+     "sourceNames": [
+      "Latent Space"
+     ],
+     "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+     "why": "Labs leverage web time travel search tools to train forecasting agents using historical internet states.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T15:00:00.000Z",
+     "category": "blogs",
+     "score": 4.75,
+     "readMinutes": 7
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
     {
      "id": "b214ccdcbf72c91a",
      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
@@ -287,58 +304,34 @@
       "Import AI"
      ],
      "summary": "Who decides about the moon?",
-     "why": "Surveys semi-autonomous AI research directions and emerging computational biology models.",
+     "why": "This curation highlights semi-autonomous AI research directions and biological foundation models for expert readers.",
      "whySource": "llm",
      "publishedAt": "2026-12-07T14:02:45.000Z",
      "category": "blogs",
-     "score": 4.84,
+     "score": 3.53,
      "readMinutes": 13
-    }
-   ]
-  },
-  {
-   "key": "deep-read",
-   "title": "One deep read",
-   "entries": [
-    {
-     "id": "a61f8e5fa796a4f8",
-     "title": "AI Research Into Cryptography Is Paused",
-     "url": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
-     "sourceIds": [
-      "zvi"
-     ],
-     "sourceNames": [
-      "Don't Worry About the Vase"
-     ],
-     "summary": "We have decided to pause AI research, but only into cryptography.",
-     "why": "Considers the strategic implications of pausing specific lines of cryptographic AI research.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-07T22:03:20.000Z",
-     "category": "blogs",
-     "score": 4.7,
-     "readMinutes": 20
     }
    ]
   }
  ],
  "itemIds": [
-  "arxiv:2612.06392",
-  "arxiv:2612.06851",
+  "arxiv:2612.06732",
+  "arxiv:2612.09775",
+  "arxiv:2612.05701",
   "1f700d41f830aaca",
-  "arxiv:2612.07426",
-  "arxiv:2612.06330",
-  "arxiv:2612.04464",
-  "arxiv:2612.06945",
+  "arxiv:2612.11222",
+  "arxiv:2612.11533",
+  "arxiv:2612.08354",
   "e3d1e773220085d6",
-  "07ad02f323b7b0e0",
-  "6db4baca74358cd1",
-  "3195e21e91f72428",
-  "c5cb875ea43b34f9",
+  "eacd9c32bf7b6e5c",
+  "90f2a1d82c4456b0",
+  "d8b919d25b6982d0",
+  "9d9823e93f22dcd6",
   "ba048e5920dd3099",
-  "b214ccdcbf72c91a",
-  "a61f8e5fa796a4f8"
+  "123c1a98fb81ded4",
+  "b214ccdcbf72c91a"
  ],
- "deepReadId": "a61f8e5fa796a4f8",
+ "deepReadId": "b214ccdcbf72c91a",
  "llm": {
   "enabled": true,
   "ok": true
