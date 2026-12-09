@@ -1,10 +1,10 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T03:13:13.977Z",
- "wordCount": 733,
+ "generatedAt": "2026-12-09T19:57:43.515Z",
+ "wordCount": 791,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments span foundational model deployment, algorithmic improvements, and regulatory intersections. In neural network optimization, a novel approach addresses the limitations of the Straight-Through Estimator with the Rotated Fourier Surrogate for efficient quantization. For generative systems, new research introduces methods to enrich pretrained generators with structured attribute control, moving beyond open-ended natural language prompts to meet domain-specific requirements. In 3D vision and code generation, developments include feedforward 3D program generation from a single image and new memory frameworks for code world models. Meanwhile, infrastructure and tooling releases feature automatic speech recognition updates from CohereLabs, an agent skill for cinematic Three.js scenes, and projects designed to utilize leftover tokens. Policy discussions and industry analyses also highlight important intersections between political donations, legislative bills in California, and strategic pauses in specific cryptographic AI research domains, providing researchers and founders with a comprehensive view of current technical and ecosystem shifts.",
+  "text": "Today's key developments span efficient deployment, full-duplex voice architectures, interactive video rendering, and multi-agent governance. Quantization Everywhere with Rotated Fourier Surrogate addresses the limits of the Straight-Through Estimator in neural network optimization. Meanwhile, Speak Early, Commit Late introduces an anchor-producer architecture enabling full-duplex voice models to reason while speaking. In vision and rendering, EdenLive delivers real-time generative video from visual references, and DreamLite2 tackles efficient on-device image generation using a hybrid diffusion transformer. Finally, research from Anthropic on the political economy of multi-agent governance highlights systemic coordination failures in agent groups, paralleling historical multi-human systems.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -27,31 +27,112 @@
       "HN front page"
      ],
      "summary": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE).",
-     "why": "Provides an alternative to the Straight-Through Estimator for efficient neural network quantization.",
+     "why": "Improves neural network quantization optimization by replacing standard estimation with a rotated Fourier surrogate method.",
      "whySource": "llm",
      "publishedAt": "2026-12-02T21:29:11.000Z",
      "category": "research",
-     "score": 17.85
+     "score": 19.05
     },
     {
-     "id": "d499cbfade67042b",
-     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
+     "id": "arxiv:2612.12517",
+     "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+     "url": "https://arxiv.org/abs/2612.12517",
      "sourceIds": [
-      "hn-front",
-      "hn-top"
+      "hf-papers",
+      "arxiv-cs.CL"
      ],
      "sourceNames": [
-      "HN front page",
-      "Hacker News"
+      "HF Daily Papers",
+      "arXiv cs.CL"
      ],
-     "summary": "",
-     "why": "Offers historical and algorithmic insights from Donald Knuth on computer programming.",
+     "summary": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning.",
+     "why": "Enables full-duplex voice assistants to balance rapid response times with deep reasoning via an anchor-producer architecture.",
      "whySource": "llm",
-     "publishedAt": "2026-12-08T14:48:53.000Z",
-     "category": "news",
-     "score": 13.98
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "category": "research",
+     "score": 15.67
+    },
+    {
+     "id": "arxiv:2612.11880",
+     "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+     "url": "https://arxiv.org/abs/2612.11880",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series.",
+     "why": "Provides real-time generative video rendering from arbitrary visual references for interactive application use cases.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "category": "research",
+     "score": 15
+    },
+    {
+     "id": "arxiv:2612.12225",
+     "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+     "url": "https://arxiv.org/abs/2612.12225",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging.",
+     "why": "Enhances on-device image generation and editing efficiency through a hybrid diffusion transformer approach.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "category": "research",
+     "score": 14.39
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.11879",
+     "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+     "url": "https://arxiv.org/abs/2612.11879",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.LG"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.LG"
+     ],
+     "summary": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation.",
+     "why": "Accelerates post-training evaluation by predicting task vector reuse along pre-training trajectories without full SFT runs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "category": "research",
+     "score": 13.46
+    },
+    {
+     "id": "arxiv:2612.06757",
+     "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+     "url": "https://arxiv.org/abs/2612.06757",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.LG"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.LG"
+     ],
+     "summary": "On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence.",
+     "why": "Adapts on-policy post-training and curriculum learning to a model's evolving competence boundary.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "research",
+     "score": 12.62
     },
     {
      "id": "arxiv:2612.08204",
@@ -66,88 +147,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Modern generative models increasingly emphasize open-ended control through natural language. Yet, many real-world applications demand a different capability: the ability to precisely generate content according to a well-defined set of domain-specific attributes.",
-     "why": "Enables precise content generation according to well-defined, domain-specific attributes.",
+     "why": "Enriches pretrained generative models with precise structured attribute control for demanding domain-specific applications.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T00:00:00.000Z",
      "category": "research",
-     "score": 13.84
-    },
-    {
-     "id": "a94a24eb414990ba",
-     "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-     "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
-     "sourceIds": [
-      "hn-top"
-     ],
-     "sourceNames": [
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Highlights policy intersections through political donations related to AI companies.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-08T18:09:27.000Z",
-     "category": "news",
-     "score": 12.93
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.11712",
-     "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
-     "url": "https://arxiv.org/abs/2612.11712",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit.",
-     "why": "Generates editable 3D programs directly from a single image instead of dense meshes.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-07T00:00:00.000Z",
-     "category": "research",
-     "score": 11.61
-    },
-    {
-     "id": "arxiv:2612.06486",
-     "title": "MemCWM: Memory for Revisits in Code World Models",
-     "url": "https://arxiv.org/abs/2612.06486",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "A code world model keeps its world as code and renders it with a video model through a proxy of depth and semantic classes.",
-     "why": "Maintains code as a world model rendered through a video proxy for better tracking.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-03T00:00:00.000Z",
-     "category": "research",
-     "score": 10.74
-    },
-    {
-     "id": "arxiv:2612.10935",
-     "title": "ManyUp: Multi-View Any Feature Upsampling",
-     "url": "https://arxiv.org/abs/2612.10935",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency.",
-     "why": "Lifts visual foundation model features onto 3D geometry to improve open-world scene understanding.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T00:00:00.000Z",
-     "category": "research",
-     "score": 10.32
+     "score": 12.25
     }
    ]
   },
@@ -156,26 +160,43 @@
    "title": "Releases & tools",
    "entries": [
     {
-     "id": "bde8841b7e4fb8e3",
-     "title": "CohereLabs/cohere-transcribe-2.0-nano",
-     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+     "id": "59a89b432895de11",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "automatic-speech-recognition · transformers · 247 likes · 2,871 downloads",
-     "why": "Delivers a new automatic speech recognition model release for transformers.",
+     "summary": "image-text-to-text · transformers · 2,945 likes · 33,180 downloads",
+     "why": "Brings new image-text-to-text transformer capabilities to the Hugging Face trending models ecosystem.",
      "whySource": "llm",
-     "publishedAt": "2026-12-04T16:26:26.000Z",
+     "publishedAt": "2026-11-25T03:40:42.000Z",
      "category": "releases",
-     "score": 7.98
+     "score": 9.76
     },
     {
-     "id": "7c5ebfb95ca27fab",
-     "title": "erkamyaman/sleepytoken",
-     "url": "https://github.com/erkamyaman/sleepytoken",
+     "id": "c3885bfd56234a6b",
+     "title": "Amazon-FMR/Ergo",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · transformers · 2,845 likes · 35,188 downloads",
+     "why": "Adds a new text-generation transformer model to the Hugging Face trending ecosystem from Amazon-FMR.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-23T19:59:25.000Z",
+     "category": "releases",
+     "score": 9.74
+    },
+    {
+     "id": "7b9339fa56194ac7",
+     "title": "MayorBurst81/TanStack-AI-Toolkit",
+     "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
      "sourceIds": [
       "gh-trending-agents",
       "gh-trending-llm"
@@ -184,29 +205,12 @@
       "GitHub new repos: ai-agents",
       "GitHub new repos: llm"
      ],
-     "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. · Rust",
-     "why": "Automates turning leftover AI tokens and notes into working projects overnight.",
+     "summary": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+     "why": "Offers TypeScript developers streaming chat and agent tools across multiple providers via TanStack AI.",
      "whySource": "llm",
-     "publishedAt": "2026-12-08T11:07:44.000Z",
+     "publishedAt": "2026-12-09T13:14:34.000Z",
      "category": "releases",
-     "score": 7.95
-    },
-    {
-     "id": "1581ee31da8d1896",
-     "title": "michaelheina/threejs-cinematic-skill-for-agents",
-     "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
-     "sourceIds": [
-      "gh-trending-agents"
-     ],
-     "sourceNames": [
-      "GitHub new repos: ai-agents"
-     ],
-     "summary": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example. · JavaScript",
-     "why": "Equips coding agents with a skill to generate real-time cinematic scenes from pictures.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-04T14:33:25.000Z",
-     "category": "releases",
-     "score": 7.57
+     "score": 7.44
     }
    ]
   },
@@ -215,40 +219,39 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "ed1489c8631c87b3",
-     "title": "Scaling a coordinated response to critical vulnerabilities",
-     "url": "https://openai.com/index/vulnerability-response-with-ai",
+     "id": "8e6b1c07d0ac437b",
+     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
      "sourceIds": [
       "openai"
      ],
      "sourceNames": [
       "OpenAI"
      ],
-     "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-     "why": "Details how OpenAI uses Codex to coordinate vulnerability responses and test defenses.",
+     "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+     "why": "Applies OpenAI tools and Astra simulations to automotive design, aerodynamics, and crash component testing.",
      "whySource": "llm",
-     "publishedAt": "2026-12-08T18:00:00.000Z",
+     "publishedAt": "2026-12-09T16:00:00.000Z",
      "category": "labs",
-     "score": 5.86,
+     "score": 6.49,
      "readMinutes": 1
     },
     {
-     "id": "c3b59dc5a5a6dfe3",
-     "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-     "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+     "id": "4409914f7a1cc79b",
+     "title": "The political economy of multi-agent governance",
+     "url": "https://www.anthropic.com/research/multi-agent-governance",
      "sourceIds": [
-      "google-research"
+      "anthropic"
      ],
      "sourceNames": [
-      "Google Research"
+      "Anthropic"
      ],
-     "summary": "Climate & Sustainability",
-     "why": "Showcases global flood forecasting pilot efforts in collaboration with the WMO.",
+     "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+     "why": "Examines collective action failures in groups of AI agents and tests historical multi-human mitigations.",
      "whySource": "llm",
-     "publishedAt": "2026-12-08T22:34:04.000Z",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
      "category": "labs",
-     "score": 5.49,
-     "readMinutes": 1
+     "score": 5.45
     }
    ]
   },
@@ -256,6 +259,24 @@
    "key": "analysis",
    "title": "Analysis worth reading",
    "entries": [
+    {
+     "id": "c77f0a8b87206c17",
+     "title": "Exploring Perplexity and How to Pace the Frontier",
+     "url": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Two days ago AB 1 and SB 27 were introduced in California. I did an emergency RTFB (read the bill) and am happy to endorse both measures.",
+     "why": "Evaluates California bills AB 1 and SB 27 and their implications for frontier AI development pace.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T16:15:44.000Z",
+     "category": "blogs",
+     "score": 4.66,
+     "readMinutes": 50
+    },
     {
      "id": "9672368b3651f21c",
      "title": "RTFB: California Bills AB 1 and SB 27",
@@ -267,13 +288,19 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Welcome to this rare double edition of RTFB (Read the Bill).",
-     "why": "Analyzes specific legislative bills proposed in California affecting technology.",
+     "why": "Presents a double edition analysis focusing on recent California legislative bills and policy measures.",
      "whySource": "llm",
      "publishedAt": "2026-12-08T23:12:37.000Z",
      "category": "blogs",
-     "score": 4.63,
+     "score": 3.35,
      "readMinutes": 36
-    },
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
     {
      "id": "a61f8e5fa796a4f8",
      "title": "AI Research Into Cryptography Is Paused",
@@ -285,58 +312,34 @@
       "Don't Worry About the Vase"
      ],
      "summary": "We have decided to pause AI research, but only into cryptography.",
-     "why": "Examines a strategic decision to pause AI research specifically within cryptography.",
+     "why": "Announces a deliberate pause specifically directed at artificial intelligence research into cryptography.",
      "whySource": "llm",
      "publishedAt": "2026-12-07T22:03:20.000Z",
      "category": "blogs",
-     "score": 2.85,
+     "score": 2.07,
      "readMinutes": 20
-    }
-   ]
-  },
-  {
-   "key": "deep-read",
-   "title": "One deep read",
-   "entries": [
-    {
-     "id": "a273fdea7cef82c8",
-     "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
-     "url": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
-     "sourceIds": [
-      "chinai"
-     ],
-     "sourceNames": [
-      "ChinAI"
-     ],
-     "summary": "Greetings from a world where…",
-     "why": "Evaluates the capacity of Chinese chip firms to replace Nvidia hardware.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-07T12:21:30.000Z",
-     "category": "blogs",
-     "score": 1.89,
-     "readMinutes": 10
     }
    ]
   }
  ],
  "itemIds": [
   "arxiv:2612.00568",
-  "d499cbfade67042b",
+  "arxiv:2612.12517",
+  "arxiv:2612.11880",
+  "arxiv:2612.12225",
+  "arxiv:2612.11879",
+  "arxiv:2612.06757",
   "arxiv:2612.08204",
-  "a94a24eb414990ba",
-  "arxiv:2612.11712",
-  "arxiv:2612.06486",
-  "arxiv:2612.10935",
-  "bde8841b7e4fb8e3",
-  "7c5ebfb95ca27fab",
-  "1581ee31da8d1896",
-  "ed1489c8631c87b3",
-  "c3b59dc5a5a6dfe3",
+  "59a89b432895de11",
+  "c3885bfd56234a6b",
+  "7b9339fa56194ac7",
+  "8e6b1c07d0ac437b",
+  "4409914f7a1cc79b",
+  "c77f0a8b87206c17",
   "9672368b3651f21c",
-  "a61f8e5fa796a4f8",
-  "a273fdea7cef82c8"
+  "a61f8e5fa796a4f8"
  ],
- "deepReadId": "a273fdea7cef82c8",
+ "deepReadId": "a61f8e5fa796a4f8",
  "llm": {
   "enabled": true,
   "ok": true
