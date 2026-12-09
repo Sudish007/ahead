@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T03:13:13.977Z",
+ "wordCount": 733,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments span foundational model deployment, algorithmic improvements, and regulatory intersections. In neural network optimization, a novel approach addresses the limitations of the Straight-Through Estimator with the Rotated Fourier Surrogate for efficient quantization. For generative systems, new research introduces methods to enrich pretrained generators with structured attribute control, moving beyond open-ended natural language prompts to meet domain-specific requirements. In 3D vision and code generation, developments include feedforward 3D program generation from a single image and new memory frameworks for code world models. Meanwhile, infrastructure and tooling releases feature automatic speech recognition updates from CohereLabs, an agent skill for cinematic Three.js scenes, and projects designed to utilize leftover tokens. Policy discussions and industry analyses also highlight important intersections between political donations, legislative bills in California, and strategic pauses in specific cryptographic AI research domains, providing researchers and founders with a comprehensive view of current technical and ecosystem shifts.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "arxiv:2612.00568",
+     "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+     "url": "https://arxiv.org/abs/2612.00568",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50736518",
+     "sourceIds": [
+      "hf-papers",
+      "hn-front"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "HN front page"
+     ],
+     "summary": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE).",
+     "why": "Provides an alternative to the Straight-Through Estimator for efficient neural network quantization.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T21:29:11.000Z",
+     "category": "research",
+     "score": 17.85
+    },
+    {
+     "id": "d499cbfade67042b",
+     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Offers historical and algorithmic insights from Donald Knuth on computer programming.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T14:48:53.000Z",
+     "category": "news",
+     "score": 13.98
+    },
+    {
+     "id": "arxiv:2612.08204",
+     "title": "Be Precise: Enriching Pretrained Generators with Structured Attribute Control",
+     "url": "https://arxiv.org/abs/2612.08204",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Modern generative models increasingly emphasize open-ended control through natural language. Yet, many real-world applications demand a different capability: the ability to precisely generate content according to a well-defined set of domain-specific attributes.",
+     "why": "Enables precise content generation according to well-defined, domain-specific attributes.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "research",
+     "score": 13.84
+    },
+    {
+     "id": "a94a24eb414990ba",
+     "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+     "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights policy intersections through political donations related to AI companies.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T18:09:27.000Z",
+     "category": "news",
+     "score": 12.93
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.11712",
+     "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+     "url": "https://arxiv.org/abs/2612.11712",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit.",
+     "why": "Generates editable 3D programs directly from a single image instead of dense meshes.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "category": "research",
+     "score": 11.61
+    },
+    {
+     "id": "arxiv:2612.06486",
+     "title": "MemCWM: Memory for Revisits in Code World Models",
+     "url": "https://arxiv.org/abs/2612.06486",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "A code world model keeps its world as code and renders it with a video model through a proxy of depth and semantic classes.",
+     "why": "Maintains code as a world model rendered through a video proxy for better tracking.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T00:00:00.000Z",
+     "category": "research",
+     "score": 10.74
+    },
+    {
+     "id": "arxiv:2612.10935",
+     "title": "ManyUp: Multi-View Any Feature Upsampling",
+     "url": "https://arxiv.org/abs/2612.10935",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency.",
+     "why": "Lifts visual foundation model features onto 3D geometry to improve open-world scene understanding.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "category": "research",
+     "score": 10.32
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "bde8841b7e4fb8e3",
+     "title": "CohereLabs/cohere-transcribe-2.0-nano",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "automatic-speech-recognition · transformers · 247 likes · 2,871 downloads",
+     "why": "Delivers a new automatic speech recognition model release for transformers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T16:26:26.000Z",
+     "category": "releases",
+     "score": 7.98
+    },
+    {
+     "id": "7c5ebfb95ca27fab",
+     "title": "erkamyaman/sleepytoken",
+     "url": "https://github.com/erkamyaman/sleepytoken",
+     "sourceIds": [
+      "gh-trending-agents",
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents",
+      "GitHub new repos: llm"
+     ],
+     "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. · Rust",
+     "why": "Automates turning leftover AI tokens and notes into working projects overnight.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T11:07:44.000Z",
+     "category": "releases",
+     "score": 7.95
+    },
+    {
+     "id": "1581ee31da8d1896",
+     "title": "michaelheina/threejs-cinematic-skill-for-agents",
+     "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example. · JavaScript",
+     "why": "Equips coding agents with a skill to generate real-time cinematic scenes from pictures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T14:33:25.000Z",
+     "category": "releases",
+     "score": 7.57
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "ed1489c8631c87b3",
+     "title": "Scaling a coordinated response to critical vulnerabilities",
+     "url": "https://openai.com/index/vulnerability-response-with-ai",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+     "why": "Details how OpenAI uses Codex to coordinate vulnerability responses and test defenses.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T18:00:00.000Z",
+     "category": "labs",
+     "score": 5.86,
+     "readMinutes": 1
+    },
+    {
+     "id": "c3b59dc5a5a6dfe3",
+     "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+     "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+     "sourceIds": [
+      "google-research"
+     ],
+     "sourceNames": [
+      "Google Research"
+     ],
+     "summary": "Climate & Sustainability",
+     "why": "Showcases global flood forecasting pilot efforts in collaboration with the WMO.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T22:34:04.000Z",
+     "category": "labs",
+     "score": 5.49,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "9672368b3651f21c",
+     "title": "RTFB: California Bills AB 1 and SB 27",
+     "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Welcome to this rare double edition of RTFB (Read the Bill).",
+     "why": "Analyzes specific legislative bills proposed in California affecting technology.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T23:12:37.000Z",
+     "category": "blogs",
+     "score": 4.63,
+     "readMinutes": 36
+    },
+    {
+     "id": "a61f8e5fa796a4f8",
+     "title": "AI Research Into Cryptography Is Paused",
+     "url": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "We have decided to pause AI research, but only into cryptography.",
+     "why": "Examines a strategic decision to pause AI research specifically within cryptography.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T22:03:20.000Z",
+     "category": "blogs",
+     "score": 2.85,
+     "readMinutes": 20
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "a273fdea7cef82c8",
+     "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
+     "url": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
+     "sourceIds": [
+      "chinai"
+     ],
+     "sourceNames": [
+      "ChinAI"
+     ],
+     "summary": "Greetings from a world where…",
+     "why": "Evaluates the capacity of Chinese chip firms to replace Nvidia hardware.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T12:21:30.000Z",
+     "category": "blogs",
+     "score": 1.89,
+     "readMinutes": 10
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "arxiv:2612.00568",
+  "d499cbfade67042b",
+  "arxiv:2612.08204",
+  "a94a24eb414990ba",
+  "arxiv:2612.11712",
+  "arxiv:2612.06486",
+  "arxiv:2612.10935",
+  "bde8841b7e4fb8e3",
+  "7c5ebfb95ca27fab",
+  "1581ee31da8d1896",
+  "ed1489c8631c87b3",
+  "c3b59dc5a5a6dfe3",
+  "9672368b3651f21c",
+  "a61f8e5fa796a4f8",
+  "a273fdea7cef82c8"
+ ],
+ "deepReadId": "a273fdea7cef82c8",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
