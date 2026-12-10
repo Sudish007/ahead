@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T12:57:52.546Z",
+ "wordCount": 754,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Recent developments across artificial intelligence highlight important technical progress and systemic challenges spanning vision models, infrastructure resource demands, and model capabilities. Vision-language models are increasingly evaluated on their ability to perceive complex human psychological and physiological states from facial cues. In parallel, new research examines the precise energy, water, and emissions footprints associated with answering queries on conversational platforms like ChatGPT and Codex. Coding agents are expanding beyond traditional software development to power media production, interactive world building, and physical control applications. Meanwhile, multimodal large language models are gaining refined pixel-level perception and object tokenization abilities, allowing systems to learn region understanding and mask generation through standard next-token prediction without architectural modifications. Additional releases and foundational architectural work, such as native causal vision encoders scaling to millions of tokens and new open models, continue to shape the practical boundaries of modern machine learning research and deployment.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "arxiv:2612.13820",
+     "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+     "url": "https://arxiv.org/abs/2612.13820",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion.",
+     "why": "Evaluates how vision-language models infer human psychological and physiological states from video cues.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "category": "research",
+     "score": 17.67
+    },
+    {
+     "id": "d07834eb3d561c92",
+     "title": "How much water and electricity does AI use?",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
+     "sourceIds": [
+      "openai",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "Hacker News"
+     ],
+     "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+     "why": "Provides new research estimating the energy, water, and emissions used for ChatGPT and Codex queries.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T09:00:00.000Z",
+     "category": "labs",
+     "score": 17.13,
+     "readMinutes": 1
+    },
+    {
+     "id": "arxiv:2612.11844",
+     "title": "Coding2Anything",
+     "url": "https://arxiv.org/abs/2612.11844",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control.",
+     "why": "Extends coding agent generation capabilities into media production, interactive world building, and physical control.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "category": "research",
+     "score": 16.68
+    },
+    {
+     "id": "arxiv:2612.14240",
+     "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+     "url": "https://arxiv.org/abs/2612.14240",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction.",
+     "why": "Enables MLLMs to learn region understanding and mask generation through discrete object tokens.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "category": "research",
+     "score": 15.82
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.11463",
+     "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+     "url": "https://arxiv.org/abs/2612.11463",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics.",
+     "why": "Introduces a native causal vision encoder scaling to millions of tokens with constant history memory.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "category": "research",
+     "score": 12.57
+    },
+    {
+     "id": "arxiv:2612.14085",
+     "title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
+     "url": "https://arxiv.org/abs/2612.14085",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Multi-turn image editing requires each new edit to follow its instruction while preserving earlier modifications and unrelated image content.",
+     "why": "Addresses multi-turn image editing challenges in preserving earlier modifications and unrelated content.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T23:22:02.000Z",
+     "category": "research",
+     "score": 12.45
+    },
+    {
+     "id": "arxiv:2612.14317",
+     "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+     "url": "https://arxiv.org/abs/2612.14317",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens.",
+     "why": "Measures the writability and reconstruction fidelity of acoustic codec and semantic speech tokens.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "category": "research",
+     "score": 11.86
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "c780fca3156bd7ac",
+     "title": "Nanbeige/Nanbeige4.3-3B",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · transformers · 548 likes · 2,847 downloads",
+     "why": "Highlights trending text-generation transformer models within the broader open-source ecosystem.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T01:40:01.000Z",
+     "category": "releases",
+     "score": 8.55
+    },
+    {
+     "id": "cb0754a303e1f280",
+     "title": "jesdga/Qwen4-35B-A3B-Basalt",
+     "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "basalt · 545 likes · 3,040,247 downloads",
+     "why": "Showcases high download volumes and community interest for specialized transformer releases.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T10:01:59.000Z",
+     "category": "releases",
+     "score": 8.55
+    },
+    {
+     "id": "e8dd2d0261d0e0fb",
+     "title": "ideogram-ai/Ideogram-4.6-dev",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-to-image · diffusers · 490 likes · 1,481 downloads",
+     "why": "Provides updated image-to-image diffusers for generation workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T19:10:20.000Z",
+     "category": "releases",
+     "score": 8.47
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "9aaa3714ce73d712",
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+     "why": "Introduces in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T18:00:00.000Z",
+     "category": "labs",
+     "score": 4.86,
+     "readMinutes": 1
+    },
+    {
+     "id": "83f53d7fcbd43b0d",
+     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+     "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+     "sourceIds": [
+      "hf-blog"
+     ],
+     "sourceNames": [
+      "Hugging Face Blog"
+     ],
+     "summary": "",
+     "why": "Delivers more accurate multilingual speech recognition ranging from phone to GPU deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T09:18:08.000Z",
+     "category": "labs",
+     "score": 4.66
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "4daef176c07e04a6",
+     "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+     "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+     "sourceIds": [
+      "semianalysis"
+     ],
+     "sourceNames": [
+      "SemiAnalysis"
+     ],
+     "summary": "VLSI 2026 Roundup",
+     "why": "Surveys advanced semiconductor manufacturing nodes, High-NA EUV stitching, and memory architectures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T02:40:53.000Z",
+     "category": "blogs",
+     "score": 5.74,
+     "readMinutes": 141
+    },
+    {
+     "id": "3ab1f70fc2842d70",
+     "title": "The Stop AI Now (SAIN) Plan",
+     "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "This is a copy of my essay The SAIN Plan.",
+     "why": "Outlines alignment-focused proposals concerning artificial intelligence development policies.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T04:27:28.000Z",
+     "category": "blogs",
+     "score": 3.4,
+     "readMinutes": 47
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "a273fdea7cef82c8",
+     "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
+     "url": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
+     "sourceIds": [
+      "chinai"
+     ],
+     "sourceNames": [
+      "ChinAI"
+     ],
+     "summary": "Greetings from a world where…",
+     "why": "Analyzes the competitive positioning and constraints of Chinese chip firms attempting to replace Nvidia hardware.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T12:21:30.000Z",
+     "category": "blogs",
+     "score": 0.99,
+     "readMinutes": 10
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "arxiv:2612.13820",
+  "d07834eb3d561c92",
+  "arxiv:2612.11844",
+  "arxiv:2612.14240",
+  "arxiv:2612.11463",
+  "arxiv:2612.14085",
+  "arxiv:2612.14317",
+  "c780fca3156bd7ac",
+  "cb0754a303e1f280",
+  "e8dd2d0261d0e0fb",
+  "9aaa3714ce73d712",
+  "83f53d7fcbd43b0d",
+  "4daef176c07e04a6",
+  "3ab1f70fc2842d70",
+  "a273fdea7cef82c8"
+ ],
+ "deepReadId": "a273fdea7cef82c8",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
