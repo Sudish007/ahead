@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T08:53:30.841Z",
+ "wordCount": 846,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments span structural multimodal generation, biological mapping, open tooling, and economic scaling projections. Qwen-SVG introduces unified vision-language-audio generation via pure code representation, while StruC addresses structured SVG generation using contour latent flow to recover editable vector graphics from raster images. In biology, AlphaFold Kinome maps internal cellular wiring through 3D protein structures across six species, providing new structural insights for researchers. Meanwhile, open-source releases continue to expand with tools like 51bodila/all-uncensored-ai enabling local deployment via Ollama, and ideogram-ai/Ideogram-4.6-dev-Comfy offering advanced image-to-image capabilities. In infrastructure and economics, OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund for San Francisco housing projects, and analysis from Epoch AI Gradient Updates highlights exponential revenue trajectories that could reach substantial milestones if current trends persist. Together, these updates reflect continued technical maturation across multimodal generation, structural biology, and industry scaling.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "arxiv:2612.15631",
+     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+     "url": "https://arxiv.org/abs/2612.15631",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases.",
+     "why": "Explores unified multimodal generation using pure code representation for language, vision, and audio.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "category": "research",
+     "score": 16.33
+    },
+    {
+     "id": "f3b98ebd5cc3efb0",
+     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50838361",
+     "sourceIds": [
+      "deepmind",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Google DeepMind",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+     "why": "Maps internal cellular signaling across multiple species using 3D protein structure data.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T13:59:25.000Z",
+     "category": "labs",
+     "score": 16.03,
+     "readMinutes": 1
+    },
+    {
+     "id": "arxiv:2612.15910",
+     "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+     "url": "https://arxiv.org/abs/2612.15910",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance.",
+     "why": "Recovers editable vector graphics from raster images via contour latent flows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "category": "research",
+     "score": 15.67
+    },
+    {
+     "id": "arxiv:2612.16310",
+     "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+     "url": "https://arxiv.org/abs/2612.16310",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training.",
+     "why": "Improves efficient generation mechanisms in semi-continuous diffusion language models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 15.42
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.15683",
+     "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+     "url": "https://arxiv.org/abs/2612.15683",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation.",
+     "why": "Provides a large-scale 4D dataset and markerless pipeline for human-object interactions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "category": "research",
+     "score": 14.74
+    },
+    {
+     "id": "arxiv:2612.17119",
+     "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+     "url": "https://arxiv.org/abs/2612.17119",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge.",
+     "why": "Enhances interpretability by tackling cost-efficient agentic explanation of sparse autoencoder features.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 13.74
+    },
+    {
+     "id": "arxiv:2612.17246",
+     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+     "url": "https://arxiv.org/abs/2612.17246",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image.",
+     "why": "Addresses how large foundation models handle and express latent knowledge during tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 12.91
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "1455d097792e4218",
+     "title": "51bodila/all-uncensored-ai",
+     "url": "https://github.com/51bodila/all-uncensored-ai",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama.",
+     "why": "Enables automated installation and tuning of uncensored AI models directly on local devices.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T16:25:28.000Z",
+     "category": "releases",
+     "score": 9.7
+    },
+    {
+     "id": "fd31551531dd98a8",
+     "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-to-image · diffusion-single-file · 463 likes · 28,623 downloads",
+     "why": "Provides new image-to-image diffusion capabilities for developers and researchers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T17:02:52.000Z",
+     "category": "releases",
+     "score": 8.43
+    },
+    {
+     "id": "3775c703c07d960c",
+     "title": "warpdotdev/open-factory-spec",
+     "url": "https://github.com/warpdotdev/open-factory-spec",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
+     "why": "Offers an open, declarative specification for building software factories.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T22:12:08.000Z",
+     "category": "releases",
+     "score": 8.17
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "a66c1182f9780ed0",
+     "title": "Accurate, robust transcription for real-world audio",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "sourceIds": [
+      "deepmind"
+     ],
+     "sourceNames": [
+      "Google DeepMind"
+     ],
+     "summary": "",
+     "why": "Delivers accurate and robust speech transcription designed for real-world audio environments.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T17:06:40.000Z",
+     "category": "labs",
+     "score": 5.17
+    },
+    {
+     "id": "41662e5aecd5b067",
+     "title": "Investing in San Francisco",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+     "why": "Commits significant capital to help stalled housing projects break ground in San Francisco.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T15:00:00.000Z",
+     "category": "labs",
+     "score": 4.96,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "4334e104e27bd87e",
+     "title": "What happens if AI revenue growth doesn't slow?",
+     "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+     "sourceIds": [
+      "epoch-gradient-updates"
+     ],
+     "sourceNames": [
+      "Epoch AI Gradient Updates"
+     ],
+     "summary": "Analysts expect a slowdown, but extending the current trend gives $500 billion to $1 trillion by the end of 2027",
+     "why": "Analyzes potential long-term revenue growth trajectories for artificial intelligence markets.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T18:26:05.000Z",
+     "category": "blogs",
+     "score": 3.79,
+     "readMinutes": 13
+    },
+    {
+     "id": "068e05d9b3e7184f",
+     "title": "AI #198: Introduction to Cryptography",
+     "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the",
+     "why": "Summarizes recent AI news stories and foundational cryptographic developments.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T14:38:07.000Z",
+     "category": "blogs",
+     "score": 3.52,
+     "readMinutes": 73
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "d03d782adc9e39a1",
+     "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+     "url": "https://latent.space/p/decision-models-security/",
+     "sourceIds": [
+      "latentspace"
+     ],
+     "sourceNames": [
+      "Latent Space"
+     ],
+     "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+     "why": "Evaluates decision models on security metrics like blocking hijacked tool calls.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T14:00:00.000Z",
+     "category": "blogs",
+     "score": 3.48,
+     "readMinutes": 11
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "arxiv:2612.15631",
+  "f3b98ebd5cc3efb0",
+  "arxiv:2612.15910",
+  "arxiv:2612.16310",
+  "arxiv:2612.15683",
+  "arxiv:2612.17119",
+  "arxiv:2612.17246",
+  "1455d097792e4218",
+  "fd31551531dd98a8",
+  "3775c703c07d960c",
+  "a66c1182f9780ed0",
+  "41662e5aecd5b067",
+  "4334e104e27bd87e",
+  "068e05d9b3e7184f",
+  "d03d782adc9e39a1"
+ ],
+ "deepReadId": "d03d782adc9e39a1",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
