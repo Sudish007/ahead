@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T05:05:20.554Z",
+ "wordCount": 737,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments span flagship model releases, regulatory debates, robotics advancements, and foundational research. OpenAI has introduced GPT‑6.3 Astra as its new flagship model for demanding workloads, while Anthropic published updates to its August Risk Report covering alignment and automated AI research risks, coinciding with discussions surrounding the TRACE Act. In robotics and vision, researchers introduced MiDiVLA to pretrain vision-language-action models using multi-scale decoupled latent actions from internet videos, overcoming teleoperation bottlenecks. Additionally, new approaches in image generation explore language model programs for better image diffusion via Code as Pixels, and Google DeepMind released CANOS tools to help relieve power grid congestion in milliseconds. These updates collectively highlight a rapidly evolving landscape across frontier capabilities, safety policy, and infrastructural optimization.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "c530ccf1893932c2",
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
+     "sourceIds": [
+      "openai",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+     "why": "GPT‑6.3 Astra arrives as a new flagship model designed to handle the hardest enterprise and research workloads.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T18:57:48.000Z",
+     "category": "labs",
+     "score": 19.74,
+     "readMinutes": 1
+    },
+    {
+     "id": "1b61f1688c13977e",
+     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+     "url": "https://www.anthropic.com/news/risk-report-updates",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
+     "sourceIds": [
+      "anthropic",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "Hacker News"
+     ],
+     "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+     "why": "Anthropic updates risk assessments on catastrophic misalignment and automated AI research and development.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "labs",
+     "score": 16.32
+    },
+    {
+     "id": "0e6525780b25591f",
+     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "The TRACE Act discussion sparks major community debate regarding open-weight large language models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T12:28:05.000Z",
+     "category": "news",
+     "score": 14.83
+    },
+    {
+     "id": "arxiv:2612.16918",
+     "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+     "url": "https://arxiv.org/abs/2612.16918",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability.",
+     "why": "MiDiVLA scales robotic vision-language-action models by leveraging internet videos instead of scarce teleoperated trajectories.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 13.74
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.17346",
+     "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+     "url": "https://arxiv.org/abs/2612.17346",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure.",
+     "why": "Code as Pixels uses language model programs to improve structure and layout in image diffusion models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 13.57
+    },
+    {
+     "id": "arxiv:2612.16984",
+     "title": "Can Coding Agents Build Search Engines?",
+     "url": "https://arxiv.org/abs/2612.16984",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios?",
+     "why": "This work explores whether autonomous coding agents can successfully build functional search engines in real-world settings.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 13.48
+    },
+    {
+     "id": "arxiv:2612.17335",
+     "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+     "url": "https://arxiv.org/abs/2612.17335",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive.",
+     "why": "Feed-forward 3D Gaussian Splatting enables scalable reconstruction and updates for long video sequences.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 13.38
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "479aad624a0c9377",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 8,635 likes · 244,580 downloads",
+     "why": "Qwen4-35B-A3B provides a new image-text-to-text model option for open-source developers and researchers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T02:45:46.000Z",
+     "category": "releases",
+     "score": 10.54
+    },
+    {
+     "id": "1ceec18528e49475",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 3,476 likes · 24,144,575 downloads",
+     "why": "The GGUF quantization of Qwen4-35B-A3B makes the new multimodal model accessible for local deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T04:11:31.000Z",
+     "category": "releases",
+     "score": 9.88
+    },
+    {
+     "id": "90bc6e93b115ab02",
+     "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+     "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 416 likes · 453,036 downloads",
+     "why": "Cyber-GGUF offers another specialized variant of the Qwen4-35B-A3B release for community use.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T23:56:07.000Z",
+     "category": "releases",
+     "score": 8.35
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "7ca95df875c0ffa1",
+     "title": "Easing power grid congestion",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "sourceIds": [
+      "deepmind"
+     ],
+     "sourceNames": [
+      "Google DeepMind"
+     ],
+     "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+     "why": "CANOS-PST and CANOS-Switch assist grid operators in alleviating power grid congestion with millisecond response times.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T14:59:34.000Z",
+     "category": "labs",
+     "score": 5.34,
+     "readMinutes": 1
+    },
+    {
+     "id": "5333c8c95fdbd25e",
+     "title": "10 years: From a landmark paper to one million AI eye screenings",
+     "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+     "sourceIds": [
+      "google-research"
+     ],
+     "sourceNames": [
+      "Google Research"
+     ],
+     "summary": "Health & Bioscience",
+     "why": "Google Research marks a milestone of reaching one million AI eye screenings over ten years.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T17:00:02.000Z",
+     "category": "labs",
+     "score": 4.75,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "a7208fde36aa40ae",
+     "title": "Advice for new people in ML",
+     "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+     "sourceIds": [
+      "interconnects"
+     ],
+     "sourceNames": [
+      "Interconnects"
+     ],
+     "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+     "why": "This talk offers practical career and research advice for newcomers entering the machine learning field.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T14:29:50.000Z",
+     "category": "blogs",
+     "score": 5.29,
+     "readMinutes": 13
+    },
+    {
+     "id": "3dd5d1a8d1ed097a",
+     "title": "Pivots, Warnings and Revealed Preferences",
+     "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "The warnings are not getting less ominous, or less timely.",
+     "why": "An analysis of current industry pivots and warnings reflects the shifting priorities of AI labs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T17:23:03.000Z",
+     "category": "blogs",
+     "score": 3.99,
+     "readMinutes": 23
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "6c1de61e4d99fe49",
+     "title": "Ambitious mechanistic estimation",
+     "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system.[1] Many of the ideas here are ones we have been discussing for several years, but we now have a clearer…",
+     "why": "ARC outlines a mechanistic estimation approach aimed at indefinitely scalable alignment for advanced AI systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T16:51:10.000Z",
+     "category": "blogs",
+     "score": 3.16,
+     "readMinutes": 118
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "c530ccf1893932c2",
+  "1b61f1688c13977e",
+  "0e6525780b25591f",
+  "arxiv:2612.16918",
+  "arxiv:2612.17346",
+  "arxiv:2612.16984",
+  "arxiv:2612.17335",
+  "479aad624a0c9377",
+  "1ceec18528e49475",
+  "90bc6e93b115ab02",
+  "7ca95df875c0ffa1",
+  "5333c8c95fdbd25e",
+  "a7208fde36aa40ae",
+  "3dd5d1a8d1ed097a",
+  "6c1de61e4d99fe49"
+ ],
+ "deepReadId": "6c1de61e4d99fe49",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}

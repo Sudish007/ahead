@@ -1,29 +1,31 @@
 {
- "generatedAt": "2026-12-11T08:53:30.841Z",
- "durationMs": 10565,
- "itemCount": 1354,
- "newItemCount": 346,
+ "generatedAt": "2026-12-12T05:05:20.554Z",
+ "durationMs": 9142,
+ "itemCount": 1229,
+ "newItemCount": 165,
  "trimmedForSize": 0,
  "sources": {
   "arxiv-cs.LG": {
    "name": "arXiv cs.LG",
    "category": "research",
    "status": "ok",
-   "fetched": 363,
+   "fetched": 100,
    "kept": 60,
-   "skipped": 303,
-   "ms": 334,
-   "httpStatus": 200
+   "skipped": 40,
+   "ms": 440,
+   "httpStatus": 200,
+   "note": "api fallback"
   },
   "arxiv-cs.CL": {
    "name": "arXiv cs.CL",
    "category": "research",
    "status": "ok",
-   "fetched": 155,
+   "fetched": 100,
    "kept": 60,
-   "skipped": 95,
-   "ms": 1076,
-   "httpStatus": 200
+   "skipped": 40,
+   "ms": 3316,
+   "httpStatus": 200,
+   "note": "api fallback"
   },
   "arxiv-cs.AI": {
    "name": "arXiv cs.AI",
@@ -32,18 +34,19 @@
    "fetched": 403,
    "kept": 60,
    "skipped": 343,
-   "ms": 2125,
+   "ms": 2116,
    "httpStatus": 200
   },
   "arxiv-cs.CV": {
    "name": "arXiv cs.CV",
    "category": "research",
    "status": "ok",
-   "fetched": 308,
+   "fetched": 100,
    "kept": 60,
-   "skipped": 248,
-   "ms": 3085,
-   "httpStatus": 200
+   "skipped": 40,
+   "ms": 6315,
+   "httpStatus": 200,
+   "note": "api fallback"
   },
   "hf-papers": {
    "name": "HF Daily Papers",
@@ -52,7 +55,7 @@
    "fetched": 100,
    "kept": 60,
    "skipped": 40,
-   "ms": 343,
+   "ms": 193,
    "httpStatus": 200,
    "homepage": "https://huggingface.co/papers"
   },
@@ -60,10 +63,10 @@
    "name": "Hacker News",
    "category": "news",
    "status": "ok",
-   "fetched": 59,
-   "kept": 22,
-   "skipped": 37,
-   "ms": 453,
+   "fetched": 52,
+   "kept": 12,
+   "skipped": 40,
+   "ms": 314,
    "httpStatus": 200
   },
   "hn-front": {
@@ -71,9 +74,9 @@
    "category": "news",
    "status": "ok",
    "fetched": 30,
-   "kept": 11,
-   "skipped": 19,
-   "ms": 526,
+   "kept": 8,
+   "skipped": 22,
+   "ms": 469,
    "httpStatus": 200
   },
   "reddit": {
@@ -83,29 +86,29 @@
    "fetched": 0,
    "kept": 0,
    "skipped": 0,
-   "ms": 105,
+   "ms": 125,
    "httpStatus": 404,
    "error": "HTTP 404",
-   "detail": "server=snooserv; content-type=application/atom+xml; charset=UTF-8; body=\"2026-12-11T08:53:31Z https://rss.reddit.com/ Not Found\""
+   "detail": "server=snooserv; content-type=application/atom+xml; charset=UTF-8; body=\"2026-12-12T05:05:21Z https://rss.reddit.com/ Not Found\""
   },
   "openai": {
    "name": "OpenAI",
    "category": "labs",
    "status": "ok",
-   "fetched": 1457,
-   "kept": 12,
-   "skipped": 1445,
-   "ms": 202,
+   "fetched": 1459,
+   "kept": 13,
+   "skipped": 1446,
+   "ms": 184,
    "httpStatus": 200
   },
   "anthropic": {
    "name": "Anthropic",
    "category": "labs",
    "status": "ok",
-   "fetched": 619,
-   "kept": 6,
-   "skipped": 613,
-   "ms": 347,
+   "fetched": 622,
+   "kept": 5,
+   "skipped": 617,
+   "ms": 424,
    "httpStatus": 200,
    "homepage": "https://www.anthropic.com/news"
   },
@@ -114,9 +117,9 @@
    "category": "labs",
    "status": "ok",
    "fetched": 100,
-   "kept": 3,
-   "skipped": 97,
-   "ms": 242,
+   "kept": 4,
+   "skipped": 96,
+   "ms": 179,
    "httpStatus": 200
   },
   "google-research": {
@@ -126,7 +129,7 @@
    "fetched": 100,
    "kept": 2,
    "skipped": 98,
-   "ms": 558,
+   "ms": 399,
    "httpStatus": 200
   },
   "meta-newsroom-ai": {
@@ -136,7 +139,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 184,
+   "ms": 84,
    "httpStatus": 200
   },
   "meta-engineering-ai": {
@@ -146,7 +149,7 @@
    "fetched": 9,
    "kept": 0,
    "skipped": 9,
-   "ms": 142,
+   "ms": 86,
    "httpStatus": 200
   },
   "microsoft-research": {
@@ -156,7 +159,7 @@
    "fetched": 10,
    "kept": 1,
    "skipped": 9,
-   "ms": 297,
+   "ms": 189,
    "httpStatus": 200
   },
   "nvidia-dev": {
@@ -164,19 +167,19 @@
    "category": "labs",
    "status": "ok",
    "fetched": 100,
-   "kept": 9,
-   "skipped": 91,
-   "ms": 195,
+   "kept": 8,
+   "skipped": 92,
+   "ms": 211,
    "httpStatus": 200
   },
   "hf-blog": {
    "name": "Hugging Face Blog",
    "category": "labs",
    "status": "ok",
-   "fetched": 935,
-   "kept": 12,
-   "skipped": 923,
-   "ms": 113,
+   "fetched": 937,
+   "kept": 13,
+   "skipped": 924,
+   "ms": 72,
    "httpStatus": 200
   },
   "allenai": {
@@ -186,7 +189,7 @@
    "fetched": 25,
    "kept": 3,
    "skipped": 22,
-   "ms": 379,
+   "ms": 362,
    "httpStatus": 200
   },
   "mistral": {
@@ -196,17 +199,17 @@
    "fetched": 99,
    "kept": 0,
    "skipped": 99,
-   "ms": 107,
+   "ms": 113,
    "httpStatus": 200
   },
   "transformer-circuits": {
    "name": "Transformer Circuits",
    "category": "labs",
-   "status": "empty",
-   "fetched": 58,
-   "kept": 0,
+   "status": "ok",
+   "fetched": 59,
+   "kept": 1,
    "skipped": 58,
-   "ms": 94,
+   "ms": 290,
    "httpStatus": 200
   },
   "lilog": {
@@ -216,7 +219,7 @@
    "fetched": 53,
    "kept": 0,
    "skipped": 53,
-   "ms": 61,
+   "ms": 68,
    "httpStatus": 200
   },
   "interconnects": {
@@ -224,9 +227,9 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 20,
-   "kept": 1,
-   "skipped": 19,
-   "ms": 165,
+   "kept": 2,
+   "skipped": 18,
+   "ms": 86,
    "httpStatus": 200
   },
   "raschka": {
@@ -236,7 +239,7 @@
    "fetched": 20,
    "kept": 0,
    "skipped": 20,
-   "ms": 239,
+   "ms": 168,
    "httpStatus": 200
   },
   "simonw": {
@@ -246,7 +249,7 @@
    "fetched": 30,
    "kept": 10,
    "skipped": 20,
-   "ms": 237,
+   "ms": 137,
    "httpStatus": 200
   },
   "chiphuyen": {
@@ -256,7 +259,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 375,
+   "ms": 184,
    "httpStatus": 200
   },
   "eugeneyan": {
@@ -266,7 +269,7 @@
    "fetched": 215,
    "kept": 0,
    "skipped": 215,
-   "ms": 175,
+   "ms": 111,
    "httpStatus": 200
   },
   "hamel": {
@@ -276,7 +279,7 @@
    "fetched": 20,
    "kept": 0,
    "skipped": 20,
-   "ms": 138,
+   "ms": 184,
    "httpStatus": 200
   },
   "semianalysis": {
@@ -284,9 +287,9 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 20,
-   "kept": 2,
-   "skipped": 18,
-   "ms": 209,
+   "kept": 1,
+   "skipped": 19,
+   "ms": 173,
    "httpStatus": 200
   },
   "importai": {
@@ -296,7 +299,7 @@
    "fetched": 20,
    "kept": 1,
    "skipped": 19,
-   "ms": 402,
+   "ms": 451,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -305,9 +308,9 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 20,
-   "kept": 13,
-   "skipped": 7,
-   "ms": 294,
+   "kept": 12,
+   "skipped": 8,
+   "ms": 249,
    "httpStatus": 200,
    "note": "redirected to https://latent.space/feed"
   },
@@ -318,7 +321,7 @@
    "fetched": 20,
    "kept": 7,
    "skipped": 13,
-   "ms": 616,
+   "ms": 464,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -327,9 +330,9 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 3471,
-   "kept": 7,
-   "skipped": 3464,
-   "ms": 619,
+   "kept": 2,
+   "skipped": 3469,
+   "ms": 391,
    "httpStatus": 200,
    "note": "via relay",
    "homepage": "https://www.deeplearning.ai/the-batch/"
@@ -341,7 +344,7 @@
    "fetched": 20,
    "kept": 0,
    "skipped": 20,
-   "ms": 148,
+   "ms": 320,
    "httpStatus": 200
   },
   "gradient": {
@@ -351,7 +354,7 @@
    "fetched": 15,
    "kept": 0,
    "skipped": 15,
-   "ms": 785,
+   "ms": 560,
    "httpStatus": 200
   },
   "epoch": {
@@ -359,8 +362,8 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 50,
-   "kept": 2,
-   "skipped": 48,
+   "kept": 3,
+   "skipped": 47,
    "ms": 118,
    "httpStatus": 200
   },
@@ -371,7 +374,7 @@
    "fetched": 20,
    "kept": 1,
    "skipped": 19,
-   "ms": 278,
+   "ms": 331,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -382,7 +385,7 @@
    "fetched": 10,
    "kept": 2,
    "skipped": 8,
-   "ms": 327,
+   "ms": 432,
    "httpStatus": 200
   },
   "chinai": {
@@ -392,7 +395,7 @@
    "fetched": 20,
    "kept": 1,
    "skipped": 19,
-   "ms": 256,
+   "ms": 269,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -403,7 +406,7 @@
    "fetched": 12,
    "kept": 0,
    "skipped": 12,
-   "ms": 253,
+   "ms": 93,
    "httpStatus": 200
   },
   "karpathy-blog": {
@@ -413,7 +416,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 180,
+   "ms": 218,
    "httpStatus": 200
   },
   "karpathy-bearblog": {
@@ -423,7 +426,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 206,
+   "ms": 119,
    "httpStatus": 200
   },
   "horace": {
@@ -433,7 +436,7 @@
    "fetched": 6,
    "kept": 0,
    "skipped": 6,
-   "ms": 147,
+   "ms": 176,
    "httpStatus": 200,
    "homepage": "https://horace.io"
   },
@@ -444,7 +447,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 1829,
+   "ms": 1533,
    "httpStatus": 200
   },
   "gh-rel-vllm": {
@@ -452,9 +455,9 @@
    "category": "releases",
    "status": "ok",
    "fetched": 10,
-   "kept": 3,
-   "skipped": 7,
-   "ms": 1229,
+   "kept": 2,
+   "skipped": 8,
+   "ms": 886,
    "httpStatus": 200
   },
   "gh-rel-transformers": {
@@ -464,7 +467,7 @@
    "fetched": 10,
    "kept": 2,
    "skipped": 8,
-   "ms": 1524,
+   "ms": 1017,
    "httpStatus": 200
   },
   "gh-rel-llamacpp": {
@@ -474,17 +477,17 @@
    "fetched": 10,
    "kept": 3,
    "skipped": 7,
-   "ms": 924,
+   "ms": 568,
    "httpStatus": 200
   },
   "gh-rel-sglang": {
    "name": "SGLang releases",
    "category": "releases",
-   "status": "ok",
+   "status": "empty",
    "fetched": 10,
-   "kept": 1,
-   "skipped": 9,
-   "ms": 5162,
+   "kept": 0,
+   "skipped": 10,
+   "ms": 2625,
    "httpStatus": 200
   },
   "gh-rel-unsloth": {
@@ -492,9 +495,9 @@
    "category": "releases",
    "status": "ok",
    "fetched": 10,
-   "kept": 3,
-   "skipped": 7,
-   "ms": 396,
+   "kept": 4,
+   "skipped": 6,
+   "ms": 274,
    "httpStatus": 200
   },
   "gh-rel-trl": {
@@ -504,7 +507,7 @@
    "fetched": 10,
    "kept": 2,
    "skipped": 8,
-   "ms": 1212,
+   "ms": 967,
    "httpStatus": 200
   },
   "gh-rel-torchtitan": {
@@ -514,7 +517,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 251,
+   "ms": 268,
    "httpStatus": 200
   },
   "gh-trending-llm": {
@@ -524,7 +527,7 @@
    "fetched": 30,
    "kept": 15,
    "skipped": 15,
-   "ms": 1000,
+   "ms": 802,
    "httpStatus": 200
   },
   "gh-trending-ml": {
@@ -534,7 +537,7 @@
    "fetched": 30,
    "kept": 5,
    "skipped": 25,
-   "ms": 1900,
+   "ms": 1636,
    "httpStatus": 200
   },
   "gh-trending-agents": {
@@ -544,7 +547,7 @@
    "fetched": 30,
    "kept": 15,
    "skipped": 15,
-   "ms": 2487,
+   "ms": 2181,
    "httpStatus": 200
   },
   "hf-trending": {
@@ -554,7 +557,7 @@
    "fetched": 20,
    "kept": 20,
    "skipped": 0,
-   "ms": 41,
+   "ms": 19,
    "httpStatus": 200
   },
   "pod-dwarkesh": {
@@ -564,7 +567,7 @@
    "fetched": 150,
    "kept": 0,
    "skipped": 150,
-   "ms": 255,
+   "ms": 243,
    "httpStatus": 200,
    "note": "via relay",
    "homepage": "https://www.dwarkesh.com"
@@ -576,7 +579,7 @@
    "fetched": 275,
    "kept": 1,
    "skipped": 274,
-   "ms": 287,
+   "ms": 184,
    "httpStatus": 200
   },
   "pod-cogrev": {
@@ -586,7 +589,7 @@
    "fetched": 402,
    "kept": 2,
    "skipped": 400,
-   "ms": 965,
+   "ms": 635,
    "httpStatus": 200
   },
   "pod-nopriors": {
@@ -596,7 +599,7 @@
    "fetched": 191,
    "kept": 0,
    "skipped": 191,
-   "ms": 662,
+   "ms": 379,
    "httpStatus": 200
   },
   "yt-karpathy": {
@@ -606,7 +609,7 @@
    "fetched": 15,
    "kept": 0,
    "skipped": 15,
-   "ms": 668,
+   "ms": 225,
    "httpStatus": 200,
    "note": "api"
   },
@@ -617,7 +620,7 @@
    "fetched": 15,
    "kept": 0,
    "skipped": 15,
-   "ms": 304,
+   "ms": 108,
    "httpStatus": 200,
    "note": "api"
   },
@@ -628,7 +631,7 @@
    "fetched": 15,
    "kept": 1,
    "skipped": 14,
-   "ms": 189,
+   "ms": 158,
    "httpStatus": 200,
    "note": "api"
   },
@@ -637,9 +640,9 @@
    "category": "media",
    "status": "ok",
    "fetched": 15,
-   "kept": 3,
-   "skipped": 12,
-   "ms": 201,
+   "kept": 2,
+   "skipped": 13,
+   "ms": 169,
    "httpStatus": 200,
    "note": "api"
   },
@@ -650,7 +653,7 @@
    "fetched": 15,
    "kept": 5,
    "skipped": 10,
-   "ms": 121,
+   "ms": 559,
    "httpStatus": 200,
    "note": "api"
   },
@@ -659,9 +662,9 @@
    "category": "media",
    "status": "ok",
    "fetched": 15,
-   "kept": 2,
-   "skipped": 13,
-   "ms": 104,
+   "kept": 3,
+   "skipped": 12,
+   "ms": 208,
    "httpStatus": 200,
    "note": "api"
   }
@@ -671,9 +674,10 @@
  "failedCount": 1,
  "sitemapSkipped": {
   "anthropic": {
+   "https://anthropic.com/news/model-hardware-standard-research-preview": "2026-12-11T14:50:25.779Z",
    "https://anthropic.com/news/ipo-close": "2026-12-06T13:34:20.585Z",
-   "https://anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05T19:46:51.669Z",
-   "https://anthropic.com/news/claude-science-ai-workbench": "2026-12-04T19:59:32.280Z"
+   "https://anthropic.com/news/joint-statement-cryptography": "2026-12-05T19:47:04.749Z",
+   "https://anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05T19:46:51.669Z"
   },
   "thebatch": {}
  },
@@ -708,12 +712,6 @@
     "title": "Can coding agents accelerate social science?",
     "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
     "publishedAt": "2026-12-07T00:00:00.000Z"
-   },
-   "https://anthropic.com/news/joint-statement-cryptography": {
-    "lastmod": "2026-12-05T19:47:04.749Z",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-    "publishedAt": "2026-12-05T00:00:00.000Z"
    }
   },
   "thebatch": {
@@ -728,36 +726,6 @@
     "title": "Qwen4 available as 35B open model: Minimax M4 rivals top closed models on benchmarks",
     "summary": "YouTube withholds royalties, points to AI music overload. DeepSeek won’t promise open-weight models. Bloomberg predicts sharp neocloud...",
     "publishedAt": "2026-12-07T19:05:06.000Z"
-   },
-   "https://deeplearning.ai/the-batch/measuring-real-behavior-in-ai-videos": {
-    "lastmod": "2026-12-04T16:15:00.000Z",
-    "title": "Measuring Real Behavior in AI Videos: VeriPhy Evaluates Generated Images’ Physics",
-    "summary": "Generated videos can violate physical laws such as gravity (when an object floats without support) or Newton’s laws (when an object passes...",
-    "publishedAt": "2026-12-04T16:15:00.000Z"
-   },
-   "https://deeplearning.ai/the-batch/major-flaw-in-java-found-using-codex": {
-    "lastmod": "2026-12-04T16:10:00.000Z",
-    "title": "Major Flaw in Java Found Using Codex: Inside Java4Shell’s Memory Bug",
-    "summary": "A security researcher used an AI cybersecurity model in a coding agent and found a serious flaw in the software that runs most Java applications.",
-    "publishedAt": "2026-12-04T16:10:00.000Z"
-   },
-   "https://deeplearning.ai/the-batch/mathematical-hurdle-falls-to-claude": {
-    "lastmod": "2026-12-04T16:05:00.000Z",
-    "title": "Mathematical Hurdle Falls to Claude: Levent Alpöge’s AI-Assisted Proof of the Riemann Hypothesis",
-    "summary": "An Anthropic researcher using AI tools formally proved the Riemann Hypothesis, a major result in number theory that eluded human mathematicians...",
-    "publishedAt": "2026-12-04T16:05:00.000Z"
-   },
-   "https://deeplearning.ai/the-batch/astra-returns-after-safety-concerns": {
-    "lastmod": "2026-12-04T16:00:00.000Z",
-    "title": "Astra Returns After Safety Concerns: OpenAI Releases GPT-6.2 Astra",
-    "summary": "In September, OpenAI canceled an update to its top model after safety tests showed that the model misreported its own actions.",
-    "publishedAt": "2026-12-04T16:00:00.000Z"
-   },
-   "https://deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning": {
-    "lastmod": "2026-12-04T15:30:00.000Z",
-    "title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
-    "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about...",
-    "publishedAt": "2026-12-04T15:30:00.000Z"
    }
   }
  },
@@ -771,15 +739,15 @@
    "rejected": 0
   },
   "usage": {
-   "prompt": 1597,
-   "completion": 728,
-   "total": 2325
+   "prompt": 1506,
+   "completion": 763,
+   "total": 2269
   },
-  "ms": 2378
+  "ms": 2471
  },
  "brief": {
-  "date": "2026-12-11",
-  "wordCount": 846,
+  "date": "2026-12-12",
+  "wordCount": 737,
   "readingMinutes": 4
  },
  "static": {
