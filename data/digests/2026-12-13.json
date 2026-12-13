@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T11:39:38.394Z",
+ "wordCount": 463,
+ "readingMinutes": 3,
+ "overview": {
+  "text": "Today's developments span financial shifts, mathematical milestones, open-source model releases, and safety evaluations. Notably, reports indicate a major revenue slowdown for OpenAI, contrasting with their claim of a proof of Schanuel's conjecture. In the open-source ecosystem, new model releases such as unsloth/Qwen4-35B-A3B-GGUF and AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF demonstrate continued traction in image-text-to-text architectures. Meanwhile, infrastructure pricing updates emerge with the Claude Ultra Plan shifting, and new tooling appears with repositories integrating quantitative trading agents. Finally, research insights are advanced through Apollo Research's embedded evaluations program focusing on scheming assessments, alongside community advice shared for new researchers entering the machine learning field.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "bf85c74ca7ee7a8f",
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Tracks financial headwinds at a major lab, signaling potential shifts in enterprise AI spending and sustainability.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T21:00:02.000Z",
+     "category": "news",
+     "score": 11.17
+    },
+    {
+     "id": "03fade185dea7601",
+     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50869920",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Demonstrates advanced mathematical reasoning capabilities, highlighting potential breakthroughs in formal proof generation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T21:35:37.000Z",
+     "category": "news",
+     "score": 10.48
+    },
+    {
+     "id": "f3cbf77cada1bcf1",
+     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · gguf · 3,341 likes · 10,046,735 downloads",
+     "why": "Provides a new uncensored open-source model option for developers exploring flexible multimodal architectures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T06:23:33.000Z",
+     "category": "releases",
+     "score": 9.85
+    },
+    {
+     "id": "58333316475edd4d",
+     "title": "Claude Ultra Plan now only 10x Pro",
+     "url": "https://claude.com/pricing",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50869666",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Reflects shifting pricing structures for high-tier AI developer subscriptions and enterprise access.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T21:12:15.000Z",
+     "category": "news",
+     "score": 9.83
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": []
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "1ceec18528e49475",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 3,476 likes · 24,144,575 downloads",
+     "why": "Shows high download volume for optimized multimodal open weights, valuable for local deployment workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T04:11:31.000Z",
+     "category": "releases",
+     "score": 8.14
+    },
+    {
+     "id": "8d91c70bad42e0bf",
+     "title": "51bodila/awesome-chatgpt-trading",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca.",
+     "why": "Integrates multi-agent frameworks with trading systems, offering practical code for automated financial workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T21:31:11.000Z",
+     "category": "releases",
+     "score": 7.99
+    },
+    {
+     "id": "371714f35f98630f",
+     "title": "thinkingmachines/Inkling-2-Mini-Base",
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 237 likes · 3,052 downloads",
+     "why": "Expands the available pool of base models for specialized multimodal research and fine-tuning.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T21:59:57.000Z",
+     "category": "releases",
+     "score": 7.95
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "c4161aab1ad7be2e",
+     "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+     "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations.",
+     "why": "Advances safety research by evaluating model scheming behaviors through targeted embedded assessments.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T14:06:06.000Z",
+     "category": "blogs",
+     "score": 2.64,
+     "readMinutes": 30
+    },
+    {
+     "id": "115ec7a0cef8ca4e",
+     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your…",
+     "why": "Introduces new authentication protocols and permission handling for data exploration tools.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T23:54:53.000Z",
+     "category": "blogs",
+     "score": 3.19,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "a7208fde36aa40ae",
+     "title": "Advice for new people in ML",
+     "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+     "sourceIds": [
+      "interconnects"
+     ],
+     "sourceNames": [
+      "Interconnects"
+     ],
+     "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+     "why": "Offers strategic career and research guidance for newcomers entering the machine learning community.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T14:29:50.000Z",
+     "category": "blogs",
+     "score": 2.93,
+     "readMinutes": 13
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "bf85c74ca7ee7a8f",
+  "03fade185dea7601",
+  "f3cbf77cada1bcf1",
+  "58333316475edd4d",
+  "1ceec18528e49475",
+  "8d91c70bad42e0bf",
+  "371714f35f98630f",
+  "c4161aab1ad7be2e",
+  "115ec7a0cef8ca4e",
+  "a7208fde36aa40ae"
+ ],
+ "deepReadId": "a7208fde36aa40ae",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
