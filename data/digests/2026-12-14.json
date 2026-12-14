@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T03:13:59.544Z",
+ "wordCount": 680,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's landscape highlights critical shifts across local execution, content scaling, and emerging agent infrastructure. All-uncensored-AI simplifies running local models via Ollama, while projects like GCPU and droidpod push agent execution boundaries into GPUs and physical Android devices. In research and releases, strata-engine/Qwen4-35B-A3B-Strata gains traction alongside StreamJIT's duplex inference for video and new work on discrete visual generation and Vibrics evaluation pipelines. Analysis points to significant milestones and risks, including Anthropic's Model 7 raising concerns over high-stakes misalignment, GPT-6.3 Astra showcasing advanced video and 3D modeling capabilities, and the public internet's equivalent being written at an unprecedented rate every fifteen days. Meanwhile, discussions around Deterministic BitTorrent Infohashes, audience fatigue toward AI-generated content among young viewers, and insights from NeurIPS 2026 evals keynotes underscore the evolving challenges facing researchers and founders today.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "1455d097792e4218",
+     "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+     "url": "https://github.com/51bodila/all-uncensored-ai",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50874821",
+     "sourceIds": [
+      "hn-front",
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "GitHub new repos: llm"
+     ],
+     "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama.",
+     "why": "Enables automated installation and tuning of uncensored AI models directly on local computer or phone hardware.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T16:25:28.000Z",
+     "category": "releases",
+     "score": 15.88
+    },
+    {
+     "id": "978fdd44d26593c3",
+     "title": "AI is writing the equivalent of the public internet every 15 days",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights the massive scale of automated text generation matching the entire public internet every fifteen days.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-13T19:06:06.000Z",
+     "category": "news",
+     "score": 13.4
+    },
+    {
+     "id": "26262658936a56a9",
+     "title": "Young viewers are losing interest in AI-made content",
+     "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Demonstrates shifting audience engagement as young viewers show waning interest in AI-made content.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T01:37:28.000Z",
+     "category": "news",
+     "score": 11.86
+    },
+    {
+     "id": "43b88fb1576c0737",
+     "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50876782",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Introduces deterministic BitTorrent infohashes for managing open-weight models efficiently.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-13T14:26:20.000Z",
+     "category": "news",
+     "score": 11.67
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.15490",
+     "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+     "url": "https://arxiv.org/abs/2612.15490",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur.",
+     "why": "Proposes duplex inference to handle continuous monitoring and prompt responses for proactive video interaction.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "category": "research",
+     "score": 11.32
+    },
+    {
+     "id": "arxiv:2612.03282",
+     "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+     "url": "https://arxiv.org/abs/2612.03282",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models.",
+     "why": "Addresses quality gaps in discrete visual generation to improve compatibility with language models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-02T00:00:00.000Z",
+     "category": "research",
+     "score": 9.1
+    },
+    {
+     "id": "arxiv:2612.12662",
+     "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+     "url": "https://arxiv.org/abs/2612.12662",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages.",
+     "why": "Provides structured evaluation and diagnosis for complex video generation pipelines.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "category": "research",
+     "score": 9.1
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "3f82bc9938c4e38d",
+     "title": "strata-engine/Qwen4-35B-A3B-Strata",
+     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · 983 likes · 1,772,063 downloads",
+     "why": "Delivers new text generation capabilities via the Qwen4-35B-A3B-Strata model release.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T05:44:10.000Z",
+     "category": "releases",
+     "score": 8.97
+    },
+    {
+     "id": "21216dcc3e308243",
+     "title": "Generated-Computers/GCPU",
+     "url": "https://github.com/Generated-Computers/GCPU",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "The operating system for AI agents, running entirely inside the GPU. · Python",
+     "why": "Runs an operating system entirely inside the GPU specifically designed for AI agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-09T23:58:25.000Z",
+     "category": "releases",
+     "score": 7.76
+    },
+    {
+     "id": "3442eda33eae4e06",
+     "title": "HyunSeob/droidpod",
+     "url": "https://github.com/HyunSeob/droidpod",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root. · Java",
+     "why": "Turns spare Android devices into remote MCP servers to give agents real phone access.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T03:10:12.000Z",
+     "category": "releases",
+     "score": 7.76
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "14356c57ab78b557",
+     "title": "Risk Rises For Anthropic’s Model 7",
+     "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
+     "why": "Exposes potential high-stakes misalignment and automated AI R&D risks in Anthropic's internal Model 7.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-13T13:31:37.000Z",
+     "category": "blogs",
+     "score": 3.84,
+     "readMinutes": 50
+    },
+    {
+     "id": "36f69b9bba569b80",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.",
+     "why": "Showcases powerful new capabilities for 2D and 3D animation and modeling in GPT-6.3 Astra.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-13T22:16:51.000Z",
+     "category": "blogs",
+     "score": 3.64,
+     "readMinutes": 9
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "9aa7ecb1a1afd25e",
+     "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+     "url": "https://eugeneyan.com/speaking/neurips-2026",
+     "sourceIds": [
+      "eugeneyan"
+     ],
+     "sourceNames": [
+      "Eugene Yan"
+     ],
+     "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+     "why": "Explores the underlying nuances of aggregated eval scores and future horizons for model evaluation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T00:00:00.000Z",
+     "category": "blogs",
+     "score": 1.86,
+     "readMinutes": 1
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "1455d097792e4218",
+  "978fdd44d26593c3",
+  "26262658936a56a9",
+  "43b88fb1576c0737",
+  "arxiv:2612.15490",
+  "arxiv:2612.03282",
+  "arxiv:2612.12662",
+  "3f82bc9938c4e38d",
+  "21216dcc3e308243",
+  "3442eda33eae4e06",
+  "14356c57ab78b557",
+  "36f69b9bba569b80",
+  "9aa7ecb1a1afd25e"
+ ],
+ "deepReadId": "9aa7ecb1a1afd25e",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
