@@ -1,0 +1,349 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T00:30:41.365Z",
+ "wordCount": 713,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments span desktop automation, open-weight model releases, and agent architectures. OpenAI introduced Skydive, enabling ChatGPT to see and operate a Mac in real time via typed or voice instructions. In open-weight releases, DeepSeek-v4.1-Flash-1214 weights arrived alongside its model discussion, while LingSante-3.1-flash launched as a mixture-of-experts model designed to enhance medical reasoning and professional judgment. In research, CoWISE addresses the joint training of large language model agents and world models to better anticipate action outcomes, moving beyond simple next-observation replication. Finally, exploration into frontier model self-awareness and decision acceleration methods like EfficientJev highlights ongoing efforts to improve reliability, efficiency, and safety in complex agentic workflows across the ecosystem.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "db0dc8bb8f489155",
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50895017",
+     "sourceIds": [
+      "openai",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+     "why": "Skydive allows ChatGPT to see and operate your Mac in real time using voice or typed instructions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T18:00:00.000Z",
+     "category": "labs",
+     "score": 20.17,
+     "readMinutes": 1
+    },
+    {
+     "id": "050531955e6e3c09",
+     "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50888693",
+     "sourceIds": [
+      "hn-top",
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "Hacker News",
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 1,957 likes · 0 downloads",
+     "why": "DeepSeek-v4.1-Flash-1214 weights are now publicly available for image-text-to-text transformers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T15:40:56.000Z",
+     "category": "releases",
+     "score": 19.94
+    },
+    {
+     "id": "f7e4c71be154cc58",
+     "title": "DeepSeek-v4.1-Flash-1214",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "DeepSeek-v4.1-Flash-1214 generated substantial discussion and community interest across Hacker News.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T12:40:17.000Z",
+     "category": "news",
+     "score": 15.13
+    },
+    {
+     "id": "arxiv:2612.18226",
+     "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+     "url": "https://arxiv.org/abs/2612.18226",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation.",
+     "why": "CoWISE jointly trains large language model agents and world models to better anticipate action outcomes.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T00:00:00.000Z",
+     "category": "research",
+     "score": 13.89
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.17597",
+     "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+     "url": "https://arxiv.org/abs/2612.17597",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order.",
+     "why": "EfficientJev addresses option-order bias in fast prefill-based scoring for large language model agent decisions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 12.3
+    },
+    {
+     "id": "arxiv:2612.18003",
+     "title": "Self-Awareness in Frontier Language Models",
+     "url": "https://arxiv.org/abs/2612.18003",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior.",
+     "why": "Self-awareness research helps users and researchers predict model behavior and determine when to rely on it.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T00:00:00.000Z",
+     "category": "research",
+     "score": 12.3
+    },
+    {
+     "id": "arxiv:2612.16318",
+     "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+     "url": "https://arxiv.org/abs/2612.16318",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities.",
+     "why": "LingSante-3.1-flash is a mixture-of-experts model designed to strengthen medical reasoning and professional judgment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T00:00:00.000Z",
+     "category": "research",
+     "score": 11.99
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "1a0b3b89eb0d40e0",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · gguf · 2,169 likes · 4,500,767 downloads",
+     "why": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF is available as a trending GGUF model download.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-05T18:27:15.000Z",
+     "category": "releases",
+     "score": 9.54
+    },
+    {
+     "id": "cf323c6eba2f5923",
+     "title": "SteelmanLabs/Dexter-1-0.8B",
+     "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "robotics · 350 likes · 1,250 downloads",
+     "why": "SteelmanLabs/Dexter-1-0.8B brings new open robotics artifacts to the Hugging Face ecosystem.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T13:37:26.000Z",
+     "category": "releases",
+     "score": 8.23
+    },
+    {
+     "id": "ddaaf9106a6cc173",
+     "title": "Cloudflare/clef-2",
+     "url": "https://huggingface.co/Cloudflare/clef-2",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 323 likes · 1,537 downloads",
+     "why": "Cloudflare/clef-2 provides a new transformer-based image-text-to-text model option.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T22:06:42.000Z",
+     "category": "releases",
+     "score": 8.17
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "974ad9b2839a5e5f",
+     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+     "url": "https://openai.com/index/norad-tracks-santa-2026",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+     "why": "OpenAI and NORAD partnered on holiday activities within the Holiday Workshop.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T20:00:00.000Z",
+     "category": "labs",
+     "score": 6.42,
+     "readMinutes": 1
+    },
+    {
+     "id": "07658956d3a44794",
+     "title": "Is insurance the answer?",
+     "url": "https://openai.com/index/is-insurance-the-answer",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+     "why": "Dean Ball explores how insurers might independently assess and price the risk of frontier AI agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T18:00:00.000Z",
+     "category": "labs",
+     "score": 6.18,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "94ab00a44bb44b30",
+     "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory…",
+     "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+     "sourceIds": [
+      "interconnects"
+     ],
+     "sourceNames": [
+      "Interconnects"
+     ],
+     "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+     "why": "Interconnects analyzes the latest open artifacts including new releases and regulatory pressures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T13:46:03.000Z",
+     "category": "blogs",
+     "score": 5.69,
+     "readMinutes": 9
+    },
+    {
+     "id": "589777e34a7d2225",
+     "title": "Astra 6.3: The System Card",
+     "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "OpenAI has dropped yet another upgrade, so it’s time to read another system card.",
+     "why": "Astra 6.3 system card details the latest upgrade from OpenAI for analysis.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T17:39:31.000Z",
+     "category": "blogs",
+     "score": 4.38,
+     "readMinutes": 17
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "d9e734eaf44ace2e",
+     "title": "ChinAI #385: The Rigorous Case Against Chip Export Controls",
+     "url": "https://chinai.substack.com/p/chinai-385-the-rigorous-case-against",
+     "sourceIds": [
+      "chinai"
+     ],
+     "sourceNames": [
+      "ChinAI"
+     ],
+     "summary": "Greetings from a world where…",
+     "why": "ChinAI examines the rigorous case against chip export controls in its latest newsletter edition.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T12:16:29.000Z",
+     "category": "blogs",
+     "score": 3.16,
+     "readMinutes": 12
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "db0dc8bb8f489155",
+  "050531955e6e3c09",
+  "f7e4c71be154cc58",
+  "arxiv:2612.18226",
+  "arxiv:2612.17597",
+  "arxiv:2612.18003",
+  "arxiv:2612.16318",
+  "1a0b3b89eb0d40e0",
+  "cf323c6eba2f5923",
+  "ddaaf9106a6cc173",
+  "974ad9b2839a5e5f",
+  "07658956d3a44794",
+  "94ab00a44bb44b30",
+  "589777e34a7d2225",
+  "d9e734eaf44ace2e"
+ ],
+ "deepReadId": "d9e734eaf44ace2e",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
