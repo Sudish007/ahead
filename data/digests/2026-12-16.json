@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T16:41:45.950Z",
- "wordCount": 744,
+ "generatedAt": "2026-12-16T23:45:41.838Z",
+ "wordCount": 737,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments span novel security analyses, architectural engines, and ecosystem tooling across the artificial intelligence landscape. OpenAI utilized GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, indicating that certain flaws are more reliably exploitable than previously recognized. Meanwhile, Anthropic reported on disrupting a deceptive recruitment operation involving Claude, while Google DeepMind advanced frontier cyber defense utilizing Gemini Titanium. In research, AI Science Navigator was introduced to identify scientific opportunities in literature, and NexTron emerged as a next-generation training engine addressing frontier model efficiency. Vision and multimodal research progressed with 360°-JEPA and OpenOCRv2, though multi-agent scaling studies revealed that adding agents can exacerbate echo effects. Finally, new releases and collaborations such as CohereLabs/cohere-transcribe-2.0 and Anthropic's work with Arm on the Model Hardware Standard continue to shape practical deployment paths for engineers and researchers.",
+  "text": "Today's key developments highlight important shifts across economic impact, software security, scientific discovery, and model architectures. First, the Anthropic Economic Index report reveals that labor productivity is growing faster in industries exposed to AI, although employment and wages remain stable while career plans shift. Second, OpenAI utilized GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, demonstrating that certain flaws may be more reliably exploitable than previously thought. Third, the introduction of AI Science Navigator addresses the challenge of identifying research opportunities in scientific literature beyond predefined tasks. Finally, new research shows that multi-agent systems can overlook unique knowledge when shared facts point elsewhere, while visual encoders explore panoramic geometry through latent prediction in 360°-JEPA.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,26 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "aafb5be8eb219f97",
+     "title": "Anthropic Economic Index report: Undercurrents",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50923471",
+     "sourceIds": [
+      "anthropic",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "Hacker News"
+     ],
+     "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+     "why": "Track how exposure to artificial intelligence correlates with accelerated labor productivity growth and changing career plans.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "category": "labs",
+     "score": 16.91
+    },
     {
      "id": "e86aae62215a24bc",
      "title": "Dynamic Weird Machine Programming",
@@ -29,11 +49,11 @@
       "Hacker News"
      ],
      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-     "why": "Demonstrates advanced automated exploit assessment using GPT-6 Cyber on an NGINX HTTP/2 vulnerability.",
+     "why": "Examine how advanced models and dynamic weird machine programming assess vulnerabilities to reveal exploitable software flaws.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T18:00:00.000Z",
      "category": "labs",
-     "score": 15.5,
+     "score": 16.01,
      "readMinutes": 1
     },
     {
@@ -49,50 +69,31 @@
       "arXiv cs.AI"
      ],
      "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature.",
-     "why": "Introduces AI Science Navigator to systematically identify new research opportunities within scientific literature.",
+     "why": "Discover how automated systems can identify new research opportunities and advance knowledge across scientific literature.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T00:00:00.000Z",
      "category": "research",
-     "score": 14.71
+     "score": 14.1
     },
     {
-     "id": "arxiv:2612.20313",
-     "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-     "url": "https://arxiv.org/abs/2612.20313",
+     "id": "624afa75f327c5f9",
+     "title": "Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
      "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CL"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CL"
-     ],
-     "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware.",
-     "why": "Presents NexTron as a next-generation training engine optimizing the software costs of frontier models.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-12T00:00:00.000Z",
-     "category": "research",
-     "score": 13.95
-    },
-    {
-     "id": "ac018cf6db885ace",
-     "title": "Disrupting a deceptive recruitment operation",
-     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50907830",
-     "sourceIds": [
-      "anthropic",
+      "hn-front",
       "hn-top"
      ],
      "sourceNames": [
-      "Anthropic",
+      "HN front page",
       "Hacker News"
      ],
-     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-     "why": "Exposes security challenges regarding the malicious use of Claude in deceptive foreign recruitment operations.",
+     "summary": "",
+     "why": "Monitor community reactions and major discussions surrounding the Gemini Titanium release on the front page.",
      "whySource": "llm",
-     "publishedAt": "2026-12-15T00:00:00.000Z",
-     "category": "labs",
-     "score": 13.78
+     "publishedAt": "2026-12-16T16:03:28.000Z",
+     "category": "news",
+     "score": 14.02
     }
    ]
   },
@@ -111,30 +112,11 @@
       "HF Daily Papers"
      ],
      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone?",
-     "why": "Explores whether plain pretrained visual encoders can master panoramic geometry through latent prediction.",
+     "why": "Investigate whether plain pretrained visual encoders can master panoramic geometry through latent prediction alone.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T00:00:00.000Z",
      "category": "research",
-     "score": 13.36
-    },
-    {
-     "id": "arxiv:2612.19433",
-     "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
-     "url": "https://arxiv.org/abs/2612.19433",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages.",
-     "why": "Aims to advance general optical character recognition systems for text location and extraction efficiency.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-11T00:00:00.000Z",
-     "category": "research",
-     "score": 13.35
+     "score": 12.86
     },
     {
      "id": "arxiv:2612.24280",
@@ -149,11 +131,32 @@
       "arXiv cs.CL"
      ],
      "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse.",
-     "why": "Shows how multi-agent LLM systems can degrade and echo shared biases when facts are distributed.",
+     "why": "Understand why multi-agent LLM systems overlook non-shared facts and perform worse as more agents are added.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T00:00:00.000Z",
      "category": "research",
-     "score": 13.19
+     "score": 12.57
+    },
+    {
+     "id": "arxiv:2612.22969",
+     "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+     "url": "https://arxiv.org/abs/2612.22969",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI",
+      "arXiv cs.CL"
+     ],
+     "summary": "Skills capture procedural knowledge that helps agents solve complex tasks.",
+     "why": "Learn how offline skill refinement from historical agent traces helps complex task execution.",
+     "whySource": "llm",
+     "publishedAt": "2026-09-30T00:00:00.000Z",
+     "category": "research",
+     "score": 11.16
     }
    ]
   },
@@ -172,11 +175,11 @@
       "GitHub new repos: llm"
      ],
      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.",
-     "why": "Provides an open-source alternative to OpenAI Skydive with significant developer adoption.",
+     "why": "Evaluate the leading open-source alternative to OpenAI Skydive for voice-driven developer workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T00:03:35.000Z",
      "category": "releases",
-     "score": 9.99
+     "score": 9.7
     },
     {
      "id": "90f2a1d82c4456b0",
@@ -189,11 +192,11 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · gguf · 1,366 likes · 7,272,867 downloads",
-     "why": "Delivers an abliterated GGUF variant of Qwen4-35B-A3B for image-text-to-text tasks.",
+     "why": "Utilize trending abliterated image-text-to-text model weights for localized deployment and experimentation.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T14:01:48.000Z",
      "category": "releases",
-     "score": 9.21
+     "score": 8.72
     },
     {
      "id": "6db4baca74358cd1",
@@ -206,11 +209,11 @@
       "HF trending models"
      ],
      "summary": "automatic-speech-recognition · transformers · 1,121 likes · 36,710 downloads",
-     "why": "Releases an updated automatic speech recognition model from CohereLabs for transformer pipelines.",
+     "why": "Deploy the latest automatic speech recognition transformer models for advanced audio transcription pipelines.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T16:26:20.000Z",
      "category": "releases",
-     "score": 9.07
+     "score": 8.57
     }
    ]
   },
@@ -219,9 +222,29 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "4cebee8e00bfdb0d",
-     "title": "Advancing frontier cyber defense with Gemini Titanium",
-     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "id": "ac018cf6db885ace",
+     "title": "Disrupting a deceptive recruitment operation",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50907830",
+     "sourceIds": [
+      "anthropic",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "Hacker News"
+     ],
+     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+     "why": "Review threat intelligence reports detailing how malicious actors misuse language models for deceptive recruitment operations.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "category": "labs",
+     "score": 13.13
+    },
+    {
+     "id": "426d0015ac991523",
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
      "sourceIds": [
       "deepmind"
      ],
@@ -229,28 +252,11 @@
       "Google DeepMind"
      ],
      "summary": "",
-     "why": "Advances frontier cyber defense capabilities using Gemini Titanium.",
+     "why": "Explore new capabilities designed to push the frontier of natural, real-time voice conversations.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T16:00:35.000Z",
+     "publishedAt": "2026-12-16T20:03:38.000Z",
      "category": "labs",
-     "score": 6.91
-    },
-    {
-     "id": "3c56acb3e5a00742",
-     "title": "Advancing the Model Hardware Standard with Arm",
-     "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-     "sourceIds": [
-      "anthropic"
-     ],
-     "sourceNames": [
-      "Anthropic"
-     ],
-     "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-     "why": "Expands physical device operation ranges for AI agents through the Model Hardware Standard with Arm.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T00:00:00.000Z",
-     "category": "labs",
-     "score": 5.8
+     "score": 6.52
     }
    ]
   },
@@ -269,11 +275,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Dario Amodei and his co-founders are having a moment in the spotlight.",
-     "why": "Discusses leadership perspectives on minimizing misalignment and existential artificial intelligence risks.",
+     "why": "Analyze industry leadership perspectives on misalignment and existential risks surrounding advanced artificial intelligence.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T12:07:11.000Z",
      "category": "blogs",
-     "score": 4.58,
+     "score": 4,
      "readMinutes": 38
     },
     {
@@ -287,11 +293,11 @@
       "Interconnects"
      ],
      "summary": "+ a constant acceleration in local model adoption across 2026.",
-     "why": "Analyzes the reliability of Hugging Face download metrics amid accelerating local model adoption.",
+     "why": "Assess the reliability of download metrics and trends governing local model adoption across the ecosystem.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T12:02:51.000Z",
      "category": "blogs",
-     "score": 4.03,
+     "score": 3.52,
      "readMinutes": 6
     }
    ]
@@ -311,29 +317,29 @@
       "Don't Worry About the Vase"
      ],
      "summary": "To the extent that OpenAI was ever gone, OpenAI is back.",
-     "why": "Reflects on industry perceptions and current momentum surrounding Astra 6.3 and OpenAI.",
+     "why": "Read critical analysis on the market reception and strategic positioning of Astra 6.3.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T13:54:39.000Z",
      "category": "blogs",
-     "score": 2.99,
+     "score": 2.61,
      "readMinutes": 32
     }
    ]
   }
  ],
  "itemIds": [
+  "aafb5be8eb219f97",
   "e86aae62215a24bc",
   "arxiv:2612.23625",
-  "arxiv:2612.20313",
-  "ac018cf6db885ace",
+  "624afa75f327c5f9",
   "arxiv:2612.22573",
-  "arxiv:2612.19433",
   "arxiv:2612.24280",
+  "arxiv:2612.22969",
   "44160f617ac5c8ce",
   "90f2a1d82c4456b0",
   "6db4baca74358cd1",
-  "4cebee8e00bfdb0d",
-  "3c56acb3e5a00742",
+  "ac018cf6db885ace",
+  "426d0015ac991523",
   "0a6464c5c53036da",
   "5a4c15ae6b3569a8",
   "7753f07ce6dfd0b3"
