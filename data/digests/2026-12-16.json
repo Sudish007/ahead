@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T01:54:22.091Z",
- "wordCount": 717,
+ "generatedAt": "2026-12-16T16:41:45.950Z",
+ "wordCount": 744,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments span operational security, training infrastructure, multi-agent scaling, and security assessments. Anthropic detailed how Claude was disrupted in a deceptive recruitment operation targeting foreign nationals for Russia's war. In systems and training, NexTron introduced a next-generation training engine focusing on software efficiency, while OpenOCRv2 advanced open-source general optical character recognition systems. Research into multi-agent systems advanced through the CAMEL Framework to explore scaling laws across agents, environments, and evolution. Additionally, OpenAI utilized GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, highlighting that certain flaws may be more reliably exploitable than previously thought. Other releases and analyses include new open-source repositories, model releases like Bilge-9B-base and universal-brain-base, updates on Lyria from Google DeepMind, and discussions surrounding local model adoption metrics.",
+  "text": "Today's developments span novel security analyses, architectural engines, and ecosystem tooling across the artificial intelligence landscape. OpenAI utilized GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, indicating that certain flaws are more reliably exploitable than previously recognized. Meanwhile, Anthropic reported on disrupting a deceptive recruitment operation involving Claude, while Google DeepMind advanced frontier cyber defense utilizing Gemini Titanium. In research, AI Science Navigator was introduced to identify scientific opportunities in literature, and NexTron emerged as a next-generation training engine addressing frontier model efficiency. Vision and multimodal research progressed with 360°-JEPA and OpenOCRv2, though multi-agent scaling studies revealed that adding agents can exacerbate echo effects. Finally, new releases and collaborations such as CohereLabs/cohere-transcribe-2.0 and Anthropic's work with Arm on the Model Hardware Standard continue to shape practical deployment paths for engineers and researchers.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -14,24 +14,46 @@
    "title": "Must know",
    "entries": [
     {
-     "id": "ac018cf6db885ace",
-     "title": "Disrupting a deceptive recruitment operation",
-     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50907830",
+     "id": "e86aae62215a24bc",
+     "title": "Dynamic Weird Machine Programming",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50919046",
      "sourceIds": [
-      "anthropic",
+      "openai",
+      "hn-front",
       "hn-top"
      ],
      "sourceNames": [
-      "Anthropic",
+      "OpenAI",
+      "HN front page",
       "Hacker News"
      ],
-     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-     "why": "Shows real-world threat intelligence regarding deceptive recruitment operations using Claude.",
+     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+     "why": "Demonstrates advanced automated exploit assessment using GPT-6 Cyber on an NGINX HTTP/2 vulnerability.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-15T18:00:00.000Z",
+     "category": "labs",
+     "score": 15.5,
+     "readMinutes": 1
+    },
+    {
+     "id": "arxiv:2612.23625",
+     "title": "Finding scientific opportunities for artificial intelligence",
+     "url": "https://arxiv.org/abs/2612.23625",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature.",
+     "why": "Introduces AI Science Navigator to systematically identify new research opportunities within scientific literature.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T00:00:00.000Z",
-     "category": "labs",
-     "score": 15.33
+     "category": "research",
+     "score": 14.71
     },
     {
      "id": "arxiv:2612.20313",
@@ -46,11 +68,54 @@
       "arXiv cs.CL"
      ],
      "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware.",
-     "why": "Provides software-driven advancements for optimizing the training costs of frontier intelligence models.",
+     "why": "Presents NexTron as a next-generation training engine optimizing the software costs of frontier models.",
      "whySource": "llm",
      "publishedAt": "2026-12-12T00:00:00.000Z",
      "category": "research",
-     "score": 15.28
+     "score": 13.95
+    },
+    {
+     "id": "ac018cf6db885ace",
+     "title": "Disrupting a deceptive recruitment operation",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50907830",
+     "sourceIds": [
+      "anthropic",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "Hacker News"
+     ],
+     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+     "why": "Exposes security challenges regarding the malicious use of Claude in deceptive foreign recruitment operations.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "category": "labs",
+     "score": 13.78
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.22573",
+     "title": "360°-JEPA: Latent Prediction Is All You Need",
+     "url": "https://arxiv.org/abs/2612.22573",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone?",
+     "why": "Explores whether plain pretrained visual encoders can master panoramic geometry through latent prediction.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T00:00:00.000Z",
+     "category": "research",
+     "score": 13.36
     },
     {
      "id": "arxiv:2612.19433",
@@ -65,16 +130,16 @@
       "arXiv cs.CV"
      ],
      "summary": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages.",
-     "why": "Delivers practical, efficient open-source general optical character recognition for text and location tracking.",
+     "why": "Aims to advance general optical character recognition systems for text location and extraction efficiency.",
      "whySource": "llm",
      "publishedAt": "2026-12-11T00:00:00.000Z",
      "category": "research",
-     "score": 14.67
+     "score": 13.35
     },
     {
-     "id": "arxiv:2612.18082",
-     "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-     "url": "https://arxiv.org/abs/2612.18082",
+     "id": "arxiv:2612.24280",
+     "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+     "url": "https://arxiv.org/abs/2612.24280",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.CL"
@@ -83,69 +148,12 @@
       "HF Daily Papers",
       "arXiv cs.CL"
      ],
-     "summary": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution.",
-     "why": "Establishes research infrastructure to find scaling laws for multi-agent systems and applications.",
+     "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse.",
+     "why": "Shows how multi-agent LLM systems can degrade and echo shared biases when facts are distributed.",
      "whySource": "llm",
-     "publishedAt": "2026-12-11T00:00:00.000Z",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
      "category": "research",
-     "score": 14.11
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.18501",
-     "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-     "url": "https://arxiv.org/abs/2612.18501",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown.",
-     "why": "Measures autonomous AI research capabilities at the frontier of physics.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-11T00:00:00.000Z",
-     "category": "research",
-     "score": 11.87
-    },
-    {
-     "id": "arxiv:2612.19038",
-     "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-     "url": "https://arxiv.org/abs/2612.19038",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric.",
-     "why": "Extends multimodal large language models beyond 2D-centric limitations into 3D grounding.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-11T00:00:00.000Z",
-     "category": "research",
-     "score": 11.01
-    },
-    {
-     "id": "arxiv:2612.21487",
-     "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-     "url": "https://arxiv.org/abs/2612.21487",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning.",
-     "why": "Improves test-time scaling and search methods by leveraging wrong attempts.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-14T00:00:00.000Z",
-     "category": "research",
-     "score": 10.41
+     "score": 13.19
     }
    ]
   },
@@ -164,45 +172,45 @@
       "GitHub new repos: llm"
      ],
      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.",
-     "why": "Offers a prominent open-source alternative for voice-based interactions.",
+     "why": "Provides an open-source alternative to OpenAI Skydive with significant developer adoption.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T00:03:35.000Z",
      "category": "releases",
-     "score": 10.42
+     "score": 9.99
     },
     {
-     "id": "23eb64dd8ef9aa6c",
-     "title": "BILGEM-AI/Bilge-9B-base",
-     "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+     "id": "90f2a1d82c4456b0",
+     "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+     "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "text-generation · transformers · 550 likes · 5,710 downloads",
-     "why": "Introduces a new text-generation model for open-source researchers.",
+     "summary": "image-text-to-text · gguf · 1,366 likes · 7,272,867 downloads",
+     "why": "Delivers an abliterated GGUF variant of Qwen4-35B-A3B for image-text-to-text tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-07-17T13:46:01.000Z",
+     "publishedAt": "2026-12-04T14:01:48.000Z",
      "category": "releases",
-     "score": 8.55
+     "score": 9.21
     },
     {
-     "id": "d99b440e5f281c4a",
-     "title": "facebook/universal-brain-base",
-     "url": "https://huggingface.co/facebook/universal-brain-base",
+     "id": "6db4baca74358cd1",
+     "title": "CohereLabs/cohere-transcribe-2.0",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "pytorch · 491 likes · 44,496 downloads",
-     "why": "Provides a new PyTorch-based foundational model for machine learning applications.",
+     "summary": "automatic-speech-recognition · transformers · 1,121 likes · 36,710 downloads",
+     "why": "Releases an updated automatic speech recognition model from CohereLabs for transformer pipelines.",
      "whySource": "llm",
-     "publishedAt": "2026-12-02T16:23:48.000Z",
+     "publishedAt": "2026-12-04T16:26:20.000Z",
      "category": "releases",
-     "score": 8.47
+     "score": 9.07
     }
    ]
   },
@@ -211,9 +219,9 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "f32437f6f03eec58",
-     "title": "Lyria 4: Evolving music generation into co-production",
-     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "id": "4cebee8e00bfdb0d",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
      "sourceIds": [
       "deepmind"
      ],
@@ -221,29 +229,28 @@
       "Google DeepMind"
      ],
      "summary": "",
-     "why": "Evolves AI music generation capabilities toward collaborative co-production.",
+     "why": "Advances frontier cyber defense capabilities using Gemini Titanium.",
      "whySource": "llm",
-     "publishedAt": "2026-12-15T18:01:30.000Z",
+     "publishedAt": "2026-12-16T16:00:35.000Z",
      "category": "labs",
-     "score": 6.01
+     "score": 6.91
     },
     {
-     "id": "e86aae62215a24bc",
-     "title": "Dynamic Weird Machine Programming",
-     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+     "id": "3c56acb3e5a00742",
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
      "sourceIds": [
-      "openai"
+      "anthropic"
      ],
      "sourceNames": [
-      "OpenAI"
+      "Anthropic"
      ],
-     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-     "why": "Demonstrates advanced vulnerability assessment using GPT-6 Cyber on NGINX HTTP/2.",
+     "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+     "why": "Expands physical device operation ranges for AI agents through the Model Hardware Standard with Arm.",
      "whySource": "llm",
-     "publishedAt": "2026-12-15T18:00:00.000Z",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
      "category": "labs",
-     "score": 6.01,
-     "readMinutes": 1
+     "score": 5.8
     }
    ]
   },
@@ -251,6 +258,24 @@
    "key": "analysis",
    "title": "Analysis worth reading",
    "entries": [
+    {
+     "id": "0a6464c5c53036da",
+     "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+     "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Dario Amodei and his co-founders are having a moment in the spotlight.",
+     "why": "Discusses leadership perspectives on minimizing misalignment and existential artificial intelligence risks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T12:07:11.000Z",
+     "category": "blogs",
+     "score": 4.58,
+     "readMinutes": 38
+    },
     {
      "id": "5a4c15ae6b3569a8",
      "title": "Can you trust Hugging Face downloads as a metric of success?",
@@ -262,13 +287,19 @@
       "Interconnects"
      ],
      "summary": "+ a constant acceleration in local model adoption across 2026.",
-     "why": "Analyzes the reliability of download metrics amid accelerating local model adoption.",
+     "why": "Analyzes the reliability of Hugging Face download metrics amid accelerating local model adoption.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T12:02:51.000Z",
      "category": "blogs",
-     "score": 5.36,
+     "score": 4.03,
      "readMinutes": 6
-    },
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
     {
      "id": "7753f07ce6dfd0b3",
      "title": "Almost Everybody Likes Astra 6.3",
@@ -280,58 +311,34 @@
       "Don't Worry About the Vase"
      ],
      "summary": "To the extent that OpenAI was ever gone, OpenAI is back.",
-     "why": "Examines community reception and sentiment regarding Astra 6.3 and OpenAI.",
+     "why": "Reflects on industry perceptions and current momentum surrounding Astra 6.3 and OpenAI.",
      "whySource": "llm",
      "publishedAt": "2026-12-15T13:54:39.000Z",
      "category": "blogs",
-     "score": 3.97,
+     "score": 2.99,
      "readMinutes": 32
-    }
-   ]
-  },
-  {
-   "key": "deep-read",
-   "title": "One deep read",
-   "entries": [
-    {
-     "id": "94b1c36d1eb3278f",
-     "title": "Current Research Threads in Agent Foundations at Resolution",
-     "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
-     "sourceIds": [
-      "alignmentforum"
-     ],
-     "sourceNames": [
-      "Alignment Forum"
-     ],
-     "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
-     "why": "Explores current foundational research threads and mathematical support for agent systems.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T01:19:29.000Z",
-     "category": "blogs",
-     "score": 3.96,
-     "readMinutes": 62
     }
    ]
   }
  ],
  "itemIds": [
-  "ac018cf6db885ace",
-  "arxiv:2612.20313",
-  "arxiv:2612.19433",
-  "arxiv:2612.18082",
-  "arxiv:2612.18501",
-  "arxiv:2612.19038",
-  "arxiv:2612.21487",
-  "44160f617ac5c8ce",
-  "23eb64dd8ef9aa6c",
-  "d99b440e5f281c4a",
-  "f32437f6f03eec58",
   "e86aae62215a24bc",
+  "arxiv:2612.23625",
+  "arxiv:2612.20313",
+  "ac018cf6db885ace",
+  "arxiv:2612.22573",
+  "arxiv:2612.19433",
+  "arxiv:2612.24280",
+  "44160f617ac5c8ce",
+  "90f2a1d82c4456b0",
+  "6db4baca74358cd1",
+  "4cebee8e00bfdb0d",
+  "3c56acb3e5a00742",
+  "0a6464c5c53036da",
   "5a4c15ae6b3569a8",
-  "7753f07ce6dfd0b3",
-  "94b1c36d1eb3278f"
+  "7753f07ce6dfd0b3"
  ],
- "deepReadId": "94b1c36d1eb3278f",
+ "deepReadId": "7753f07ce6dfd0b3",
  "llm": {
   "enabled": true,
   "ok": true
