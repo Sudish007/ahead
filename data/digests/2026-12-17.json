@@ -1,10 +1,10 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T12:21:52.834Z",
- "wordCount": 809,
+ "generatedAt": "2026-12-17T21:47:14.101Z",
+ "wordCount": 745,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's key developments span frontier video generation, agentic physical interaction limits, and emerging safety concerns in advanced language models. First, PixVerse-Omni arrives as a notable video model capable of generating long-form content natively at high resolution. Second, new research into visual agents reveals a stark contrast, showing they excel in abstract tasks like competition math yet struggle significantly with basic physical interactions. Third, discussions around text generation highlight growing friction over unprompted or unwanted AI output styles. In robotics, empirical studies are clarifying how planners should condition vision-language-action models to optimize tool use. Meanwhile, safety evaluation frameworks continue to expand with benchmarks addressing human-centric risks in embodied systems, alongside growing scrutiny of internal training risks for advanced models like Anthropic's Model 7. These findings collectively underscore the ongoing transition toward more reliable omni-modal capabilities, rigorous physical grounding, and heightened oversight of frontier systems.",
+  "text": "Today's landscape features significant model releases, agent benchmarks, and industry infrastructure shifts. Mistral AI introduced new Nano and Flash variants alongside the preview release of mistralai/NemoChonk-Nano-95B-A7B-Preview, expanding options for efficient deployments. In video generation, PixVerse-Omni emerged as a notable model capable of natively generating extended 2K video sequences, while Apriel Agent Preview brought open-weight enterprise post-training derived from google/gemma4-26B-A4B-it. Meanwhile, researchers addressed foundational physical interaction gaps in visual agents and explored context conditioning limits between VLM planners and VLA action models. In the broader ecosystem, developer discussions highlighted growing pushback against identifiable LLM writing styles, and infrastructure analyses detailed major hardware expansions and software engineering trends shaping the coming year.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,28 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "12be5a024826a820",
+     "title": "Mistral 5. Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
+     "sourceIds": [
+      "mistral",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Mistral AI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "New Nano and Flash variants from Mistral provide immediate options for lightweight, efficient AI deployments.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T12:00:06.000Z",
+     "category": "labs",
+     "score": 18.17
+    },
     {
      "id": "arxiv:2612.25958",
      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
@@ -26,16 +48,16 @@
       "arXiv cs.CV"
      ],
      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution.",
-     "why": "PixVerse-Omni introduces native generation of 90-second videos at 2K resolution, pushing video model limits.",
+     "why": "PixVerse-Omni pushes video generation limits by natively producing extended durations at high resolution.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T00:00:00.000Z",
      "category": "research",
-     "score": 16.67
+     "score": 15.57
     },
     {
-     "id": "arxiv:2612.26079",
-     "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-     "url": "https://arxiv.org/abs/2612.26079",
+     "id": "arxiv:2612.25636",
+     "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+     "url": "https://arxiv.org/abs/2612.25636",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.AI"
@@ -44,12 +66,12 @@
       "HF Daily Papers",
       "arXiv cs.AI"
      ],
-     "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically.",
-     "why": "Visual agents excel at abstract reasoning but struggle severely with basic physical interactions.",
+     "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it.",
+     "why": "Apriel Agent Preview offers an open-weight enterprise post-training option built from google/gemma4-26B-A4B-it.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
      "category": "research",
-     "score": 14.94
+     "score": 14.31
     },
     {
      "id": "32376f983eb9989b",
@@ -65,11 +87,36 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Highlights developer and user frustration regarding unwanted or recognizable AI-generated text styles.",
+     "why": "Developer backlash against boilerplate LLM text signals a growing demand for authentic human communication.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T23:28:40.000Z",
      "category": "news",
-     "score": 14.88
+     "score": 14.24
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.26079",
+     "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+     "url": "https://arxiv.org/abs/2612.26079",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically.",
+     "why": "Exposes critical gaps in how frontier visual agents handle simple physical interactions compared to humans.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "category": "research",
+     "score": 13.88
     },
     {
      "id": "arxiv:2612.23105",
@@ -84,18 +131,12 @@
       "arXiv cs.CV"
      ],
      "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA?",
-     "why": "Explores optimal context conditioning for vision-language-action models called by vision-language model planners.",
+     "why": "Investigates optimal context conditioning strategies when pairing VLM planners with VLA action models.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T00:00:00.000Z",
      "category": "research",
-     "score": 14.39
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
+     "score": 13.43
+    },
     {
      "id": "arxiv:2612.21936",
      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
@@ -107,49 +148,11 @@
       "HF Daily Papers"
      ],
      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
-     "why": "Embodied-SafeWorld provides a comprehensive benchmark for evaluating human-centric safety in embodied AI.",
+     "why": "Provides a comprehensive safety benchmark for evaluating human-centric risks in embodied AI systems.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T00:00:00.000Z",
      "category": "research",
-     "score": 13.76
-    },
-    {
-     "id": "arxiv:2612.26213",
-     "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-     "url": "https://arxiv.org/abs/2612.26213",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
-     ],
-     "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds.",
-     "why": "Digital World Models learn the complex physics of cloud infrastructure to improve foresight.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T00:00:00.000Z",
-     "category": "research",
-     "score": 13.26
-    },
-    {
-     "id": "arxiv:2612.25599",
-     "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
-     "url": "https://arxiv.org/abs/2612.25599",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.LG"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.LG"
-     ],
-     "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model?",
-     "why": "Investigates the role of recurrence and loops in scaling test-time computation for pretrained language models.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-15T23:06:26.000Z",
-     "category": "research",
-     "score": 12.94
+     "score": 12.85
     }
    ]
   },
@@ -168,28 +171,28 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 3,455 likes · 47,014 downloads",
-     "why": "baidu/Unlimited-SVG offers image-text-to-text transformer capabilities on Hugging Face.",
+     "why": "Baidu's release adds a new image-text-to-text transformer option to the open-source ecosystem.",
      "whySource": "llm",
      "publishedAt": "2026-11-25T03:40:42.000Z",
      "category": "releases",
-     "score": 9.32
+     "score": 8.75
     },
     {
-     "id": "067146a7bf716f26",
-     "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-     "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+     "id": "ecfe77bc504013b9",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "text-generation · gguf · 392 likes · 211,777 downloads",
-     "why": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF provides a new coding-focused model variant.",
+     "summary": "622 likes · 0 downloads",
+     "why": "Introduces a large preview model expanding the available architectural options for researchers.",
      "whySource": "llm",
-     "publishedAt": "2026-12-08T09:53:44.000Z",
+     "publishedAt": "2026-12-16T13:29:19.000Z",
      "category": "releases",
-     "score": 8.31
+     "score": 8.64
     },
     {
      "id": "d743533157786d00",
@@ -202,11 +205,11 @@
       "GitHub new repos: ai-agents"
      ],
      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort,…",
-     "why": "opentv provides an open-source workflow alternative for short dramas and motion comics.",
+     "why": "Provides open-source templates and workflows tailored for building viral short-form drama content with coding agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T16:35:31.000Z",
      "category": "releases",
-     "score": 8.29
+     "score": 7.86
     }
    ]
   },
@@ -215,39 +218,39 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "a9e79e8ade0e8634",
-     "title": "PerfectTed is making AI everyone’s advantage",
-     "url": "https://openai.com/business/customer-stories/perfectted",
+     "id": "87588e29dd0215bb",
+     "title": "Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report",
      "sourceIds": [
       "openai"
      ],
      "sourceNames": [
       "OpenAI"
      ],
-     "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-     "why": "Shows practical application of OpenAI tools for workflow automation in a global brand.",
+     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+     "why": "Reviews platform interventions and election integrity efforts during major democratic voting cycles.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T00:00:00.000Z",
+     "publishedAt": "2026-12-17T17:00:00.000Z",
      "category": "labs",
-     "score": 5.52,
+     "score": 6.38,
      "readMinutes": 1
     },
     {
-     "id": "4cebee8e00bfdb0d",
-     "title": "Advancing frontier cyber defense with Gemini Titanium",
-     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "id": "26040c66e29ca444",
+     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+     "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
      "sourceIds": [
-      "deepmind"
+      "hf-blog"
      ],
      "sourceNames": [
-      "Google DeepMind"
+      "Hugging Face Blog"
      ],
      "summary": "",
-     "why": "Highlights advancements in cyber defense using Gemini Titanium.",
+     "why": "Extends vLLM capabilities with new segmentation and pointing features for Molmo 3.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T16:00:35.000Z",
+     "publishedAt": "2026-12-17T19:24:18.000Z",
      "category": "labs",
-     "score": 4.73
+     "score": 4.78
     }
    ]
   },
@@ -256,40 +259,40 @@
    "title": "Analysis worth reading",
    "entries": [
     {
-     "id": "94b1c36d1eb3278f",
-     "title": "Current Research Threads in Agent Foundations at Resolution",
-     "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+     "id": "f8f3724658972243",
+     "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+     "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
      "sourceIds": [
-      "alignmentforum"
+      "semianalysis"
      ],
      "sourceNames": [
-      "Alignment Forum"
+      "SemiAnalysis"
      ],
-     "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
-     "why": "Examines current mathematical and scientific research foundations for AI agents.",
+     "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
+     "why": "Details industrial solar manufacturing expansions and domestic supply chain shifts for energy infrastructure.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T01:19:29.000Z",
+     "publishedAt": "2026-12-17T15:05:16.000Z",
      "category": "blogs",
-     "score": 2.04,
-     "readMinutes": 62
+     "score": 6.15,
+     "readMinutes": 42
     },
     {
-     "id": "1986f8ffe7740a50",
-     "title": "Datasette Enrichments (Datasette Advent Day 16)",
-     "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+     "id": "891ad5fb702b6514",
+     "title": "Top 5 AI Software Development Trends of 2026",
+     "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
      "sourceIds": [
-      "simonw"
+      "latentspace"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Latent Space"
      ],
-     "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.",
-     "why": "Datasette Enrichments introduces row-by-row data transformations for regular expressions and geocoding.",
+     "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+     "why": "Outlines key software engineering trends and operational paradigm shifts defining modern AI development.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T23:54:15.000Z",
+     "publishedAt": "2026-12-17T15:00:00.000Z",
      "category": "blogs",
-     "score": 3.15,
-     "readMinutes": 1
+     "score": 4.39,
+     "readMinutes": 11
     }
    ]
   },
@@ -298,44 +301,44 @@
    "title": "One deep read",
    "entries": [
     {
-     "id": "14356c57ab78b557",
-     "title": "Risk Rises For Anthropic’s Model 7",
-     "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+     "id": "360e58d5edaa7edf",
+     "title": "AI #199: Lighting a Fire",
+     "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
      "sourceIds": [
       "zvi"
      ],
      "sourceNames": [
       "Don't Worry About the Vase"
      ],
-     "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
-     "why": "Examines potential high-stakes misalignment and automated AI R&D risks in Anthropic's internal Model 7.",
+     "summary": "The pace of AI developments continues to accelerate.",
+     "why": "Summarizes the rapidly accelerating pace of concurrent breakthroughs across the broader artificial intelligence ecosystem.",
      "whySource": "llm",
-     "publishedAt": "2026-12-13T13:31:37.000Z",
+     "publishedAt": "2026-12-17T13:57:00.000Z",
      "category": "blogs",
-     "score": 0.81,
-     "readMinutes": 50
+     "score": 4.3,
+     "readMinutes": 94
     }
    ]
   }
  ],
  "itemIds": [
+  "12be5a024826a820",
   "arxiv:2612.25958",
-  "arxiv:2612.26079",
+  "arxiv:2612.25636",
   "32376f983eb9989b",
+  "arxiv:2612.26079",
   "arxiv:2612.23105",
   "arxiv:2612.21936",
-  "arxiv:2612.26213",
-  "arxiv:2612.25599",
   "59a89b432895de11",
-  "067146a7bf716f26",
+  "ecfe77bc504013b9",
   "d743533157786d00",
-  "a9e79e8ade0e8634",
-  "4cebee8e00bfdb0d",
-  "94b1c36d1eb3278f",
-  "1986f8ffe7740a50",
-  "14356c57ab78b557"
+  "87588e29dd0215bb",
+  "26040c66e29ca444",
+  "f8f3724658972243",
+  "891ad5fb702b6514",
+  "360e58d5edaa7edf"
  ],
- "deepReadId": "14356c57ab78b557",
+ "deepReadId": "360e58d5edaa7edf",
  "llm": {
   "enabled": true,
   "ok": true
