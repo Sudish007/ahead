@@ -1,10 +1,10 @@
 {
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T04:38:33.569Z",
- "wordCount": 733,
+ "generatedAt": "2026-12-17T12:21:52.834Z",
+ "wordCount": 809,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments span critical updates in policy, robotics, model alignment, and enterprise security. Google faces a significant FTC settlement requiring a payment and allowing schools to opt out of AI mode. In robotics and vision-language-action policies, researchers introduced risk-controlled internal stopping to prevent robot policies from undoing completed work. Research into language model personas identified concession aversion, where skeptical personas reject true claims despite internal model states indicating truth. Additionally, enterprise infrastructure encounters continuous automated attacks using AI tools, while new model releases and agent data engines like VideoFoundry advance scalable video collection and annotation capabilities. These updates collectively highlight the growing emphasis on safety, regulatory compliance, robustness in physical and digital deployments, and understanding nuanced behaviors across frontier architectures.",
+  "text": "Today's key developments span frontier video generation, agentic physical interaction limits, and emerging safety concerns in advanced language models. First, PixVerse-Omni arrives as a notable video model capable of generating long-form content natively at high resolution. Second, new research into visual agents reveals a stark contrast, showing they excel in abstract tasks like competition math yet struggle significantly with basic physical interactions. Third, discussions around text generation highlight growing friction over unprompted or unwanted AI output styles. In robotics, empirical studies are clarifying how planners should condition vision-language-action models to optimize tool use. Meanwhile, safety evaluation frameworks continue to expand with benchmarks addressing human-centric risks in embodied systems, alongside growing scrutiny of internal training risks for advanced models like Anthropic's Model 7. These findings collectively underscore the ongoing transition toward more reliable omni-modal capabilities, rigorous physical grounding, and heightened oversight of frontier systems.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,44 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "arxiv:2612.25958",
+     "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+     "url": "https://arxiv.org/abs/2612.25958",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution.",
+     "why": "PixVerse-Omni introduces native generation of 90-second videos at 2K resolution, pushing video model limits.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "category": "research",
+     "score": 16.67
+    },
+    {
+     "id": "arxiv:2612.26079",
+     "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+     "url": "https://arxiv.org/abs/2612.26079",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically.",
+     "why": "Visual agents excel at abstract reasoning but struggle severely with basic physical interactions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "category": "research",
+     "score": 14.94
+    },
     {
      "id": "32376f983eb9989b",
      "title": "I don't want your goddamn Claude output",
@@ -27,70 +65,30 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Highlights emerging user fatigue and pushback against automated tool output quality on developer platforms.",
+     "why": "Highlights developer and user frustration regarding unwanted or recognizable AI-generated text styles.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T23:28:40.000Z",
      "category": "news",
-     "score": 15.21
+     "score": 14.88
     },
     {
-     "id": "arxiv:2612.19947",
-     "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
-     "url": "https://arxiv.org/abs/2612.19947",
+     "id": "arxiv:2612.23105",
+     "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2612.23105",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.AI"
+      "arxiv-cs.CV"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.AI"
+      "arXiv cs.CV"
      ],
-     "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success.",
-     "why": "Exposes evaluation flaws in robotic manipulation by addressing task completion stability and internal stopping criteria.",
+     "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA?",
+     "why": "Explores optimal context conditioning for vision-language-action models called by vision-language model planners.",
      "whySource": "llm",
-     "publishedAt": "2026-12-12T00:00:00.000Z",
+     "publishedAt": "2026-12-14T00:00:00.000Z",
      "category": "research",
-     "score": 13.64
-    },
-    {
-     "id": "2d4264c2aceb6155",
-     "title": "Allstate has been attacked almost continuously by AI tools",
-     "url": "https://www.allstate.com/serviceupdate",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Demonstrates the escalating operational security threats enterprises face from persistent automated tool attacks.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T16:22:03.000Z",
-     "category": "news",
-     "score": 13.41
-    },
-    {
-     "id": "41589370651c6f46",
-     "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-     "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Shows regulatory shifts and financial liabilities impacting educational deployments and product opt-out controls.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T15:54:59.000Z",
-     "category": "news",
-     "score": 13.33
+     "score": 14.39
     }
    ]
   },
@@ -98,25 +96,6 @@
    "key": "research",
    "title": "Research",
    "entries": [
-    {
-     "id": "arxiv:2612.25095",
-     "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-     "url": "https://arxiv.org/abs/2612.25095",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CL"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CL"
-     ],
-     "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion.",
-     "why": "Identifies model limitations where skeptical personas reject factual claims despite accurate internal prompt representations.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-08T00:00:00.000Z",
-     "category": "research",
-     "score": 12.9
-    },
     {
      "id": "arxiv:2612.21936",
      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
@@ -128,28 +107,49 @@
       "HF Daily Papers"
      ],
      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
-     "why": "Establishes a comprehensive evaluation framework for human-centric safety in embodied artificial intelligence deployments.",
+     "why": "Embodied-SafeWorld provides a comprehensive benchmark for evaluating human-centric safety in embodied AI.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T00:00:00.000Z",
      "category": "research",
-     "score": 11.49
+     "score": 13.76
     },
     {
-     "id": "arxiv:2612.26190",
-     "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-     "url": "https://arxiv.org/abs/2612.26190",
+     "id": "arxiv:2612.26213",
+     "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+     "url": "https://arxiv.org/abs/2612.26213",
      "sourceIds": [
-      "hf-papers"
+      "hf-papers",
+      "arxiv-cs.AI"
      ],
      "sourceNames": [
-      "HF Daily Papers"
+      "HF Daily Papers",
+      "arXiv cs.AI"
      ],
-     "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive.",
-     "why": "Provides a self-evolving agentic data engine to scale video collection and annotation for video models.",
+     "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds.",
+     "why": "Digital World Models learn the complex physics of cloud infrastructure to improve foresight.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T00:00:00.000Z",
      "category": "research",
-     "score": 11.22
+     "score": 13.26
+    },
+    {
+     "id": "arxiv:2612.25599",
+     "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+     "url": "https://arxiv.org/abs/2612.25599",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.LG"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.LG"
+     ],
+     "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model?",
+     "why": "Investigates the role of recurrence and loops in scaling test-time computation for pretrained language models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-15T23:06:26.000Z",
+     "category": "research",
+     "score": 12.94
     }
    ]
   },
@@ -168,11 +168,28 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 3,455 likes · 47,014 downloads",
-     "why": "Delivers new transformer-based image-text capabilities for community implementation and downstream adaptation.",
+     "why": "baidu/Unlimited-SVG offers image-text-to-text transformer capabilities on Hugging Face.",
      "whySource": "llm",
      "publishedAt": "2026-11-25T03:40:42.000Z",
      "category": "releases",
-     "score": 9.88
+     "score": 9.32
+    },
+    {
+     "id": "067146a7bf716f26",
+     "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+     "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · gguf · 392 likes · 211,777 downloads",
+     "why": "Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF provides a new coding-focused model variant.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T09:53:44.000Z",
+     "category": "releases",
+     "score": 8.31
     },
     {
      "id": "d743533157786d00",
@@ -185,28 +202,11 @@
       "GitHub new repos: ai-agents"
      ],
      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort,…",
-     "why": "Offers open-source templates and coding agent integrations for short-form video and motion comic workflows.",
+     "why": "opentv provides an open-source workflow alternative for short dramas and motion comics.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T16:35:31.000Z",
      "category": "releases",
-     "score": 8.61
-    },
-    {
-     "id": "cc9849d55b6d6311",
-     "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-     "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "image-text-to-text · transformers · 482 likes · 4,032 downloads",
-     "why": "Introduces an uncensored transformer model variation for specialized community use cases and experimentation.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-14T12:56:12.000Z",
-     "category": "releases",
-     "score": 8.13
+     "score": 8.29
     }
    ]
   },
@@ -214,6 +214,24 @@
    "key": "labs",
    "title": "From the labs",
    "entries": [
+    {
+     "id": "a9e79e8ade0e8634",
+     "title": "PerfectTed is making AI everyone’s advantage",
+     "url": "https://openai.com/business/customer-stories/perfectted",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+     "why": "Shows practical application of OpenAI tools for workflow automation in a global brand.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T00:00:00.000Z",
+     "category": "labs",
+     "score": 5.52,
+     "readMinutes": 1
+    },
     {
      "id": "4cebee8e00bfdb0d",
      "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -225,29 +243,11 @@
       "Google DeepMind"
      ],
      "summary": "",
-     "why": "Advances frontier cyber defense capabilities using advanced enterprise tooling and security architecture.",
+     "why": "Highlights advancements in cyber defense using Gemini Titanium.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T16:00:35.000Z",
      "category": "labs",
-     "score": 5.49
-    },
-    {
-     "id": "97468ff51b265be9",
-     "title": "Building planetary resilience against disease outbreaks",
-     "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-     "sourceIds": [
-      "google-research"
-     ],
-     "sourceNames": [
-      "Google Research"
-     ],
-     "summary": "Earth AI",
-     "why": "Applies research methodologies to build planetary resilience against emerging disease outbreaks.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T21:50:44.000Z",
-     "category": "labs",
-     "score": 5.26,
-     "readMinutes": 1
+     "score": 4.73
     }
    ]
   },
@@ -266,11 +266,11 @@
       "Alignment Forum"
      ],
      "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
-     "why": "Explores foundational mathematical and scientific support for agent systems during technological transitions.",
+     "why": "Examines current mathematical and scientific research foundations for AI agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T01:19:29.000Z",
      "category": "blogs",
-     "score": 2.36,
+     "score": 2.04,
      "readMinutes": 62
     },
     {
@@ -284,11 +284,11 @@
       "Simon Willison"
      ],
      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.",
-     "why": "Enables row-by-row data transformations and extractions directly within structured database tables.",
+     "why": "Datasette Enrichments introduces row-by-row data transformations for regular expressions and geocoding.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T23:54:15.000Z",
      "category": "blogs",
-     "score": 3.65,
+     "score": 3.15,
      "readMinutes": 1
     }
    ]
@@ -308,29 +308,29 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
-     "why": "Examines emerging risk levels associated with high-stakes misalignment in advanced internal models.",
+     "why": "Examines potential high-stakes misalignment and automated AI R&D risks in Anthropic's internal Model 7.",
      "whySource": "llm",
      "publishedAt": "2026-12-13T13:31:37.000Z",
      "category": "blogs",
-     "score": 0.93,
+     "score": 0.81,
      "readMinutes": 50
     }
    ]
   }
  ],
  "itemIds": [
+  "arxiv:2612.25958",
+  "arxiv:2612.26079",
   "32376f983eb9989b",
-  "arxiv:2612.19947",
-  "2d4264c2aceb6155",
-  "41589370651c6f46",
-  "arxiv:2612.25095",
+  "arxiv:2612.23105",
   "arxiv:2612.21936",
-  "arxiv:2612.26190",
+  "arxiv:2612.26213",
+  "arxiv:2612.25599",
   "59a89b432895de11",
+  "067146a7bf716f26",
   "d743533157786d00",
-  "cc9849d55b6d6311",
+  "a9e79e8ade0e8634",
   "4cebee8e00bfdb0d",
-  "97468ff51b265be9",
   "94b1c36d1eb3278f",
   "1986f8ffe7740a50",
   "14356c57ab78b557"
