@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T04:38:33.569Z",
+ "wordCount": 733,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments span critical updates in policy, robotics, model alignment, and enterprise security. Google faces a significant FTC settlement requiring a payment and allowing schools to opt out of AI mode. In robotics and vision-language-action policies, researchers introduced risk-controlled internal stopping to prevent robot policies from undoing completed work. Research into language model personas identified concession aversion, where skeptical personas reject true claims despite internal model states indicating truth. Additionally, enterprise infrastructure encounters continuous automated attacks using AI tools, while new model releases and agent data engines like VideoFoundry advance scalable video collection and annotation capabilities. These updates collectively highlight the growing emphasis on safety, regulatory compliance, robustness in physical and digital deployments, and understanding nuanced behaviors across frontier architectures.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "32376f983eb9989b",
+     "title": "I don't want your goddamn Claude output",
+     "url": "https://news.ycombinator.com/item?id=50927814",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights emerging user fatigue and pushback against automated tool output quality on developer platforms.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T23:28:40.000Z",
+     "category": "news",
+     "score": 15.21
+    },
+    {
+     "id": "arxiv:2612.19947",
+     "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+     "url": "https://arxiv.org/abs/2612.19947",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success.",
+     "why": "Exposes evaluation flaws in robotic manipulation by addressing task completion stability and internal stopping criteria.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T00:00:00.000Z",
+     "category": "research",
+     "score": 13.64
+    },
+    {
+     "id": "2d4264c2aceb6155",
+     "title": "Allstate has been attacked almost continuously by AI tools",
+     "url": "https://www.allstate.com/serviceupdate",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Demonstrates the escalating operational security threats enterprises face from persistent automated tool attacks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T16:22:03.000Z",
+     "category": "news",
+     "score": 13.41
+    },
+    {
+     "id": "41589370651c6f46",
+     "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+     "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Shows regulatory shifts and financial liabilities impacting educational deployments and product opt-out controls.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T15:54:59.000Z",
+     "category": "news",
+     "score": 13.33
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.25095",
+     "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+     "url": "https://arxiv.org/abs/2612.25095",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion.",
+     "why": "Identifies model limitations where skeptical personas reject factual claims despite accurate internal prompt representations.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "category": "research",
+     "score": 12.9
+    },
+    {
+     "id": "arxiv:2612.21936",
+     "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+     "url": "https://arxiv.org/abs/2612.21936",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
+     "why": "Establishes a comprehensive evaluation framework for human-centric safety in embodied artificial intelligence deployments.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T00:00:00.000Z",
+     "category": "research",
+     "score": 11.49
+    },
+    {
+     "id": "arxiv:2612.26190",
+     "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+     "url": "https://arxiv.org/abs/2612.26190",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive.",
+     "why": "Provides a self-evolving agentic data engine to scale video collection and annotation for video models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "category": "research",
+     "score": 11.22
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "59a89b432895de11",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 3,455 likes · 47,014 downloads",
+     "why": "Delivers new transformer-based image-text capabilities for community implementation and downstream adaptation.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-25T03:40:42.000Z",
+     "category": "releases",
+     "score": 9.88
+    },
+    {
+     "id": "d743533157786d00",
+     "title": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort,…",
+     "why": "Offers open-source templates and coding agent integrations for short-form video and motion comic workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T16:35:31.000Z",
+     "category": "releases",
+     "score": 8.61
+    },
+    {
+     "id": "cc9849d55b6d6311",
+     "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+     "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 482 likes · 4,032 downloads",
+     "why": "Introduces an uncensored transformer model variation for specialized community use cases and experimentation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T12:56:12.000Z",
+     "category": "releases",
+     "score": 8.13
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "4cebee8e00bfdb0d",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "sourceIds": [
+      "deepmind"
+     ],
+     "sourceNames": [
+      "Google DeepMind"
+     ],
+     "summary": "",
+     "why": "Advances frontier cyber defense capabilities using advanced enterprise tooling and security architecture.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T16:00:35.000Z",
+     "category": "labs",
+     "score": 5.49
+    },
+    {
+     "id": "97468ff51b265be9",
+     "title": "Building planetary resilience against disease outbreaks",
+     "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+     "sourceIds": [
+      "google-research"
+     ],
+     "sourceNames": [
+      "Google Research"
+     ],
+     "summary": "Earth AI",
+     "why": "Applies research methodologies to build planetary resilience against emerging disease outbreaks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T21:50:44.000Z",
+     "category": "labs",
+     "score": 5.26,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "94b1c36d1eb3278f",
+     "title": "Current Research Threads in Agent Foundations at Resolution",
+     "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
+     "why": "Explores foundational mathematical and scientific support for agent systems during technological transitions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T01:19:29.000Z",
+     "category": "blogs",
+     "score": 2.36,
+     "readMinutes": 62
+    },
+    {
+     "id": "1986f8ffe7740a50",
+     "title": "Datasette Enrichments (Datasette Advent Day 16)",
+     "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.",
+     "why": "Enables row-by-row data transformations and extractions directly within structured database tables.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T23:54:15.000Z",
+     "category": "blogs",
+     "score": 3.65,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "14356c57ab78b557",
+     "title": "Risk Rises For Anthropic’s Model 7",
+     "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
+     "why": "Examines emerging risk levels associated with high-stakes misalignment in advanced internal models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-13T13:31:37.000Z",
+     "category": "blogs",
+     "score": 0.93,
+     "readMinutes": 50
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "32376f983eb9989b",
+  "arxiv:2612.19947",
+  "2d4264c2aceb6155",
+  "41589370651c6f46",
+  "arxiv:2612.25095",
+  "arxiv:2612.21936",
+  "arxiv:2612.26190",
+  "59a89b432895de11",
+  "d743533157786d00",
+  "cc9849d55b6d6311",
+  "4cebee8e00bfdb0d",
+  "97468ff51b265be9",
+  "94b1c36d1eb3278f",
+  "1986f8ffe7740a50",
+  "14356c57ab78b557"
+ ],
+ "deepReadId": "14356c57ab78b557",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
