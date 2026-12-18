@@ -1,10 +1,10 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T17:33:31.403Z",
- "wordCount": 881,
- "readingMinutes": 5,
+ "generatedAt": "2026-12-18T21:35:42.816Z",
+ "wordCount": 783,
+ "readingMinutes": 4,
  "overview": {
-  "text": "Today's key developments highlight significant advancements across real-time interaction, formal verification, evaluation frameworks, and model releases. OpenAI introduced GPT-Live-1.2, bringing full-duplex video capabilities to ChatGPT and the API so it can see and respond in real time, alongside insights into building its Intelligent UI. In research, investigations into public AI benchmarks address their outsized influence on spending and perception, while formal verification achieves machine-code level security for Signal. Additionally, new studies tackle speech deepfake detection failures across foundation models, evaluate autonomous agents on open-ended bioinformatics studies using evidence-grounded multimodal scoring, and improve asynchronous reinforcement learning with REINFORCE-K. Evaluation frameworks like Ageval now support long-running agents, and model releases feature new tools such as ideogram-ai/Ideogram-4.6-dev and apple/FLiTo for image-to-3d tasks. Together, these updates offer researchers and founders critical tools and analyses for scaling, verifying, and evaluating modern artificial intelligence systems.",
+  "text": "Today's developments highlight significant advancements across multimodal interaction, model evaluation, and foundational AI security. OpenAI introduced GPT-Live-1.2, bringing full-duplex video to ChatGPT and the OpenAI API to see and respond in real time. Meanwhile, investigations into public AI benchmarks address their outsized influence on spending and the perception of race leadership. In research, new studies evaluate speech deepfake detection across foundation models and examine autonomous agents in open-ended bioinformatics studies. Additionally, asynchronous reinforcement learning advances via REINFORCE-K for stable training despite weight mismatches. In enterprise and release updates, Databricks open-sourced Unity Ontology as a context layer for Genie enterprise agents, and new models like ideogram-ai/Ideogram-4.6-dev-Comfy and apple/FLiTo arrived on Hugging Face. Finally, Google Research applied Gemini to mathematical proof discovery, while OpenAI measured human oversight in agent-mediated research.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,11 +29,11 @@
       "Hacker News"
      ],
      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-     "why": "Enables real-time visual and conversational interactions by bringing full-duplex video to ChatGPT and the API.",
+     "why": "Brings real-time full-duplex video capabilities to ChatGPT and the OpenAI API for developers.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T08:00:00.000Z",
      "category": "labs",
-     "score": 17.52,
+     "score": 18.24,
      "readMinutes": 1
     },
     {
@@ -52,11 +52,11 @@
       "Hacker News"
      ],
      "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race.",
-     "why": "Examines how public benchmarks heavily influence AI spending and public perception of industry leaders.",
+     "why": "Investigates how public AI benchmarks heavily influence industry spending and leader perceptions.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T08:00:00.000Z",
      "category": "blogs",
-     "score": 16.96,
+     "score": 16.87,
      "readMinutes": 35
     },
     {
@@ -75,12 +75,38 @@
       "arXiv cs.AI"
      ],
      "summary": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software.",
-     "why": "Applies formal verification to mathematically prove software correctness at the machine-code level for real-world code.",
+     "why": "Achieves machine-code level formal verification for Signal's security to scale software correctness guarantees.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T05:00:00.000Z",
      "category": "research",
-     "score": 15.3
+     "score": 15.05
     },
+    {
+     "id": "bbc9f70e777a5d3f",
+     "title": "Gemini Helium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Represents a major new development in the Gemini ecosystem gaining high community interest.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T16:33:12.000Z",
+     "category": "news",
+     "score": 14.28
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.23279",
      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
@@ -92,18 +118,12 @@
       "HF Daily Papers"
      ],
      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
-     "why": "Highlights critical failure modes of speech deepfake detectors when deployed on audio from new generators and languages.",
+     "why": "Exposes how current speech deepfake detectors break down on audio from new generators and channels.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T00:00:00.000Z",
      "category": "research",
-     "score": 14
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
+     "score": 13.65
+    },
     {
      "id": "arxiv:2612.25928",
      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
@@ -117,11 +137,11 @@
       "arXiv cs.AI"
      ],
      "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists.",
-     "why": "Evaluates autonomous agents on open-ended bioinformatics studies using evidence-grounded multimodal scoring without single answers.",
+     "why": "Provides evidence-grounded multimodal scoring for evaluating autonomous agents in open-ended bioinformatics.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T05:24:25.000Z",
      "category": "research",
-     "score": 13.71
+     "score": 13.45
     },
     {
      "id": "arxiv:2612.27713",
@@ -136,30 +156,11 @@
       "arXiv cs.LG"
      ],
      "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older…",
-     "why": "Improves asynchronous reinforcement learning stability by addressing rollout engine and learner probability mismatches.",
+     "why": "Solves probability mismatches in asynchronous reinforcement learning to keep language models training stably.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T01:09:35.000Z",
      "category": "research",
-     "score": 13.6
-    },
-    {
-     "id": "arxiv:2612.28044",
-     "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-     "url": "https://arxiv.org/abs/2612.28044",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
-     ],
-     "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
-     "why": "Provides a composable and durable framework for evaluating long-running agents across hours under fixed criteria.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T06:55:04.000Z",
-     "category": "research",
-     "score": 13.09
+     "score": 13.4
     }
    ]
   },
@@ -178,11 +179,11 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusion-single-file · 1,267 likes · 451,787 downloads",
-     "why": "Offers a single-file diffusion model for image-to-image tasks with extensive community downloads.",
+     "why": "Offers new image-to-image single-file diffusion capabilities for developers and creators.",
      "whySource": "llm",
      "publishedAt": "2026-12-07T17:02:52.000Z",
      "category": "releases",
-     "score": 9.15
+     "score": 8.87
     },
     {
      "id": "e8dd2d0261d0e0fb",
@@ -195,11 +196,11 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusers · 1,362 likes · 9,175 downloads",
-     "why": "Provides diffusers support for image-to-image generation from the ideogram-ai team.",
+     "why": "Delivers updated diffusers-based image-to-image capabilities for open-source AI pipelines.",
      "whySource": "llm",
      "publishedAt": "2026-12-01T19:10:20.000Z",
      "category": "releases",
-     "score": 8.29
+     "score": 8.06
     },
     {
      "id": "3505a9f189f93772",
@@ -212,11 +213,11 @@
       "HF trending models"
      ],
      "summary": "image-to-3d · ml-flito · 352 likes · 0 downloads",
-     "why": "Introduces new machine learning capabilities for image-to-3d tasks from Apple.",
+     "why": "Introduces new ml-flito image-to-3d capabilities on Hugging Face.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T20:22:01.000Z",
      "category": "releases",
-     "score": 8.23
+     "score": 8
     }
    ]
   },
@@ -225,39 +226,39 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "ea2f6250042c9b36",
-     "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "id": "907da1cd29727012",
+     "title": "Mathematical proof discovery with Gemini",
+     "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
      "sourceIds": [
       "google-research"
      ],
      "sourceNames": [
       "Google Research"
      ],
-     "summary": "Health & Bioscience",
-     "why": "Accelerates health and bioscience AI prototyping beyond traditional bottlenecks using specialized models.",
+     "summary": "Algorithms & Theory",
+     "why": "Applies Gemini algorithms and theory to mathematical proof discovery.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T16:53:57.000Z",
+     "publishedAt": "2026-12-18T19:40:00.000Z",
      "category": "labs",
-     "score": 5.92,
+     "score": 5.78,
      "readMinutes": 1
     },
     {
-     "id": "88243b2551bd3a7b",
-     "title": "How we built Intelligent UI in ChatGPT",
-     "url": "https://openai.com/index/how-we-built-intelligent-ui",
+     "id": "88f5bfc0a828ea1a",
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
      "sourceIds": [
       "openai"
      ],
      "sourceNames": [
       "OpenAI"
      ],
-     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-     "why": "Details the architecture behind Intelligent UI in ChatGPT, including a server-side compiler and client runtime.",
+     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+     "why": "Tracks human oversight and decision-making during agent-mediated AI research experiments.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T08:00:00.000Z",
+     "publishedAt": "2026-12-18T11:30:00.000Z",
      "category": "labs",
-     "score": 5.82,
+     "score": 5.76,
      "readMinutes": 1
     }
    ]
@@ -267,40 +268,40 @@
    "title": "Analysis worth reading",
    "entries": [
     {
-     "id": "0a47a8499f4a4b0c",
-     "title": "Quoting Hang Xu",
-     "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+     "id": "9ea9505149d7f4a8",
+     "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+     "url": "https://latent.space/p/databricks-unity-ontology/",
      "sourceIds": [
-      "simonw"
+      "latentspace"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Latent Space"
      ],
-     "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which…",
-     "why": "Discusses how AI design tools shift the creative process by requiring designers to scale complex outputs back down.",
+     "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+     "why": "Open-sources Unity Ontology to establish a context layer for Genie enterprise agents.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T08:03:51.000Z",
+     "publishedAt": "2026-12-18T17:59:00.000Z",
      "category": "blogs",
-     "score": 3.33,
-     "readMinutes": 1
+     "score": 4.66,
+     "readMinutes": 8
     },
     {
-     "id": "8b3ab1cf59458ed8",
-     "title": "llm-openai-via-codex 0.1a1",
-     "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+     "id": "031764102dbcf960",
+     "title": "Control evals are pretty cursed",
+     "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
      "sourceIds": [
-      "simonw"
+      "alignmentforum"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Alignment Forum"
      ],
-     "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
-     "why": "Provides a plugin to access models via existing ChatGPT sessions while billing through current subscriptions.",
+     "summary": "This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols.",
+     "why": "Discusses the inherent challenges and complexities involved in control evaluations for alignment.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T07:10:13.000Z",
+     "publishedAt": "2026-12-18T20:33:14.000Z",
      "category": "blogs",
-     "score": 3.27,
-     "readMinutes": 1
+     "score": 3.92,
+     "readMinutes": 10
     }
    ]
   },
@@ -319,11 +320,11 @@
       "Alignment Forum"
      ],
      "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
-     "why": "Explores current mathematical and scientific research threads underlying agent foundations during revolutionary technological times.",
+     "why": "Explores the mathematical and scientific foundations required for modern AI agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T01:19:29.000Z",
      "category": "blogs",
-     "score": 1.16,
+     "score": 1.07,
      "readMinutes": 64
     }
    ]
@@ -333,17 +334,17 @@
   "59a3bc9939b05d6b",
   "259b49d0f833a9c1",
   "arxiv:2612.26424",
+  "bbc9f70e777a5d3f",
   "arxiv:2612.23279",
   "arxiv:2612.25928",
   "arxiv:2612.27713",
-  "arxiv:2612.28044",
   "fd31551531dd98a8",
   "e8dd2d0261d0e0fb",
   "3505a9f189f93772",
-  "ea2f6250042c9b36",
-  "88243b2551bd3a7b",
-  "0a47a8499f4a4b0c",
-  "8b3ab1cf59458ed8",
+  "907da1cd29727012",
+  "88f5bfc0a828ea1a",
+  "9ea9505149d7f4a8",
+  "031764102dbcf960",
   "94b1c36d1eb3278f"
  ],
  "deepReadId": "94b1c36d1eb3278f",
