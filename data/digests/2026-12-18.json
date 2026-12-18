@@ -1,10 +1,10 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T03:54:44.803Z",
- "wordCount": 642,
- "readingMinutes": 3,
+ "generatedAt": "2026-12-18T11:58:48.378Z",
+ "wordCount": 810,
+ "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments highlight critical shifts across model safety, recursive self-improvement, and benchmark reliability. Discussion erupted around Opus5.5 safeguards triggering unexpectedly during queries regarding Huawei GPUs and local models, alongside fresh scrutiny of public AI benchmarks and their heavy influence on industry spending and perception. In research, new techniques emerge such as RoVeRSI, which provides rolling-verified recursive self-improvement from noisy feedback in batched data streams, and evaluations of autonomous AI agents tackling open-ended computer architecture design. Meanwhile, generative modeling sees progress through magnitude-preserving discriminators enabling efficient GANs, and implicit neural tokenizers are introduced as neural surrogates for subword tokenizers. Model releases bring updates including ideogram-ai/Ideogram-4.6-dev and mistralai/NemoChonk-Flash-422B-A24B-Preview, while labs explore model handoff and frontier model augmentation.",
+  "text": "Public AI benchmarks heavily influence industry spending and public perception, yet recent investigations highlight flaws in how we measure progress. At the same time, researchers are tackling core technical bottlenecks across verification, evaluation, and reinforcement learning. Formal verification is pushing to scale machine-code level correctness for complex software like Signal, while new frameworks like Codar-Bio-Bench and Ageval address the distinct evaluation challenges of open-ended bioinformatics studies and long-running autonomous agents. In speech processing, AASIST4 exposes deep vulnerability in deepfake detectors when deployed against unseen generators and languages. Concurrently, new algorithmic approaches like REINFORCE-K tackle asynchronous reinforcement learning stability by managing probability mismatches between rollout engines and learners, and multi-teacher distillation methods improve on-policy efficiency. These developments highlight a broader shift toward rigorous verification, robust evaluation, and stable training dynamics over simple benchmark scaling.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -14,49 +14,54 @@
    "title": "Must know",
    "entries": [
     {
-     "id": "dba874626752be32",
-     "title": "Claude Conjectures",
-     "url": "https://www.anthropic.com/conjectures",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
+     "id": "259b49d0f833a9c1",
+     "title": "Lies, Damned Lies, and AI Benchmarks",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
      "sourceIds": [
       "hn-front",
+      "hamel",
       "hn-top"
      ],
      "sourceNames": [
       "HN front page",
+      "Hamel Husain",
       "Hacker News"
      ],
-     "summary": "",
-     "why": "Examines emerging conjectures around Claude models.",
+     "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race.",
+     "why": "Investigates public benchmarks that heavily influence AI spending and public perception.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T17:05:34.000Z",
-     "category": "news",
-     "score": 13.6
+     "publishedAt": "2026-12-17T08:00:00.000Z",
+     "category": "blogs",
+     "score": 15.76,
+     "readMinutes": 35
     },
     {
-     "id": "3d390c18efc3bce3",
-     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-     "url": "https://news.ycombinator.com/item?id=50933107",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50933107",
+     "id": "arxiv:2612.26424",
+     "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+     "url": "https://arxiv.org/abs/2612.26424",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50946331",
      "sourceIds": [
       "hn-front",
-      "hn-top"
+      "hn-top",
+      "arxiv-cs.AI"
      ],
      "sourceNames": [
       "HN front page",
-      "Hacker News"
+      "Hacker News",
+      "arXiv cs.AI"
      ],
-     "summary": "",
-     "why": "Highlights unexpected safeguard triggers regarding hardware queries and local models.",
+     "summary": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software.",
+     "why": "Scales formal verification mathematically to guarantee software correctness at the machine-code level.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T09:18:12.000Z",
-     "category": "news",
-     "score": 13.24
+     "publishedAt": "2026-12-17T05:00:00.000Z",
+     "category": "research",
+     "score": 15.08
     },
     {
-     "id": "arxiv:2612.25282",
-     "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-     "url": "https://arxiv.org/abs/2612.25282",
+     "id": "arxiv:2612.25928",
+     "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+     "url": "https://arxiv.org/abs/2612.25928",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.AI"
@@ -65,32 +70,29 @@
       "HF Daily Papers",
       "arXiv cs.AI"
      ],
-     "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering.",
-     "why": "Offers a path to automated agent improvement using noisy feedback streams.",
+     "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists.",
+     "why": "Evaluates autonomous agents on open-ended bioinformatics studies using evidence-grounded multimodal scoring.",
      "whySource": "llm",
-     "publishedAt": "2026-12-15T18:31:32.000Z",
+     "publishedAt": "2026-12-16T05:24:25.000Z",
      "category": "research",
-     "score": 13.15
+     "score": 14.26
     },
     {
-     "id": "3fd5342efb14135d",
-     "title": "AI companies said the quiet part out loud",
-     "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
+     "id": "arxiv:2612.23279",
+     "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+     "url": "https://arxiv.org/abs/2612.23279",
      "sourceIds": [
-      "hn-front",
-      "hn-top"
+      "hf-papers"
      ],
      "sourceNames": [
-      "HN front page",
-      "Hacker News"
+      "HF Daily Papers"
      ],
-     "summary": "",
-     "why": "Reveals candid disclosures from AI industry leadership.",
+     "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
+     "why": "Reveals that speech deepfake detectors break down on new generators and channels.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T21:33:07.000Z",
-     "category": "news",
-     "score": 12.49
+     "publishedAt": "2026-12-14T00:00:00.000Z",
+     "category": "research",
+     "score": 13.9
     }
    ]
   },
@@ -99,48 +101,47 @@
    "title": "Research",
    "entries": [
     {
-     "id": "arxiv:2612.21142",
-     "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-     "url": "https://arxiv.org/abs/2612.21142",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50925475",
+     "id": "arxiv:2612.27713",
+     "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+     "url": "https://arxiv.org/abs/2612.27713",
      "sourceIds": [
       "hf-papers",
-      "hn-front"
+      "arxiv-cs.LG"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "HN front page"
+      "arXiv cs.LG"
      ],
-     "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise.",
-     "why": "Pushes autonomous agents into challenging open-ended architecture design tasks.",
+     "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older…",
+     "why": "Enables stable asynchronous reinforcement learning with KL-regularized importance sampling for language models.",
      "whySource": "llm",
-     "publishedAt": "2026-12-13T00:00:00.000Z",
+     "publishedAt": "2026-12-17T01:09:35.000Z",
      "category": "research",
-     "score": 12.47
+     "score": 13.8
     },
     {
-     "id": "arxiv:2612.25388",
-     "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-     "url": "https://arxiv.org/abs/2612.25388",
+     "id": "arxiv:2612.28044",
+     "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+     "url": "https://arxiv.org/abs/2612.28044",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.CV"
+      "arxiv-cs.AI"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.CV"
+      "arXiv cs.AI"
      ],
-     "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable.",
-     "why": "Improves GAN efficiency and stability on diverse visual datasets.",
+     "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
+     "why": "Provides a composable evaluation framework for long-running agents with state persistence.",
      "whySource": "llm",
-     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "publishedAt": "2026-12-17T06:55:04.000Z",
      "category": "research",
-     "score": 12.32
+     "score": 13.58
     },
     {
-     "id": "arxiv:2612.26601",
-     "title": "Implicit Neural Tokenizers",
-     "url": "https://arxiv.org/abs/2612.26601",
+     "id": "arxiv:2612.28238",
+     "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+     "url": "https://arxiv.org/abs/2612.28238",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.CL"
@@ -149,12 +150,12 @@
       "HF Daily Papers",
       "arXiv cs.CL"
      ],
-     "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers.",
-     "why": "Introduces neural surrogates for subword tokenizers.",
+     "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth.",
+     "why": "Consolidates reinforcement learning specialists through multi-teacher on-policy distillation across dynamic depth.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T13:53:58.000Z",
+     "publishedAt": "2026-12-17T09:17:04.000Z",
      "category": "research",
-     "score": 12.15
+     "score": 12.58
     }
    ]
   },
@@ -173,11 +174,28 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusers · 1,362 likes · 9,175 downloads",
-     "why": "Provides new image-to-image diffusers capabilities.",
+     "why": "Offers new image-to-image capabilities within the diffusers ecosystem.",
      "whySource": "llm",
      "publishedAt": "2026-12-01T19:10:20.000Z",
      "category": "releases",
-     "score": 9.21
+     "score": 8.63
+    },
+    {
+     "id": "c57e45770949d7c2",
+     "title": "fishaudio/realtime1-mini-thinker",
+     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "audio-text-to-text · 338 likes · 1,647 downloads",
+     "why": "Delivers a new audio-text-to-text model for realtime applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T07:23:18.000Z",
+     "category": "releases",
+     "score": 8.2
     },
     {
      "id": "85d0a198e9daa68c",
@@ -189,29 +207,12 @@
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "345 likes · 0 downloads",
-     "why": "Expands options with a new preview model release.",
+     "summary": "433 likes · 1,840 downloads",
+     "why": "Introduces a large preview model for advanced text generation tasks.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T13:27:53.000Z",
      "category": "releases",
-     "score": 8.22
-    },
-    {
-     "id": "b13d256f403efc88",
-     "title": "rustyardorg/rustyard",
-     "url": "https://github.com/rustyardorg/rustyard",
-     "sourceIds": [
-      "gh-trending-agents"
-     ],
-     "sourceNames": [
-      "GitHub new repos: ai-agents"
-     ],
-     "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux.",
-     "why": "Delivers an open-source package manager and alternative finder for Rust apps.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-14T13:17:13.000Z",
-     "category": "releases",
-     "score": 7.84
+     "score": 7.81
     }
    ]
   },
@@ -219,6 +220,23 @@
    "key": "labs",
    "title": "From the labs",
    "entries": [
+    {
+     "id": "bfb1dfb3f52ab1a9",
+     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+     "sourceIds": [
+      "hf-blog"
+     ],
+     "sourceNames": [
+      "Hugging Face Blog"
+     ],
+     "summary": "",
+     "why": "Explores how prompt language affects Arabic automatic speech recognition performance.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T05:00:13.000Z",
+     "category": "labs",
+     "score": 4.37
+    },
     {
      "id": "2a314de7e8671607",
      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -230,28 +248,11 @@
       "Hugging Face Blog"
      ],
      "summary": "",
-     "why": "Explores decision fine-tuning for model handoff in agent workflows.",
+     "why": "Demonstrates fine-tuning techniques for model handoff in autonomous agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T22:51:03.000Z",
      "category": "labs",
-     "score": 4.54
-    },
-    {
-     "id": "ee706ac258555a12",
-     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-     "sourceIds": [
-      "hf-blog"
-     ],
-     "sourceNames": [
-      "Hugging Face Blog"
-     ],
-     "summary": "",
-     "why": "Augments frontier models using Granite Switch.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T17:52:43.000Z",
-     "category": "labs",
-     "score": 4.12
+     "score": 3.88
     }
    ]
   },
@@ -260,39 +261,39 @@
    "title": "Analysis worth reading",
    "entries": [
     {
-     "id": "259b49d0f833a9c1",
-     "title": "Lies, Damned Lies, and AI Benchmarks",
-     "url": "https://hamel.dev/blog/posts/benchmarks/",
-     "sourceIds": [
-      "hamel"
-     ],
-     "sourceNames": [
-      "Hamel Husain"
-     ],
-     "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race.",
-     "why": "Investigates the integrity and influence of public AI benchmarks.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T08:00:00.000Z",
-     "category": "blogs",
-     "score": 3.41,
-     "readMinutes": 35
-    },
-    {
-     "id": "3ca93efdfa3c5790",
-     "title": "Quoting Gilad Edelman",
-     "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+     "id": "0a47a8499f4a4b0c",
+     "title": "Quoting Hang Xu",
+     "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
      "sourceIds": [
       "simonw"
      ],
      "sourceNames": [
       "Simon Willison"
      ],
-     "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world…",
-     "why": "Discusses the human cost of writing and content creation.",
+     "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which…",
+     "why": "Examines how AI design tools require designers to scale broad concepts down.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T00:27:27.000Z",
+     "publishedAt": "2026-12-18T08:03:51.000Z",
      "category": "blogs",
-     "score": 3.74,
+     "score": 3.71,
+     "readMinutes": 1
+    },
+    {
+     "id": "8b3ab1cf59458ed8",
+     "title": "llm-openai-via-codex 0.1a1",
+     "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
+     "why": "Provides a plugin for accessing models using existing session subscriptions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T07:10:13.000Z",
+     "category": "blogs",
+     "score": 3.65,
      "readMinutes": 1
     }
    ]
@@ -312,31 +313,31 @@
       "Alignment Forum"
      ],
      "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
-     "why": "Outlines foundational mathematical and scientific research threads for agents.",
+     "why": "Examines foundational mathematical and scientific research threads for agent development.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T01:19:29.000Z",
      "category": "blogs",
-     "score": 1.51,
+     "score": 1.29,
      "readMinutes": 64
     }
    ]
   }
  ],
  "itemIds": [
-  "dba874626752be32",
-  "3d390c18efc3bce3",
-  "arxiv:2612.25282",
-  "3fd5342efb14135d",
-  "arxiv:2612.21142",
-  "arxiv:2612.25388",
-  "arxiv:2612.26601",
-  "e8dd2d0261d0e0fb",
-  "85d0a198e9daa68c",
-  "b13d256f403efc88",
-  "2a314de7e8671607",
-  "ee706ac258555a12",
   "259b49d0f833a9c1",
-  "3ca93efdfa3c5790",
+  "arxiv:2612.26424",
+  "arxiv:2612.25928",
+  "arxiv:2612.23279",
+  "arxiv:2612.27713",
+  "arxiv:2612.28044",
+  "arxiv:2612.28238",
+  "e8dd2d0261d0e0fb",
+  "c57e45770949d7c2",
+  "85d0a198e9daa68c",
+  "bfb1dfb3f52ab1a9",
+  "2a314de7e8671607",
+  "0a47a8499f4a4b0c",
+  "8b3ab1cf59458ed8",
   "94b1c36d1eb3278f"
  ],
  "deepReadId": "94b1c36d1eb3278f",
