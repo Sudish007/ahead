@@ -1,10 +1,10 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T11:58:48.378Z",
- "wordCount": 810,
- "readingMinutes": 4,
+ "generatedAt": "2026-12-18T17:33:31.403Z",
+ "wordCount": 881,
+ "readingMinutes": 5,
  "overview": {
-  "text": "Public AI benchmarks heavily influence industry spending and public perception, yet recent investigations highlight flaws in how we measure progress. At the same time, researchers are tackling core technical bottlenecks across verification, evaluation, and reinforcement learning. Formal verification is pushing to scale machine-code level correctness for complex software like Signal, while new frameworks like Codar-Bio-Bench and Ageval address the distinct evaluation challenges of open-ended bioinformatics studies and long-running autonomous agents. In speech processing, AASIST4 exposes deep vulnerability in deepfake detectors when deployed against unseen generators and languages. Concurrently, new algorithmic approaches like REINFORCE-K tackle asynchronous reinforcement learning stability by managing probability mismatches between rollout engines and learners, and multi-teacher distillation methods improve on-policy efficiency. These developments highlight a broader shift toward rigorous verification, robust evaluation, and stable training dynamics over simple benchmark scaling.",
+  "text": "Today's key developments highlight significant advancements across real-time interaction, formal verification, evaluation frameworks, and model releases. OpenAI introduced GPT-Live-1.2, bringing full-duplex video capabilities to ChatGPT and the API so it can see and respond in real time, alongside insights into building its Intelligent UI. In research, investigations into public AI benchmarks address their outsized influence on spending and perception, while formal verification achieves machine-code level security for Signal. Additionally, new studies tackle speech deepfake detection failures across foundation models, evaluate autonomous agents on open-ended bioinformatics studies using evidence-grounded multimodal scoring, and improve asynchronous reinforcement learning with REINFORCE-K. Evaluation frameworks like Ageval now support long-running agents, and model releases feature new tools such as ideogram-ai/Ideogram-4.6-dev and apple/FLiTo for image-to-3d tasks. Together, these updates offer researchers and founders critical tools and analyses for scaling, verifying, and evaluating modern artificial intelligence systems.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,29 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "59a3bc9939b05d6b",
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
+     "sourceIds": [
+      "openai",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+     "why": "Enables real-time visual and conversational interactions by bringing full-duplex video to ChatGPT and the API.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T08:00:00.000Z",
+     "category": "labs",
+     "score": 17.52,
+     "readMinutes": 1
+    },
     {
      "id": "259b49d0f833a9c1",
      "title": "Lies, Damned Lies, and AI Benchmarks",
@@ -29,11 +52,11 @@
       "Hacker News"
      ],
      "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race.",
-     "why": "Investigates public benchmarks that heavily influence AI spending and public perception.",
+     "why": "Examines how public benchmarks heavily influence AI spending and public perception of industry leaders.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T08:00:00.000Z",
      "category": "blogs",
-     "score": 15.76,
+     "score": 16.96,
      "readMinutes": 35
     },
     {
@@ -52,12 +75,35 @@
       "arXiv cs.AI"
      ],
      "summary": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software.",
-     "why": "Scales formal verification mathematically to guarantee software correctness at the machine-code level.",
+     "why": "Applies formal verification to mathematically prove software correctness at the machine-code level for real-world code.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T05:00:00.000Z",
      "category": "research",
-     "score": 15.08
+     "score": 15.3
     },
+    {
+     "id": "arxiv:2612.23279",
+     "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+     "url": "https://arxiv.org/abs/2612.23279",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
+     "why": "Highlights critical failure modes of speech deepfake detectors when deployed on audio from new generators and languages.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T00:00:00.000Z",
+     "category": "research",
+     "score": 14
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.25928",
      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
@@ -71,35 +117,12 @@
       "arXiv cs.AI"
      ],
      "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists.",
-     "why": "Evaluates autonomous agents on open-ended bioinformatics studies using evidence-grounded multimodal scoring.",
+     "why": "Evaluates autonomous agents on open-ended bioinformatics studies using evidence-grounded multimodal scoring without single answers.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T05:24:25.000Z",
      "category": "research",
-     "score": 14.26
+     "score": 13.71
     },
-    {
-     "id": "arxiv:2612.23279",
-     "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-     "url": "https://arxiv.org/abs/2612.23279",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
-     "why": "Reveals that speech deepfake detectors break down on new generators and channels.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-14T00:00:00.000Z",
-     "category": "research",
-     "score": 13.9
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
     {
      "id": "arxiv:2612.27713",
      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
@@ -113,11 +136,11 @@
       "arXiv cs.LG"
      ],
      "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older…",
-     "why": "Enables stable asynchronous reinforcement learning with KL-regularized importance sampling for language models.",
+     "why": "Improves asynchronous reinforcement learning stability by addressing rollout engine and learner probability mismatches.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T01:09:35.000Z",
      "category": "research",
-     "score": 13.8
+     "score": 13.6
     },
     {
      "id": "arxiv:2612.28044",
@@ -132,30 +155,11 @@
       "arXiv cs.AI"
      ],
      "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
-     "why": "Provides a composable evaluation framework for long-running agents with state persistence.",
+     "why": "Provides a composable and durable framework for evaluating long-running agents across hours under fixed criteria.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T06:55:04.000Z",
      "category": "research",
-     "score": 13.58
-    },
-    {
-     "id": "arxiv:2612.28238",
-     "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-     "url": "https://arxiv.org/abs/2612.28238",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CL"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CL"
-     ],
-     "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth.",
-     "why": "Consolidates reinforcement learning specialists through multi-teacher on-policy distillation across dynamic depth.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T09:17:04.000Z",
-     "category": "research",
-     "score": 12.58
+     "score": 13.09
     }
    ]
   },
@@ -163,6 +167,23 @@
    "key": "releases",
    "title": "Releases & tools",
    "entries": [
+    {
+     "id": "fd31551531dd98a8",
+     "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-to-image · diffusion-single-file · 1,267 likes · 451,787 downloads",
+     "why": "Offers a single-file diffusion model for image-to-image tasks with extensive community downloads.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-07T17:02:52.000Z",
+     "category": "releases",
+     "score": 9.15
+    },
     {
      "id": "e8dd2d0261d0e0fb",
      "title": "ideogram-ai/Ideogram-4.6-dev",
@@ -174,45 +195,28 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusers · 1,362 likes · 9,175 downloads",
-     "why": "Offers new image-to-image capabilities within the diffusers ecosystem.",
+     "why": "Provides diffusers support for image-to-image generation from the ideogram-ai team.",
      "whySource": "llm",
      "publishedAt": "2026-12-01T19:10:20.000Z",
      "category": "releases",
-     "score": 8.63
+     "score": 8.29
     },
     {
-     "id": "c57e45770949d7c2",
-     "title": "fishaudio/realtime1-mini-thinker",
-     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "id": "3505a9f189f93772",
+     "title": "apple/FLiTo",
+     "url": "https://huggingface.co/apple/FLiTo",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "audio-text-to-text · 338 likes · 1,647 downloads",
-     "why": "Delivers a new audio-text-to-text model for realtime applications.",
+     "summary": "image-to-3d · ml-flito · 352 likes · 0 downloads",
+     "why": "Introduces new machine learning capabilities for image-to-3d tasks from Apple.",
      "whySource": "llm",
-     "publishedAt": "2026-12-11T07:23:18.000Z",
+     "publishedAt": "2026-12-14T20:22:01.000Z",
      "category": "releases",
-     "score": 8.2
-    },
-    {
-     "id": "85d0a198e9daa68c",
-     "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "433 likes · 1,840 downloads",
-     "why": "Introduces a large preview model for advanced text generation tasks.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T13:27:53.000Z",
-     "category": "releases",
-     "score": 7.81
+     "score": 8.23
     }
    ]
   },
@@ -221,38 +225,40 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "bfb1dfb3f52ab1a9",
-     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+     "id": "ea2f6250042c9b36",
+     "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
      "sourceIds": [
-      "hf-blog"
+      "google-research"
      ],
      "sourceNames": [
-      "Hugging Face Blog"
+      "Google Research"
      ],
-     "summary": "",
-     "why": "Explores how prompt language affects Arabic automatic speech recognition performance.",
+     "summary": "Health & Bioscience",
+     "why": "Accelerates health and bioscience AI prototyping beyond traditional bottlenecks using specialized models.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T05:00:13.000Z",
+     "publishedAt": "2026-12-18T16:53:57.000Z",
      "category": "labs",
-     "score": 4.37
+     "score": 5.92,
+     "readMinutes": 1
     },
     {
-     "id": "2a314de7e8671607",
-     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-     "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+     "id": "88243b2551bd3a7b",
+     "title": "How we built Intelligent UI in ChatGPT",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui",
      "sourceIds": [
-      "hf-blog"
+      "openai"
      ],
      "sourceNames": [
-      "Hugging Face Blog"
+      "OpenAI"
      ],
-     "summary": "",
-     "why": "Demonstrates fine-tuning techniques for model handoff in autonomous agents.",
+     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+     "why": "Details the architecture behind Intelligent UI in ChatGPT, including a server-side compiler and client runtime.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T22:51:03.000Z",
+     "publishedAt": "2026-12-18T08:00:00.000Z",
      "category": "labs",
-     "score": 3.88
+     "score": 5.82,
+     "readMinutes": 1
     }
    ]
   },
@@ -271,11 +277,11 @@
       "Simon Willison"
      ],
      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which…",
-     "why": "Examines how AI design tools require designers to scale broad concepts down.",
+     "why": "Discusses how AI design tools shift the creative process by requiring designers to scale complex outputs back down.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T08:03:51.000Z",
      "category": "blogs",
-     "score": 3.71,
+     "score": 3.33,
      "readMinutes": 1
     },
     {
@@ -289,11 +295,11 @@
       "Simon Willison"
      ],
      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
-     "why": "Provides a plugin for accessing models using existing session subscriptions.",
+     "why": "Provides a plugin to access models via existing ChatGPT sessions while billing through current subscriptions.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T07:10:13.000Z",
      "category": "blogs",
-     "score": 3.65,
+     "score": 3.27,
      "readMinutes": 1
     }
    ]
@@ -313,29 +319,29 @@
       "Alignment Forum"
      ],
      "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
-     "why": "Examines foundational mathematical and scientific research threads for agent development.",
+     "why": "Explores current mathematical and scientific research threads underlying agent foundations during revolutionary technological times.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T01:19:29.000Z",
      "category": "blogs",
-     "score": 1.29,
+     "score": 1.16,
      "readMinutes": 64
     }
    ]
   }
  ],
  "itemIds": [
+  "59a3bc9939b05d6b",
   "259b49d0f833a9c1",
   "arxiv:2612.26424",
-  "arxiv:2612.25928",
   "arxiv:2612.23279",
+  "arxiv:2612.25928",
   "arxiv:2612.27713",
   "arxiv:2612.28044",
-  "arxiv:2612.28238",
+  "fd31551531dd98a8",
   "e8dd2d0261d0e0fb",
-  "c57e45770949d7c2",
-  "85d0a198e9daa68c",
-  "bfb1dfb3f52ab1a9",
-  "2a314de7e8671607",
+  "3505a9f189f93772",
+  "ea2f6250042c9b36",
+  "88243b2551bd3a7b",
   "0a47a8499f4a4b0c",
   "8b3ab1cf59458ed8",
   "94b1c36d1eb3278f"
