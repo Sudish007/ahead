@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T03:51:08.237Z",
+ "wordCount": 741,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's key developments highlight significant shifts in AI safety, capability evaluations, and model releases. Anthropic announced it will block pretraining research on its next Opus model and slow Claude's improvement in LLM research and development, while also drawing massive attention with its Rattle Language. In research, FEAL emerged as the first exam for agentic laboratories, addressing how AI agents reshape scientific discovery, alongside new work on self-improving search agents and evaluation frameworks for long-running agents. Model releases brought fresh attention to items such as Muse Glimmer 1.5 30B, fishaudio/realtime1-mini-thinker, and mistralai/NemoChonk-Flash-422B-A24B-Preview, showcasing ongoing activity across modalities. Additionally, analysis and lab reports covered topics ranging from Google Research on Europe's search data sharing mandate and rapid AI prototyping with Model Specializer to legal challenges where State Attorneys General sued to halt AI R and D, offering a comprehensive view of current industry pressures.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "c682aa497b42880a",
+     "title": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
+     "sourceIds": [
+      "anthropic",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "Hacker News"
+     ],
+     "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+     "why": "Anthropic is blocking pretraining research on its next Opus model and slowing capability improvements.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T00:00:00.000Z",
+     "category": "labs",
+     "score": 18.07
+    },
+    {
+     "id": "ff6a9d3ae94fffbf",
+     "title": "Muse Glimmer 1.5 30B",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50957324",
+     "sourceIds": [
+      "hn-top",
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "Hacker News",
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 303 likes · 3 downloads",
+     "why": "This new image-text-to-text model release provides researchers with fresh options for multimodal experimentation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-10T21:32:05.000Z",
+     "category": "releases",
+     "score": 17.27
+    },
+    {
+     "id": "arxiv:2612.25628",
+     "title": "FEAL: The First Exam for Agentic Laboratories",
+     "url": "https://arxiv.org/abs/2612.25628",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next.",
+     "why": "FEAL provides the first exam for evaluating agentic laboratories operating scientific equipment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "category": "research",
+     "score": 13.77
+    },
+    {
+     "id": "496e24f305498e1d",
+     "title": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Anthropic's Rattle Language has drawn substantial interest and discussion across the developer community.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T16:15:01.000Z",
+     "category": "news",
+     "score": 13.75
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.28290",
+     "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+     "url": "https://arxiv.org/abs/2612.28290",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps.",
+     "why": "Self-improving search agents use policy-guided task synthesis to investigate questions beyond training data.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T09:52:55.000Z",
+     "category": "research",
+     "score": 12.47
+    },
+    {
+     "id": "arxiv:2612.28044",
+     "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+     "url": "https://arxiv.org/abs/2612.28044",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
+     "why": "This framework supports durable evaluations for long-running agents stretching over hours.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T06:55:04.000Z",
+     "category": "research",
+     "score": 12.32
+    },
+    {
+     "id": "arxiv:2612.28238",
+     "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+     "url": "https://arxiv.org/abs/2612.28238",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth.",
+     "why": "Multi-teacher on-policy distillation consolidates reinforcement learning specialists into a single student across depth.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T09:17:04.000Z",
+     "category": "research",
+     "score": 11.47
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "c57e45770949d7c2",
+     "title": "fishaudio/realtime1-mini-thinker",
+     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "audio-text-to-text · 338 likes · 1,647 downloads",
+     "why": "This audio-text-to-text release expands available tooling for audio and language tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-11T07:23:18.000Z",
+     "category": "releases",
+     "score": 7.15
+    },
+    {
+     "id": "85d0a198e9daa68c",
+     "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 479 likes · 1,840 downloads",
+     "why": "This image-text-to-text preview model offers new scaling data for multimodal research.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T13:27:53.000Z",
+     "category": "releases",
+     "score": 7.09
+    },
+    {
+     "id": "5540d9d1684d03fd",
+     "title": "morel-ai-lab/morel-flash",
+     "url": "https://github.com/morel-ai-lab/morel-flash",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention. · Python",
+     "why": "This repository introduces open linear-time language model research combining delta-rule memory and attention.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-15T12:15:47.000Z",
+     "category": "releases",
+     "score": 6.93
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "908cfff2df0caa01",
+     "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+     "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+     "sourceIds": [
+      "google-research"
+     ],
+     "sourceNames": [
+      "Google Research"
+     ],
+     "summary": "Machine Intelligence",
+     "why": "Europe's search data sharing mandate raises important questions regarding user privacy risks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T22:05:00.000Z",
+     "category": "labs",
+     "score": 5.37,
+     "readMinutes": 1
+    },
+    {
+     "id": "ea2f6250042c9b36",
+     "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "sourceIds": [
+      "google-research"
+     ],
+     "sourceNames": [
+      "Google Research"
+     ],
+     "summary": "Health & Bioscience",
+     "why": "Model Specializer enables rapid AI prototyping in health and bioscience applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T16:53:57.000Z",
+     "category": "labs",
+     "score": 4.86,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "1d8fd15e9adcbd55",
+     "title": "State Attorneys General Sue to Halt AI R&D",
+     "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "The attorneys general have a point.",
+     "why": "State attorneys general are taking legal action to halt AI R and D activities.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T22:36:35.000Z",
+     "category": "blogs",
+     "score": 4.52,
+     "readMinutes": 64
+    },
+    {
+     "id": "be3d1f2e27bab7f6",
+     "title": "Open-sourcing replications of 12 system card alignment evaluations",
+     "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended!",
+     "why": "Open-sourced replications of system card alignment evaluations provide valuable safety research data.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T08:03:32.000Z",
+     "category": "blogs",
+     "score": 2.73,
+     "readMinutes": 37
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "0a6464c5c53036da",
+     "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+     "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Dario Amodei and his co-founders are having a moment in the spotlight.",
+     "why": "Dario Amodei discusses perspectives on misalignment and existential AI risks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T12:07:11.000Z",
+     "category": "blogs",
+     "score": 1.47,
+     "readMinutes": 38
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "c682aa497b42880a",
+  "ff6a9d3ae94fffbf",
+  "arxiv:2612.25628",
+  "496e24f305498e1d",
+  "arxiv:2612.28290",
+  "arxiv:2612.28044",
+  "arxiv:2612.28238",
+  "c57e45770949d7c2",
+  "85d0a198e9daa68c",
+  "5540d9d1684d03fd",
+  "908cfff2df0caa01",
+  "ea2f6250042c9b36",
+  "1d8fd15e9adcbd55",
+  "be3d1f2e27bab7f6",
+  "0a6464c5c53036da"
+ ],
+ "deepReadId": "0a6464c5c53036da",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}

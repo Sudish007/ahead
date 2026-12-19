@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18T21:35:42.816Z",
- "durationMs": 12869,
- "itemCount": 1312,
- "newItemCount": 18,
+ "generatedAt": "2026-12-19T03:51:08.237Z",
+ "durationMs": 9039,
+ "itemCount": 1328,
+ "newItemCount": 25,
  "trimmedForSize": 0,
  "sources": {
   "arxiv-cs.LG": {
@@ -12,7 +12,7 @@
    "fetched": 480,
    "kept": 60,
    "skipped": 420,
-   "ms": 305,
+   "ms": 233,
    "httpStatus": 200
   },
   "arxiv-cs.CL": {
@@ -22,7 +22,7 @@
    "fetched": 192,
    "kept": 60,
    "skipped": 132,
-   "ms": 1072,
+   "ms": 1061,
    "httpStatus": 200
   },
   "arxiv-cs.AI": {
@@ -32,7 +32,7 @@
    "fetched": 480,
    "kept": 60,
    "skipped": 420,
-   "ms": 2131,
+   "ms": 2128,
    "httpStatus": 200
   },
   "arxiv-cs.CV": {
@@ -42,7 +42,7 @@
    "fetched": 321,
    "kept": 60,
    "skipped": 261,
-   "ms": 3093,
+   "ms": 3090,
    "httpStatus": 200
   },
   "hf-papers": {
@@ -52,7 +52,7 @@
    "fetched": 100,
    "kept": 60,
    "skipped": 40,
-   "ms": 319,
+   "ms": 252,
    "httpStatus": 200,
    "homepage": "https://huggingface.co/papers"
   },
@@ -60,10 +60,10 @@
    "name": "Hacker News",
    "category": "news",
    "status": "ok",
-   "fetched": 49,
-   "kept": 18,
-   "skipped": 31,
-   "ms": 294,
+   "fetched": 57,
+   "kept": 21,
+   "skipped": 36,
+   "ms": 317,
    "httpStatus": 200
   },
   "hn-front": {
@@ -73,7 +73,7 @@
    "fetched": 30,
    "kept": 10,
    "skipped": 20,
-   "ms": 581,
+   "ms": 419,
    "httpStatus": 200
   },
   "reddit": {
@@ -83,29 +83,29 @@
    "fetched": 0,
    "kept": 0,
    "skipped": 0,
-   "ms": 127,
+   "ms": 71,
    "httpStatus": 404,
    "error": "HTTP 404",
-   "detail": "server=snooserv; content-type=application/atom+xml; charset=UTF-8; body=\"2026-12-18T21:35:43Z https://rss.reddit.com/ Not Found\""
+   "detail": "server=snooserv; content-type=application/atom+xml; charset=UTF-8; body=\"2026-12-19T03:51:08Z https://rss.reddit.com/ Not Found\""
   },
   "openai": {
    "name": "OpenAI",
    "category": "labs",
    "status": "ok",
-   "fetched": 1478,
-   "kept": 19,
+   "fetched": 1481,
+   "kept": 22,
    "skipped": 1459,
-   "ms": 243,
+   "ms": 170,
    "httpStatus": 200
   },
   "anthropic": {
    "name": "Anthropic",
    "category": "labs",
    "status": "ok",
-   "fetched": 641,
-   "kept": 6,
+   "fetched": 642,
+   "kept": 7,
    "skipped": 635,
-   "ms": 305,
+   "ms": 298,
    "httpStatus": 200,
    "homepage": "https://www.anthropic.com/news"
   },
@@ -116,7 +116,7 @@
    "fetched": 100,
    "kept": 5,
    "skipped": 95,
-   "ms": 204,
+   "ms": 144,
    "httpStatus": 200
   },
   "google-research": {
@@ -124,9 +124,9 @@
    "category": "labs",
    "status": "ok",
    "fetched": 100,
-   "kept": 4,
-   "skipped": 96,
-   "ms": 352,
+   "kept": 5,
+   "skipped": 95,
+   "ms": 451,
    "httpStatus": 200
   },
   "meta-newsroom-ai": {
@@ -136,7 +136,7 @@
    "fetched": 10,
    "kept": 2,
    "skipped": 8,
-   "ms": 225,
+   "ms": 115,
    "httpStatus": 200
   },
   "meta-engineering-ai": {
@@ -146,7 +146,7 @@
    "fetched": 9,
    "kept": 2,
    "skipped": 7,
-   "ms": 129,
+   "ms": 140,
    "httpStatus": 200
   },
   "microsoft-research": {
@@ -156,7 +156,7 @@
    "fetched": 10,
    "kept": 1,
    "skipped": 9,
-   "ms": 459,
+   "ms": 431,
    "httpStatus": 200
   },
   "nvidia-dev": {
@@ -164,9 +164,9 @@
    "category": "labs",
    "status": "ok",
    "fetched": 100,
-   "kept": 14,
-   "skipped": 86,
-   "ms": 276,
+   "kept": 13,
+   "skipped": 87,
+   "ms": 134,
    "httpStatus": 200
   },
   "hf-blog": {
@@ -176,7 +176,7 @@
    "fetched": 100,
    "kept": 12,
    "skipped": 88,
-   "ms": 61,
+   "ms": 31,
    "httpStatus": 200
   },
   "allenai": {
@@ -186,7 +186,7 @@
    "fetched": 25,
    "kept": 1,
    "skipped": 24,
-   "ms": 222,
+   "ms": 237,
    "httpStatus": 200
   },
   "mistral": {
@@ -196,7 +196,7 @@
    "fetched": 100,
    "kept": 1,
    "skipped": 99,
-   "ms": 163,
+   "ms": 76,
    "httpStatus": 200
   },
   "transformer-circuits": {
@@ -206,7 +206,7 @@
    "fetched": 60,
    "kept": 1,
    "skipped": 59,
-   "ms": 373,
+   "ms": 206,
    "httpStatus": 200
   },
   "lilog": {
@@ -216,7 +216,7 @@
    "fetched": 53,
    "kept": 0,
    "skipped": 53,
-   "ms": 69,
+   "ms": 73,
    "httpStatus": 200
   },
   "interconnects": {
@@ -226,7 +226,7 @@
    "fetched": 20,
    "kept": 2,
    "skipped": 18,
-   "ms": 212,
+   "ms": 101,
    "httpStatus": 200
   },
   "raschka": {
@@ -236,7 +236,7 @@
    "fetched": 20,
    "kept": 1,
    "skipped": 19,
-   "ms": 293,
+   "ms": 340,
    "httpStatus": 200
   },
   "simonw": {
@@ -246,7 +246,7 @@
    "fetched": 30,
    "kept": 10,
    "skipped": 20,
-   "ms": 220,
+   "ms": 162,
    "httpStatus": 200
   },
   "chiphuyen": {
@@ -256,17 +256,17 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 437,
+   "ms": 443,
    "httpStatus": 200
   },
   "eugeneyan": {
    "name": "Eugene Yan",
    "category": "blogs",
-   "status": "ok",
+   "status": "empty",
    "fetched": 216,
-   "kept": 1,
-   "skipped": 215,
-   "ms": 142,
+   "kept": 0,
+   "skipped": 216,
+   "ms": 279,
    "httpStatus": 200
   },
   "hamel": {
@@ -276,7 +276,7 @@
    "fetched": 20,
    "kept": 1,
    "skipped": 19,
-   "ms": 282,
+   "ms": 185,
    "httpStatus": 200
   },
   "semianalysis": {
@@ -286,7 +286,7 @@
    "fetched": 20,
    "kept": 2,
    "skipped": 18,
-   "ms": 250,
+   "ms": 157,
    "httpStatus": 200
   },
   "importai": {
@@ -296,7 +296,7 @@
    "fetched": 20,
    "kept": 0,
    "skipped": 20,
-   "ms": 409,
+   "ms": 321,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -305,9 +305,9 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 20,
-   "kept": 12,
-   "skipped": 8,
-   "ms": 329,
+   "kept": 11,
+   "skipped": 9,
+   "ms": 338,
    "httpStatus": 200,
    "note": "redirected to https://latent.space/feed"
   },
@@ -316,9 +316,9 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 20,
-   "kept": 6,
-   "skipped": 14,
-   "ms": 692,
+   "kept": 7,
+   "skipped": 13,
+   "ms": 501,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -329,7 +329,7 @@
    "fetched": 3478,
    "kept": 0,
    "skipped": 3478,
-   "ms": 381,
+   "ms": 318,
    "httpStatus": 200,
    "note": "via relay",
    "homepage": "https://www.deeplearning.ai/the-batch/"
@@ -341,7 +341,7 @@
    "fetched": 20,
    "kept": 0,
    "skipped": 20,
-   "ms": 270,
+   "ms": 343,
    "httpStatus": 200
   },
   "gradient": {
@@ -351,7 +351,7 @@
    "fetched": 15,
    "kept": 0,
    "skipped": 15,
-   "ms": 1009,
+   "ms": 2189,
    "httpStatus": 200
   },
   "epoch": {
@@ -361,7 +361,7 @@
    "fetched": 50,
    "kept": 6,
    "skipped": 44,
-   "ms": 200,
+   "ms": 149,
    "httpStatus": 200
   },
   "epoch-gradient-updates": {
@@ -371,7 +371,7 @@
    "fetched": 20,
    "kept": 1,
    "skipped": 19,
-   "ms": 230,
+   "ms": 181,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -380,9 +380,9 @@
    "category": "blogs",
    "status": "ok",
    "fetched": 10,
-   "kept": 3,
-   "skipped": 7,
-   "ms": 506,
+   "kept": 4,
+   "skipped": 6,
+   "ms": 316,
    "httpStatus": 200
   },
   "chinai": {
@@ -392,7 +392,7 @@
    "fetched": 20,
    "kept": 1,
    "skipped": 19,
-   "ms": 226,
+   "ms": 251,
    "httpStatus": 200,
    "note": "via relay"
   },
@@ -403,7 +403,7 @@
    "fetched": 12,
    "kept": 0,
    "skipped": 12,
-   "ms": 132,
+   "ms": 99,
    "httpStatus": 200
   },
   "karpathy-blog": {
@@ -413,7 +413,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 152,
+   "ms": 129,
    "httpStatus": 200
   },
   "karpathy-bearblog": {
@@ -423,7 +423,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 175,
+   "ms": 214,
    "httpStatus": 200
   },
   "horace": {
@@ -433,7 +433,7 @@
    "fetched": 6,
    "kept": 0,
    "skipped": 6,
-   "ms": 199,
+   "ms": 109,
    "httpStatus": 200,
    "homepage": "https://horace.io"
   },
@@ -444,7 +444,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 3496,
+   "ms": 1822,
    "httpStatus": 200
   },
   "gh-rel-vllm": {
@@ -454,7 +454,7 @@
    "fetched": 10,
    "kept": 3,
    "skipped": 7,
-   "ms": 2173,
+   "ms": 838,
    "httpStatus": 200
   },
   "gh-rel-transformers": {
@@ -464,7 +464,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 2480,
+   "ms": 1066,
    "httpStatus": 200
   },
   "gh-rel-llamacpp": {
@@ -474,17 +474,17 @@
    "fetched": 10,
    "kept": 3,
    "skipped": 7,
-   "ms": 1500,
+   "ms": 614,
    "httpStatus": 200
   },
   "gh-rel-sglang": {
    "name": "SGLang releases",
    "category": "releases",
-   "status": "empty",
+   "status": "ok",
    "fetched": 10,
-   "kept": 0,
-   "skipped": 10,
-   "ms": 5772,
+   "kept": 1,
+   "skipped": 9,
+   "ms": 3181,
    "httpStatus": 200
   },
   "gh-rel-unsloth": {
@@ -494,7 +494,7 @@
    "fetched": 10,
    "kept": 4,
    "skipped": 6,
-   "ms": 2179,
+   "ms": 238,
    "httpStatus": 200
   },
   "gh-rel-trl": {
@@ -504,7 +504,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 2236,
+   "ms": 736,
    "httpStatus": 200
   },
   "gh-rel-torchtitan": {
@@ -514,7 +514,7 @@
    "fetched": 10,
    "kept": 0,
    "skipped": 10,
-   "ms": 880,
+   "ms": 345,
    "httpStatus": 200
   },
   "gh-trending-llm": {
@@ -522,9 +522,9 @@
    "category": "releases",
    "status": "ok",
    "fetched": 30,
-   "kept": 15,
-   "skipped": 15,
-   "ms": 1127,
+   "kept": 14,
+   "skipped": 16,
+   "ms": 736,
    "httpStatus": 200
   },
   "gh-trending-ml": {
@@ -532,9 +532,9 @@
    "category": "releases",
    "status": "ok",
    "fetched": 30,
-   "kept": 4,
-   "skipped": 26,
-   "ms": 2196,
+   "kept": 3,
+   "skipped": 27,
+   "ms": 1641,
    "httpStatus": 200
   },
   "gh-trending-agents": {
@@ -544,7 +544,7 @@
    "fetched": 30,
    "kept": 15,
    "skipped": 15,
-   "ms": 2559,
+   "ms": 2192,
    "httpStatus": 200
   },
   "hf-trending": {
@@ -554,7 +554,7 @@
    "fetched": 20,
    "kept": 20,
    "skipped": 0,
-   "ms": 87,
+   "ms": 16,
    "httpStatus": 200
   },
   "pod-dwarkesh": {
@@ -564,7 +564,7 @@
    "fetched": 150,
    "kept": 0,
    "skipped": 150,
-   "ms": 305,
+   "ms": 214,
    "httpStatus": 200,
    "note": "via relay",
    "homepage": "https://www.dwarkesh.com"
@@ -576,7 +576,7 @@
    "fetched": 275,
    "kept": 0,
    "skipped": 275,
-   "ms": 291,
+   "ms": 179,
    "httpStatus": 200
   },
   "pod-cogrev": {
@@ -586,7 +586,7 @@
    "fetched": 404,
    "kept": 2,
    "skipped": 402,
-   "ms": 792,
+   "ms": 500,
    "httpStatus": 200
   },
   "pod-nopriors": {
@@ -596,7 +596,7 @@
    "fetched": 192,
    "kept": 0,
    "skipped": 192,
-   "ms": 396,
+   "ms": 299,
    "httpStatus": 200
   },
   "yt-karpathy": {
@@ -606,7 +606,7 @@
    "fetched": 15,
    "kept": 0,
    "skipped": 15,
-   "ms": 206,
+   "ms": 385,
    "httpStatus": 200,
    "note": "api"
   },
@@ -617,7 +617,7 @@
    "fetched": 15,
    "kept": 0,
    "skipped": 15,
-   "ms": 200,
+   "ms": 300,
    "httpStatus": 200,
    "note": "api"
   },
@@ -628,7 +628,7 @@
    "fetched": 15,
    "kept": 1,
    "skipped": 14,
-   "ms": 380,
+   "ms": 193,
    "httpStatus": 200,
    "note": "api"
   },
@@ -639,7 +639,7 @@
    "fetched": 15,
    "kept": 2,
    "skipped": 13,
-   "ms": 240,
+   "ms": 151,
    "httpStatus": 200,
    "note": "api"
   },
@@ -650,7 +650,7 @@
    "fetched": 15,
    "kept": 1,
    "skipped": 14,
-   "ms": 213,
+   "ms": 751,
    "httpStatus": 200,
    "note": "api"
   },
@@ -661,7 +661,7 @@
    "fetched": 15,
    "kept": 1,
    "skipped": 14,
-   "ms": 133,
+   "ms": 88,
    "httpStatus": 200,
    "note": "api"
   }
@@ -682,6 +682,18 @@
  },
  "sitemapCache": {
   "anthropic": {
+   "https://anthropic.com/news/expanding-safeguards-ai-research": {
+    "lastmod": "2026-12-19T01:40:05.251Z",
+    "title": "Expanding our safeguards on AI research",
+    "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+    "publishedAt": "2026-12-18T00:00:00.000Z"
+   },
+   "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+    "lastmod": "2026-12-18T23:46:46.848Z",
+    "title": "Disrupting a deceptive recruitment operation",
+    "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+    "publishedAt": "2026-12-15T00:00:00.000Z"
+   },
    "https://anthropic.com/research/progress-on-flashprove": {
     "lastmod": "2026-12-18T16:08:01.450Z",
     "title": "Progress on FlashProve: New features and improved efficiency",
@@ -692,12 +704,6 @@
     "lastmod": "2026-12-16T19:06:11.713Z",
     "title": "Anthropic Economic Index report: Undercurrents",
     "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
-    "publishedAt": "2026-12-15T00:00:00.000Z"
-   },
-   "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": {
-    "lastmod": "2026-12-16T16:34:18.781Z",
-    "title": "Disrupting a deceptive recruitment operation",
-    "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
     "publishedAt": "2026-12-15T00:00:00.000Z"
    },
    "https://anthropic.com/news/model-hardware-standard-arm": {
@@ -731,15 +737,15 @@
    "rejected": 0
   },
   "usage": {
-   "prompt": 1565,
-   "completion": 736,
-   "total": 2301
+   "prompt": 1483,
+   "completion": 759,
+   "total": 2242
   },
-  "ms": 3896
+  "ms": 2660
  },
  "brief": {
-  "date": "2026-12-18",
-  "wordCount": 783,
+  "date": "2026-12-19",
+  "wordCount": 741,
   "readingMinutes": 4
  },
  "static": {
