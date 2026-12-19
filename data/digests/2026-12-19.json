@@ -1,10 +1,10 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T11:29:25.465Z",
- "wordCount": 768,
+ "generatedAt": "2026-12-19T16:30:51.254Z",
+ "wordCount": 772,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments highlight major shifts across safety, edge inference, and architectural efficiency in artificial intelligence. Anthropic announced it will block pretraining research on its next Opus model and slow Claude's capability improvements in LLM research and development. In model releases and local execution, new tools like ESPA target running trillion-parameter models on consumer devices, while research introduces efficient next-token prediction combining memory and neural networks on a single CPU core. Additionally, world generation benchmarks like WorldAtlas and automated evaluation frameworks such as AutoCV-Bench push the boundaries of spatial reasoning and computer vision tasks. These releases collectively signal a growing industry focus on balancing advanced reasoning capabilities, rigorous safety guardrails, and practical hardware deployment constraints for researchers and developers alike.",
+  "text": "Today's landscape is defined by major governance decisions, efficiency breakthroughs, and new open releases. Anthropic announced it will block pretraining research on its next Opus model and slow Claude's progress in LLM research, sparking fierce debate over scientific freedom and safety guardrails. In efficient architectures, researchers introduced a hybrid memory and neural next-token predictor achieving accuracy within a millisecond on a single CPU core. Meanwhile, the open-weight community sees continued momentum with releases like Muse Glimmer 1.5 30B and Qwen/Qwen4-35B-A3B alongside its GGUF variant. In research, new frameworks explore self-improving search agents and composable evaluation for long-running agent tasks. Finally, legal pressures mount as state attorneys general sue to halt AI research and development, raising critical questions about future oversight.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,11 +29,11 @@
       "Hacker News"
      ],
      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-     "why": "Anthropic is actively restricting pretraining research and slowing model improvements to enforce new safety safeguards.",
+     "why": "Anthropic's decision to block pretraining research on its next Opus model alters the balance of open science.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T00:00:00.000Z",
      "category": "labs",
-     "score": 19.74
+     "score": 19.36
     },
     {
      "id": "ff6a9d3ae94fffbf",
@@ -48,57 +48,33 @@
       "Hacker News",
       "HF trending models"
      ],
-     "summary": "image-text-to-text · transformers · 507 likes · 4,645 downloads",
-     "why": "This image-text-to-text model provides another open-weight option for multimodal experimentation and deployment.",
+     "summary": "image-text-to-text · transformers · 627 likes · 4,645 downloads",
+     "why": "Muse Glimmer 1.5 30B provides a new image-text-to-text model option for developers building multimodal applications.",
      "whySource": "llm",
      "publishedAt": "2026-12-10T21:32:05.000Z",
      "category": "releases",
-     "score": 16.99
+     "score": 16.74
     },
     {
-     "id": "arxiv:2612.29160",
-     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-     "url": "https://arxiv.org/abs/2612.29160",
+     "id": "5e63ddd64ea6a6dd",
+     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "url": "https://twitter.com/mark_k/status/2134189805395120497",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
      "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
+      "hn-front",
+      "hn-top"
      ],
      "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
+      "HN front page",
+      "Hacker News"
      ],
-     "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging.",
-     "why": "Enables trillion-parameter models to run locally on consumer devices while addressing critical privacy concerns.",
+     "summary": "",
+     "why": "Critics argue that Anthropic's new safeguards threaten scientific freedom and independent AI safety research.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T17:08:15.000Z",
-     "category": "research",
-     "score": 14.04
+     "publishedAt": "2026-12-19T14:06:24.000Z",
+     "category": "news",
+     "score": 13.97
     },
-    {
-     "id": "arxiv:2612.29238",
-     "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-     "url": "https://arxiv.org/abs/2612.29238",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control.",
-     "why": "Provides a unified benchmark to evaluate persistent world generation and physically plausible dynamics.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T17:43:42.000Z",
-     "category": "research",
-     "score": 13.87
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
     {
      "id": "arxiv:2612.28930",
      "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
@@ -115,16 +91,60 @@
       "arXiv cs.CL"
      ],
      "summary": "We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network.",
-     "why": "Demonstrates high-accuracy next-token prediction constrained strictly to a single CPU core and millisecond latencies.",
+     "why": "Achieving accuracy within a millisecond on one CPU core opens new doors for lightweight edge inference.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T15:31:15.000Z",
      "category": "research",
-     "score": 13.84
+     "score": 13.63
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.28290",
+     "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+     "url": "https://arxiv.org/abs/2612.28290",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps.",
+     "why": "Self-improving search agents improve how systems investigate complex questions beyond their initial training data.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T09:52:55.000Z",
+     "category": "research",
+     "score": 11.62
     },
     {
-     "id": "arxiv:2612.29132",
-     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-     "url": "https://arxiv.org/abs/2612.29132",
+     "id": "arxiv:2612.28044",
+     "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+     "url": "https://arxiv.org/abs/2612.28044",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
+     "why": "A durable evaluation framework helps researchers compare long-running agents across varied environments and tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T06:55:04.000Z",
+     "category": "research",
+     "score": 11.21
+    },
+    {
+     "id": "arxiv:2612.28238",
+     "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+     "url": "https://arxiv.org/abs/2612.28238",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.CL"
@@ -133,31 +153,12 @@
       "HF Daily Papers",
       "arXiv cs.CL"
      ],
-     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements.",
-     "why": "Explores explicit recursive self-improvement via nested loops to enhance both task performance and the improvement mechanism.",
+     "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth.",
+     "why": "Multi-teacher on-policy distillation improves student models by supervising predictions across network depth.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T16:56:37.000Z",
+     "publishedAt": "2026-12-17T09:17:04.000Z",
      "category": "research",
-     "score": 13.65
-    },
-    {
-     "id": "arxiv:2612.29408",
-     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-     "url": "https://arxiv.org/abs/2612.29408",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.",
-     "why": "Measures how effectively frontier models can autonomously solve precision-demanding computer vision problems.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T18:54:49.000Z",
-     "category": "research",
-     "score": 13.5
+     "score": 10.36
     }
    ]
   },
@@ -166,55 +167,55 @@
    "title": "Releases & tools",
    "entries": [
     {
-     "id": "e38d0191023de609",
-     "title": "51bodila/multi-model-cheat-codes",
-     "url": "https://github.com/51bodila/multi-model-cheat-codes",
-     "sourceIds": [
-      "gh-trending-llm"
-     ],
-     "sourceNames": [
-      "GitHub new repos: llm"
-     ],
-     "summary": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo · Shell",
-     "why": "Offers a practical multi-model agent stack routing tasks between top-tier models and cheaper alternatives.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-18T21:47:39.000Z",
-     "category": "releases",
-     "score": 6.86
-    },
-    {
-     "id": "c57e45770949d7c2",
-     "title": "fishaudio/realtime1-mini-thinker",
-     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "id": "479aad624a0c9377",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "audio-text-to-text · 338 likes · 1,647 downloads",
-     "why": "Introduces a new audio-text-to-text architecture for real-time multimodal processing workloads.",
+     "summary": "image-text-to-text · transformers · 10,656 likes · 423,983 downloads",
+     "why": "Qwen/Qwen4-35B-A3B offers high-download image-text-to-text capabilities for practitioners deploying open models.",
      "whySource": "llm",
-     "publishedAt": "2026-12-11T07:23:18.000Z",
+     "publishedAt": "2026-12-03T02:45:46.000Z",
      "category": "releases",
-     "score": 6.84
+     "score": 10.69
     },
     {
-     "id": "85d0a198e9daa68c",
-     "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "id": "1ceec18528e49475",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "image-text-to-text · 479 likes · 1,840 downloads",
-     "why": "Brings a large preview model with image-text-to-text capabilities to the open-weights community.",
+     "summary": "image-text-to-text · 4,350 likes · 37,639,329 downloads",
+     "why": "The GGUF release of Qwen4-35B-A3B enables efficient local execution for hardware-constrained engineers.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T13:27:53.000Z",
+     "publishedAt": "2026-12-03T04:11:31.000Z",
      "category": "releases",
-     "score": 6.78
+     "score": 10.04
+    },
+    {
+     "id": "6ed2db9d42c1b986",
+     "title": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file.",
+     "why": "This compact 3D modeling and path-tracing engine is specifically built for autonomous AI agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T20:56:48.000Z",
+     "category": "releases",
+     "score": 8.7
     }
    ]
   },
@@ -233,11 +234,11 @@
       "Google Research"
      ],
      "summary": "Machine Intelligence",
-     "why": "Highlights the privacy risks and trade-offs introduced by regulatory search data sharing mandates in Europe.",
+     "why": "Europe's search data sharing mandate highlights ongoing tensions between open data access and user privacy.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T22:05:00.000Z",
      "category": "labs",
-     "score": 4.63,
+     "score": 4.21,
      "readMinutes": 1
     },
     {
@@ -251,11 +252,11 @@
       "Google Research"
      ],
      "summary": "Health & Bioscience",
-     "why": "Speeds up AI prototyping workflows in health and bioscience using specialized model architectures.",
+     "why": "Model Specializer enables rapid prototyping for health and bioscience applications by bypassing traditional bottlenecks.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T16:53:57.000Z",
      "category": "labs",
-     "score": 4.19,
+     "score": 3.81,
      "readMinutes": 1
     }
    ]
@@ -263,6 +264,48 @@
   {
    "key": "analysis",
    "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "845288b050362322",
+     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "sourceIds": [
+      "interconnects"
+     ],
+     "sourceNames": [
+      "Interconnects"
+     ],
+     "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+     "why": "Industry analysis warns that corporate guardrails against open science may increase overall ecosystem risk.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T14:24:43.000Z",
+     "category": "blogs",
+     "score": 6.72,
+     "readMinutes": 1
+    },
+    {
+     "id": "3fbbf264c926e472",
+     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+     "sourceIds": [
+      "raschka"
+     ],
+     "sourceNames": [
+      "Ahead of AI (Raschka)"
+     ],
+     "summary": "December 2026 LLM Research Roundup",
+     "why": "Raschka's roundup provides essential context on looped transformers, hardware deployments, and the open-weight gap.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T12:51:30.000Z",
+     "category": "blogs",
+     "score": 5.59,
+     "readMinutes": 38
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
    "entries": [
     {
      "id": "1d8fd15e9adcbd55",
@@ -275,54 +318,12 @@
       "Don't Worry About the Vase"
      ],
      "summary": "The attorneys general have a point.",
-     "why": "Reflects growing legal challenges and state-level scrutiny targeting foundational artificial intelligence research and development.",
+     "why": "State attorneys general lawsuits seeking to halt AI R&D introduce profound regulatory risks for labs and founders.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T22:36:35.000Z",
      "category": "blogs",
-     "score": 3.9,
+     "score": 3.54,
      "readMinutes": 64
-    },
-    {
-     "id": "be3d1f2e27bab7f6",
-     "title": "Open-sourcing replications of 12 system card alignment evaluations",
-     "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
-     "sourceIds": [
-      "alignmentforum"
-     ],
-     "sourceNames": [
-      "Alignment Forum"
-     ],
-     "summary": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended!",
-     "why": "Open-sources replications of system card alignment evaluations to improve transparency in safety research.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-18T08:03:32.000Z",
-     "category": "blogs",
-     "score": 2.36,
-     "readMinutes": 37
-    }
-   ]
-  },
-  {
-   "key": "deep-read",
-   "title": "One deep read",
-   "entries": [
-    {
-     "id": "0a6464c5c53036da",
-     "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-     "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-     "sourceIds": [
-      "zvi"
-     ],
-     "sourceNames": [
-      "Don't Worry About the Vase"
-     ],
-     "summary": "Dario Amodei and his co-founders are having a moment in the spotlight.",
-     "why": "Examines leadership perspectives on misalignment and existential risk amidst shifting public narratives.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T12:07:11.000Z",
-     "category": "blogs",
-     "score": 1.27,
-     "readMinutes": 38
     }
    ]
   }
@@ -330,21 +331,21 @@
  "itemIds": [
   "c682aa497b42880a",
   "ff6a9d3ae94fffbf",
-  "arxiv:2612.29160",
-  "arxiv:2612.29238",
+  "5e63ddd64ea6a6dd",
   "arxiv:2612.28930",
-  "arxiv:2612.29132",
-  "arxiv:2612.29408",
-  "e38d0191023de609",
-  "c57e45770949d7c2",
-  "85d0a198e9daa68c",
+  "arxiv:2612.28290",
+  "arxiv:2612.28044",
+  "arxiv:2612.28238",
+  "479aad624a0c9377",
+  "1ceec18528e49475",
+  "6ed2db9d42c1b986",
   "908cfff2df0caa01",
   "ea2f6250042c9b36",
-  "1d8fd15e9adcbd55",
-  "be3d1f2e27bab7f6",
-  "0a6464c5c53036da"
+  "845288b050362322",
+  "3fbbf264c926e472",
+  "1d8fd15e9adcbd55"
  ],
- "deepReadId": "0a6464c5c53036da",
+ "deepReadId": "1d8fd15e9adcbd55",
  "llm": {
   "enabled": true,
   "ok": true
