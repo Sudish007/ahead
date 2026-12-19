@@ -1,10 +1,10 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T16:30:51.254Z",
- "wordCount": 772,
- "readingMinutes": 4,
+ "generatedAt": "2026-12-19T20:52:47.505Z",
+ "wordCount": 625,
+ "readingMinutes": 3,
  "overview": {
-  "text": "Today's landscape is defined by major governance decisions, efficiency breakthroughs, and new open releases. Anthropic announced it will block pretraining research on its next Opus model and slow Claude's progress in LLM research, sparking fierce debate over scientific freedom and safety guardrails. In efficient architectures, researchers introduced a hybrid memory and neural next-token predictor achieving accuracy within a millisecond on a single CPU core. Meanwhile, the open-weight community sees continued momentum with releases like Muse Glimmer 1.5 30B and Qwen/Qwen4-35B-A3B alongside its GGUF variant. In research, new frameworks explore self-improving search agents and composable evaluation for long-running agent tasks. Finally, legal pressures mount as state attorneys general sue to halt AI research and development, raising critical questions about future oversight.",
+  "text": "Today's developments center on major shifts in artificial intelligence safety policies, open-weight model releases, and efficient architectures. Anthropic announced it will block pretraining research on its next Opus model and slow Claude's improvement at LLM research, sparking intense debate across the community over scientific freedom and the efficacy of open science guardrails. Alongside this governance debate, new model weights emerged including Muse Glimmer 1.5 30B and Qwen/Qwen4-35B-A3B alongside its GGUF variant. In research and tooling, a hybrid memory-based and neural next-token prediction method achieved millisecond-level accuracy on a single CPU core, while Bndrwe/bob introduced a new 3D modeling and path-tracing engine built for AI agents. Finally, industry discussions highlighted Europe's search data sharing mandate, rapid prototyping with Model Specializer, and OpenAI's stance against pursuing full recursive self-improvement.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,11 +29,11 @@
       "Hacker News"
      ],
      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-     "why": "Anthropic's decision to block pretraining research on its next Opus model alters the balance of open science.",
+     "why": "Anthropic will block pretraining research on its next Opus model and slow LLM research capabilities.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T00:00:00.000Z",
      "category": "labs",
-     "score": 19.36
+     "score": 19.03
     },
     {
      "id": "ff6a9d3ae94fffbf",
@@ -48,12 +48,12 @@
       "Hacker News",
       "HF trending models"
      ],
-     "summary": "image-text-to-text · transformers · 627 likes · 4,645 downloads",
-     "why": "Muse Glimmer 1.5 30B provides a new image-text-to-text model option for developers building multimodal applications.",
+     "summary": "image-text-to-text · transformers · 722 likes · 4,645 downloads",
+     "why": "Muse Glimmer 1.5 30B brings new transformer-based image-text-to-text capabilities to the open community.",
      "whySource": "llm",
      "publishedAt": "2026-12-10T21:32:05.000Z",
      "category": "releases",
-     "score": 16.74
+     "score": 16.55
     },
     {
      "id": "5e63ddd64ea6a6dd",
@@ -69,12 +69,38 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Critics argue that Anthropic's new safeguards threaten scientific freedom and independent AI safety research.",
+     "why": "Observers debate whether Anthropic's new restrictions are becoming a major threat to scientific freedom.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T14:06:24.000Z",
      "category": "news",
-     "score": 13.97
+     "score": 15.24
     },
+    {
+     "id": "da8a37e0b4973d67",
+     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+     "url": "https://github.com/the-shop/mitnc",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "The introduction of the MIT + NO CLAUDE License reflects growing legal responses to AI safeguards.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T16:14:51.000Z",
+     "category": "news",
+     "score": 15.05
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.28930",
      "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
@@ -91,74 +117,11 @@
       "arXiv cs.CL"
      ],
      "summary": "We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network.",
-     "why": "Achieving accuracy within a millisecond on one CPU core opens new doors for lightweight edge inference.",
+     "why": "A hybrid memory and neural approach achieves next-token prediction within one millisecond on a single CPU core.",
      "whySource": "llm",
      "publishedAt": "2026-12-17T15:31:15.000Z",
      "category": "research",
-     "score": 13.63
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.28290",
-     "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-     "url": "https://arxiv.org/abs/2612.28290",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
-     ],
-     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps.",
-     "why": "Self-improving search agents improve how systems investigate complex questions beyond their initial training data.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T09:52:55.000Z",
-     "category": "research",
-     "score": 11.62
-    },
-    {
-     "id": "arxiv:2612.28044",
-     "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-     "url": "https://arxiv.org/abs/2612.28044",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
-     ],
-     "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
-     "why": "A durable evaluation framework helps researchers compare long-running agents across varied environments and tasks.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T06:55:04.000Z",
-     "category": "research",
-     "score": 11.21
-    },
-    {
-     "id": "arxiv:2612.28238",
-     "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-     "url": "https://arxiv.org/abs/2612.28238",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CL"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CL"
-     ],
-     "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth.",
-     "why": "Multi-teacher on-policy distillation improves student models by supervising predictions across network depth.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T09:17:04.000Z",
-     "category": "research",
-     "score": 10.36
+     "score": 13.33
     }
    ]
   },
@@ -177,11 +140,11 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 10,656 likes · 423,983 downloads",
-     "why": "Qwen/Qwen4-35B-A3B offers high-download image-text-to-text capabilities for practitioners deploying open models.",
+     "why": "Qwen/Qwen4-35B-A3B offers new image-text-to-text transformer capabilities with significant download interest.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T02:45:46.000Z",
      "category": "releases",
-     "score": 10.69
+     "score": 10.37
     },
     {
      "id": "1ceec18528e49475",
@@ -194,11 +157,11 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · 4,350 likes · 37,639,329 downloads",
-     "why": "The GGUF release of Qwen4-35B-A3B enables efficient local execution for hardware-constrained engineers.",
+     "why": "unsloth/Qwen4-35B-A3B-GGUF delivers quantized model weights tailored for efficient local execution and deployment.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T04:11:31.000Z",
      "category": "releases",
-     "score": 10.04
+     "score": 9.72
     },
     {
      "id": "6ed2db9d42c1b986",
@@ -211,11 +174,11 @@
       "GitHub new repos: ai-agents"
      ],
      "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file.",
-     "why": "This compact 3D modeling and path-tracing engine is specifically built for autonomous AI agents.",
+     "why": "Bndrwe/bob provides a lightweight 3D modeling, lighting and path-tracing engine built specifically for AI agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T20:56:48.000Z",
      "category": "releases",
-     "score": 8.7
+     "score": 8.68
     }
    ]
   },
@@ -234,11 +197,11 @@
       "Google Research"
      ],
      "summary": "Machine Intelligence",
-     "why": "Europe's search data sharing mandate highlights ongoing tensions between open data access and user privacy.",
+     "why": "Europe's search data sharing mandate creates new privacy risks for users and developers.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T22:05:00.000Z",
      "category": "labs",
-     "score": 4.21,
+     "score": 3.87,
      "readMinutes": 1
     },
     {
@@ -252,11 +215,11 @@
       "Google Research"
      ],
      "summary": "Health & Bioscience",
-     "why": "Model Specializer enables rapid prototyping for health and bioscience applications by bypassing traditional bottlenecks.",
+     "why": "Model Specializer enables rapid AI prototyping to move beyond traditional computing bottlenecks.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T16:53:57.000Z",
      "category": "labs",
-     "score": 3.81,
+     "score": 3.5,
      "readMinutes": 1
     }
    ]
@@ -276,12 +239,12 @@
       "Interconnects"
      ],
      "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-     "why": "Industry analysis warns that corporate guardrails against open science may increase overall ecosystem risk.",
+     "why": "Critics argue that Anthropic's guardrails against open science will ultimately increase broader AI risks.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T14:24:43.000Z",
      "category": "blogs",
-     "score": 6.72,
-     "readMinutes": 1
+     "score": 6.18,
+     "readMinutes": 16
     },
     {
      "id": "3fbbf264c926e472",
@@ -294,11 +257,11 @@
       "Ahead of AI (Raschka)"
      ],
      "summary": "December 2026 LLM Research Roundup",
-     "why": "Raschka's roundup provides essential context on looped transformers, hardware deployments, and the open-weight gap.",
+     "why": "The latest research roundup analyzes Looped Transformers, Qwen4 on hardware, and the open-weight gap.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T12:51:30.000Z",
      "category": "blogs",
-     "score": 5.59,
+     "score": 5.14,
      "readMinutes": 38
     }
    ]
@@ -308,22 +271,22 @@
    "title": "One deep read",
    "entries": [
     {
-     "id": "1d8fd15e9adcbd55",
-     "title": "State Attorneys General Sue to Halt AI R&D",
-     "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+     "id": "4f18525c53ab1fbc",
+     "title": "Trying to Avoid RSI and Misalignment",
+     "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
      "sourceIds": [
       "zvi"
      ],
      "sourceNames": [
       "Don't Worry About the Vase"
      ],
-     "summary": "The attorneys general have a point.",
-     "why": "State attorneys general lawsuits seeking to halt AI R&D introduce profound regulatory risks for labs and founders.",
+     "summary": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive self-improvement.’",
+     "why": "OpenAI clarifies its alignment stance by stating it is not pursuing full recursive self-improvement.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T22:36:35.000Z",
+     "publishedAt": "2026-12-19T15:49:08.000Z",
      "category": "blogs",
-     "score": 3.54,
-     "readMinutes": 64
+     "score": 4.54,
+     "readMinutes": 46
     }
    ]
   }
@@ -332,10 +295,8 @@
   "c682aa497b42880a",
   "ff6a9d3ae94fffbf",
   "5e63ddd64ea6a6dd",
+  "da8a37e0b4973d67",
   "arxiv:2612.28930",
-  "arxiv:2612.28290",
-  "arxiv:2612.28044",
-  "arxiv:2612.28238",
   "479aad624a0c9377",
   "1ceec18528e49475",
   "6ed2db9d42c1b986",
@@ -343,9 +304,9 @@
   "ea2f6250042c9b36",
   "845288b050362322",
   "3fbbf264c926e472",
-  "1d8fd15e9adcbd55"
+  "4f18525c53ab1fbc"
  ],
- "deepReadId": "1d8fd15e9adcbd55",
+ "deepReadId": "4f18525c53ab1fbc",
  "llm": {
   "enabled": true,
   "ok": true
