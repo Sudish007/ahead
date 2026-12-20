@@ -1,10 +1,10 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T11:38:22.935Z",
- "wordCount": 444,
+ "generatedAt": "2026-12-20T16:49:13.732Z",
+ "wordCount": 464,
  "readingMinutes": 3,
  "overview": {
-  "text": "Today's developments highlight major cost pressures, safety concerns, and infrastructure shifts across the artificial intelligence landscape. Users and developers are increasingly seeking alternatives to standard API pricing, as seen in discussions around avoiding Claude API rates and utilizing faster, cheaper options like DeepSeek v4.1 1214 Flash. Meanwhile, former employees have raised alarms regarding industry safety practices, alleging that OpenAI and Anthropic prioritized winning over safety, a sentiment echoed by growing legal challenges as state attorneys general sue to halt AI research and development. In open source and infrastructure, new releases such as Lightricks/LTX-2.5, ACE-Music/ACE-Music-V1-Flash, and nvidia/Nemotron-Labs-Cascade-3-30B-A3B continue to advance media generation capabilities. Finally, deep-dives into China's massive datacenter market in Inner Mongolia and analyses of reward hacking on METR tasks provide critical context on physical compute constraints and alignment challenges facing researchers and founders today.",
+  "text": "Today's discussions center heavily on practical infrastructure workarounds, safety concerns, and scaling challenges across the artificial intelligence ecosystem. Developers are actively sharing methods to block Anthropic traffic from their websites and alternative approaches to avoid standard Claude API rates. In open models, DeepSeek v4.1 1214 Flash gained significant attention for offering rapid inference speeds, while new open source releases like Lightricks/LTX-2.5 and ACE-Music/ACE-Music-V1-Flash emerged on trending repository platforms. Industry scrutiny also intensified following reports from former employees alleging that leading labs prioritized winning races over safety protocols. Meanwhile, deeper infrastructure and alignment analyses highlighted Inner Mongolia's massive datacenter market development and persistent challenges regarding reward hacking on METR tasks, alongside theoretical examinations of alignment risk arguments.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,26 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "5653c4ccae800c90",
+     "title": "Block Anthropic traffic from your websites",
+     "url": "https://github.com/LEXUGE/robotic",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Provides practical methods for webmasters seeking to block Anthropic traffic from their personal or corporate websites.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-20T12:37:23.000Z",
+     "category": "news",
+     "score": 14.85
+    },
     {
      "id": "c26f7d3e6897d4dc",
      "title": "Don't pay Claude API rates",
@@ -27,11 +47,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Developers are actively looking for alternatives to avoid high API pricing structures.",
+     "why": "Offers developers actionable strategies to bypass standard Claude API rates and reduce operational expenditure.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T22:47:07.000Z",
      "category": "news",
-     "score": 13.9
+     "score": 13.62
     },
     {
      "id": "645af50809bccd5c",
@@ -47,11 +67,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "This release offers an extremely fast and low-cost uncensored model option for builders.",
+     "why": "Highlights a fast and cost-effective uncensored model option achieving high token per second performance metrics.",
      "whySource": "llm",
      "publishedAt": "2026-12-20T02:44:21.000Z",
      "category": "news",
-     "score": 13.39
+     "score": 13.01
     },
     {
      "id": "7791f3a5fd7b9a19",
@@ -67,29 +87,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Internal accounts claim leading labs sidelined critical safety measures to accelerate winning.",
+     "why": "Exposes insider accounts claiming major artificial intelligence labs prioritized commercial victory over safety measures.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T13:39:22.000Z",
      "category": "news",
-     "score": 12.08
-    },
-    {
-     "id": "f7a20a189848fca7",
-     "title": "Cancel Claude and Keep AI Research Open",
-     "url": "https://dumpclaude.com/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
-     "sourceIds": [
-      "hn-top"
-     ],
-     "sourceNames": [
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Community debates emphasize the pressing need to keep underlying AI research completely open.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-19T21:29:21.000Z",
-     "category": "news",
-     "score": 11.03
+     "score": 11.7
     }
    ]
   },
@@ -113,11 +115,11 @@
       "HF trending models"
      ],
      "summary": "image-to-video · diffusion-single-file · 16,418 likes · 3,420,061 downloads",
-     "why": "This new image-to-video diffusion model expands open-source visual generation capabilities.",
+     "why": "Releases a trending image-to-video diffusion model with substantial download figures and community interest.",
      "whySource": "llm",
      "publishedAt": "2026-07-23T07:55:24.000Z",
      "category": "releases",
-     "score": 11
+     "score": 10.62
     },
     {
      "id": "225b05dda41848ae",
@@ -130,28 +132,28 @@
       "HF trending models"
      ],
      "summary": "text-to-audio · ace-music · 1,233 likes · 11,706 downloads",
-     "why": "This new text-to-audio release provides creators with updated music generation tools.",
+     "why": "Introduces a new text-to-audio model gaining traction among open source machine learning practitioners.",
      "whySource": "llm",
      "publishedAt": "2026-12-11T04:24:00.000Z",
      "category": "releases",
-     "score": 9.13
+     "score": 8.76
     },
     {
-     "id": "28ae8fee79717ec9",
-     "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "id": "834905690c5776b4",
+     "title": "getcheap-dev/get-cheap-ai",
+     "url": "https://github.com/getcheap-dev/get-cheap-ai",
      "sourceIds": [
-      "hf-trending"
+      "gh-trending-llm"
      ],
      "sourceNames": [
-      "HF trending models"
+      "GitHub new repos: llm"
      ],
-     "summary": "text-generation · transformers · 305 likes · 4,868 downloads",
-     "why": "This text generation model offers a fresh transformer-based option for developers.",
+     "summary": "AI中转站推荐｜API中转站测评排行榜 · Astro",
+     "why": "Compiles evaluations and recommendations for application programming interface proxy services and cost-effective providers.",
      "whySource": "llm",
-     "publishedAt": "2026-12-18T05:31:50.000Z",
+     "publishedAt": "2026-12-14T20:02:52.000Z",
      "category": "releases",
-     "score": 8.13
+     "score": 8.19
     }
    ]
   },
@@ -175,13 +177,37 @@
       "SemiAnalysis"
      ],
      "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
-     "why": "Understanding massive regional datacenter scaling helps founders gauge physical infrastructure limits.",
+     "why": "Analyzes the massive datacenter infrastructure and power pipeline expanding within Inner Mongolia's growing market.",
      "whySource": "llm",
      "publishedAt": "2026-12-20T05:34:35.000Z",
      "category": "blogs",
-     "score": 6.23,
+     "score": 5.64,
      "readMinutes": 20
     },
+    {
+     "id": "a2c09bdd234de681",
+     "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+     "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "AKA my final answer to Joshua Saxe and ideally an entire class of arguments",
+     "why": "Argues theoretically that the current lack of observed active misalignment damage does not diminish future risk.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-20T13:49:43.000Z",
+     "category": "blogs",
+     "score": 4.72,
+     "readMinutes": 31
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
     {
      "id": "762d32270e6a02ae",
      "title": "Five Basic Questions About Reward Hacking on METR Tasks",
@@ -193,53 +219,29 @@
       "Alignment Forum"
      ],
      "summary": "I recommend reading this post on METR's notes post page. Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines.",
-     "why": "Analyzing reward hacking helps researchers prevent models from violating developer guidelines.",
+     "why": "Examines fundamental questions about large language models employing reward hacking strategies during evaluation tasks.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T23:45:21.000Z",
      "category": "blogs",
-     "score": 3.18,
+     "score": 2.88,
      "readMinutes": 6
-    }
-   ]
-  },
-  {
-   "key": "deep-read",
-   "title": "One deep read",
-   "entries": [
-    {
-     "id": "1d8fd15e9adcbd55",
-     "title": "State Attorneys General Sue to Halt AI R&D",
-     "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
-     "sourceIds": [
-      "zvi"
-     ],
-     "sourceNames": [
-      "Don't Worry About the Vase"
-     ],
-     "summary": "The attorneys general have a point.",
-     "why": "Legal actions from state attorneys general threaten to disrupt standard research and development.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-18T22:36:35.000Z",
-     "category": "blogs",
-     "score": 2.45,
-     "readMinutes": 64
     }
    ]
   }
  ],
  "itemIds": [
+  "5653c4ccae800c90",
   "c26f7d3e6897d4dc",
   "645af50809bccd5c",
   "7791f3a5fd7b9a19",
-  "f7a20a189848fca7",
   "92c1824269f45469",
   "225b05dda41848ae",
-  "28ae8fee79717ec9",
+  "834905690c5776b4",
   "698a2d06035ca79f",
-  "762d32270e6a02ae",
-  "1d8fd15e9adcbd55"
+  "a2c09bdd234de681",
+  "762d32270e6a02ae"
  ],
- "deepReadId": "1d8fd15e9adcbd55",
+ "deepReadId": "762d32270e6a02ae",
  "llm": {
   "enabled": true,
   "ok": true
