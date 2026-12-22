@@ -1,10 +1,10 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T13:29:05.717Z",
- "wordCount": 811,
+ "generatedAt": "2026-12-22T22:44:21.929Z",
+ "wordCount": 790,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments showcase significant advancements across models, agents, and application tooling. Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, bringing major capability upgrades at previous price points alongside an updated training constitution. In coding and development, OpenAI leveraged GPT-Ada to build complete games, while MiaodaBench emerged to evaluate end-to-end application construction by agents. Concurrently, new research introduces Self-Managing Agent Teams to achieve collective intelligence and StateFlow for modeling out-of-sight state evolution in video world models. Finally, open-source releases like t3code enable remote control of coding assistants, reflecting a broader industry shift toward agentic workflows and advanced system design.",
+  "text": "Today's landscape features major frontier model releases, new research frameworks, and evolving industry discussions. Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, offering major capability upgrades while maintaining previous pricing. Mistral AI launched Mistral Discovery, a dedicated research team focused on building open models, datasets, and tools for scientists in physics, chemistry, and mathematics. In research, new benchmarks and frameworks like MiaodaBench and StateFlow address end-to-end application construction and out-of-sight state evolution in video world models, while self-managing agent teams demonstrate collective intelligence. Open-source releases continue to expand, highlighted by DeepSeek-V4.1-Flash-1214 and specialized tools like MacOverseas. Finally, industry discussions highlight significant shifts in startup metrics, with Y Combinator adapting its approach for AI companies, alongside debates on tokenizers, AI frontpages, and constitution updates for Claude.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,29 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "2a519ed88fc78ce2",
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
+     "sourceIds": [
+      "mistral",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Mistral AI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+     "why": "Mistral Discovery provides open models and tools tailored specifically for researchers in physics, chemistry, and mathematics.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T12:00:42.000Z",
+     "category": "labs",
+     "score": 18.52,
+     "readMinutes": 1
+    },
     {
      "id": "96f349ad0804e67b",
      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -29,11 +52,11 @@
       "Simon Willison"
      ],
      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities.",
-     "why": "Major capability upgrades from Anthropic at previous price points offer researchers new performance baselines.",
+     "why": "Claude Sonnet 5.6 and Claude Opus 5.6 deliver major capability upgrades at previous pricing tiers.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T23:47:39.000Z",
      "category": "blogs",
-     "score": 16.69,
+     "score": 16.28,
      "readMinutes": 6
     },
     {
@@ -50,12 +73,38 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Tokenizer availability and access spark critical community discussions for model developers.",
+     "why": "This discussion addresses critical community debates surrounding tokenizer accessibility and model internals.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T23:34:20.000Z",
      "category": "news",
-     "score": 15.07
+     "score": 14.55
     },
+    {
+     "id": "2fff01a0f22d1059",
+     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+     "url": "https://news.ycombinator.com/item?id=51004044",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "The community discussion explores the desire for an alternative, non-AI frontpage on Hacker News.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T09:36:14.000Z",
+     "category": "news",
+     "score": 14.45
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.32326",
      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
@@ -69,74 +118,11 @@
       "arXiv cs.AI"
      ],
      "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed…",
-     "why": "Provides a rigorous benchmark for evaluating end-to-end application construction by coding agents.",
+     "why": "MiaodaBench establishes a rigorous evaluation standard for end-to-end application construction using coding agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T00:00:00.000Z",
      "category": "research",
-     "score": 14.88
-    },
-    {
-     "id": "7686e777aa8296aa",
-     "title": "The next generation of game development",
-     "url": "https://openai.com/index/next-generation-game-development",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50990964",
-     "sourceIds": [
-      "openai",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "OpenAI",
-      "Hacker News"
-     ],
-     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-     "why": "Demonstrates practical game development capabilities using specialized models like GPT-Ada.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T05:44:00.000Z",
-     "category": "labs",
-     "score": 14.6,
-     "readMinutes": 1
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.34628",
-     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-     "url": "https://arxiv.org/abs/2612.34628",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it.",
-     "why": "Explores how teams of language model agents achieve collective intelligence through organized workflows.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T00:00:00.000Z",
-     "category": "research",
-     "score": 13.17
-    },
-    {
-     "id": "arxiv:2612.32063",
-     "title": "Reframing GUI Grounding as Intent-Level Object Detection",
-     "url": "https://arxiv.org/abs/2612.32063",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision.",
-     "why": "Reframes GUI grounding to improve spatial understanding and intent-level object detection in VLM agents.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "category": "research",
-     "score": 13.12
+     "score": 14.01
     },
     {
      "id": "arxiv:2612.31529",
@@ -151,11 +137,28 @@
       "arXiv cs.CV"
      ],
      "summary": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight.",
-     "why": "Improves video world models by explicitly modeling out-of-sight state evolution in dynamic environments.",
+     "why": "StateFlow improves video world models by explicitly modeling out-of-sight state evolution during generation.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T00:00:00.000Z",
      "category": "research",
-     "score": 13.12
+     "score": 12.86
+    },
+    {
+     "id": "arxiv:2612.34628",
+     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+     "url": "https://arxiv.org/abs/2612.34628",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it.",
+     "why": "Self-managing agent teams showcase how organized workflows enable collective intelligence beyond individual capabilities.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "category": "research",
+     "score": 12.61
     }
    ]
   },
@@ -163,6 +166,40 @@
    "key": "releases",
    "title": "Releases & tools",
    "entries": [
+    {
+     "id": "050531955e6e3c09",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 4,688 likes · 152,991 downloads",
+     "why": "DeepSeek-V4.1-Flash-1214 offers a new image-text-to-text transformer model for developer deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T15:40:56.000Z",
+     "category": "releases",
+     "score": 10.1
+    },
+    {
+     "id": "1a0b3b89eb0d40e0",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · gguf · 2,662 likes · 6,607,911 downloads",
+     "why": "The GGUF quantization release provides efficient access to multimodal Qwen architectures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-05T18:27:15.000Z",
+     "category": "releases",
+     "score": 9.69
+    },
     {
      "id": "48d68978b1ea6ff6",
      "title": "yushu-ing/MacOverseas",
@@ -174,45 +211,11 @@
       "GitHub new repos: llm"
      ],
      "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN) · Swift",
-     "why": "Offers native macOS tools to unlock advanced AI features and cross-region agent companions.",
+     "why": "MacOverseas enables regional feature unlocking and LLM integration for macOS hardware users.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T07:40:07.000Z",
      "category": "releases",
-     "score": 9.2
-    },
-    {
-     "id": "5aedd2e12f57a080",
-     "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
-     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "text-generation · transformers · 394 likes · 2,840 downloads",
-     "why": "Provides a new open model checkpoint for text generation research and deployment.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T10:34:34.000Z",
-     "category": "releases",
-     "score": 8.31
-    },
-    {
-     "id": "5f54d3ad2eda285f",
-     "title": "bharinosha/t3code",
-     "url": "https://github.com/bharinosha/t3code",
-     "sourceIds": [
-      "gh-trending-agents"
-     ],
-     "sourceNames": [
-      "GitHub new repos: ai-agents"
-     ],
-     "summary": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds. · Python",
-     "why": "Enables remote mobile control of coding assistants for rapid session takeover.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-18T20:07:26.000Z",
-     "category": "releases",
-     "score": 8.31
+     "score": 8.55
     }
    ]
   },
@@ -220,6 +223,27 @@
    "key": "labs",
    "title": "From the labs",
    "entries": [
+    {
+     "id": "7686e777aa8296aa",
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50990964",
+     "sourceIds": [
+      "openai",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "Hacker News"
+     ],
+     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+     "why": "OpenAI demonstrates rapid game development timelines using GPT-Ada for complete production pipelines.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T05:44:00.000Z",
+     "category": "labs",
+     "score": 13.86,
+     "readMinutes": 1
+    },
     {
      "id": "c9b1768c3a2e7fd1",
      "title": "Updating Claude’s constitution",
@@ -234,29 +258,11 @@
       "Hacker News"
      ],
      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-     "why": "Updates character and behavioral guidelines for training future iterations of Claude.",
+     "why": "Anthropic's constitutional update shifts the foundational character and behavior guidelines used during model training.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T00:00:00.000Z",
      "category": "labs",
-     "score": 13.45
-    },
-    {
-     "id": "33203439d49b8a58",
-     "title": "Muse Network: Connect Your Muses and Get More Done Together",
-     "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-     "sourceIds": [
-      "meta-newsroom-ai"
-     ],
-     "sourceNames": [
-      "Meta Newsroom (AI)"
-     ],
-     "summary": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom.",
-     "why": "Connects multi-agent systems to coordinate plans and handle collaborative tasks automatically.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T20:20:58.000Z",
-     "category": "labs",
-     "score": 3.59,
-     "readMinutes": 5
+     "score": 12.55
     }
    ]
   },
@@ -275,11 +281,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Something strange and wonderful happened on the way to doing chip design work.",
-     "why": "Highlights unexpected cross-domain applications emerging from modern chip design workflows.",
+     "why": "This analysis explores unexpected intersections between automated workflows and hardware chip design tasks.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T20:02:03.000Z",
      "category": "blogs",
-     "score": 3.57,
+     "score": 2.99,
      "readMinutes": 32
     },
     {
@@ -293,11 +299,11 @@
       "Latent Space"
      ],
      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-     "why": "Examines how modern AI startups rapidly scale revenue and build software tailored for agents.",
+     "why": "Jared Friedman explains how Y Combinator companies scale rapidly and build software specifically for autonomous agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T19:58:55.000Z",
      "category": "blogs",
-     "score": 3.57,
+     "score": 2.99,
      "readMinutes": 92
     }
    ]
@@ -317,29 +323,29 @@
       "One Useful Thing"
      ],
      "summary": "Led by Opus 5.6, things are changing fast",
-     "why": "Analyzes the rapid acceleration of AI capabilities led by advanced models like Opus 5.6.",
+     "why": "This deep read examines the accelerating pace of capability changes led by Opus 5.6.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T19:38:51.000Z",
      "category": "blogs",
-     "score": 2.84,
+     "score": 2.37,
      "readMinutes": 16
     }
    ]
   }
  ],
  "itemIds": [
+  "2a519ed88fc78ce2",
   "96f349ad0804e67b",
   "2d83cc92713d29fb",
+  "2fff01a0f22d1059",
   "arxiv:2612.32326",
-  "7686e777aa8296aa",
-  "arxiv:2612.34628",
-  "arxiv:2612.32063",
   "arxiv:2612.31529",
+  "arxiv:2612.34628",
+  "050531955e6e3c09",
+  "1a0b3b89eb0d40e0",
   "48d68978b1ea6ff6",
-  "5aedd2e12f57a080",
-  "5f54d3ad2eda285f",
+  "7686e777aa8296aa",
   "c9b1768c3a2e7fd1",
-  "33203439d49b8a58",
   "0502edb11becaad6",
   "ee5146fb78421f96",
   "be7c7225db5500d2"
