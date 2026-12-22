@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T00:02:54.860Z",
+ "wordCount": 719,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments showcase major shifts across industry, research, and infrastructure. OpenAI demonstrated rapid game development by building two titles in two weeks using GPT-Ada, adapting CRITTERZ and constructing Bite Size Town from scratch. Concurrently, Anthropic dominated discussions with extensive community interest surrounding Opus 5.6 and Sonnet 5.6, alongside developer backlash that broke a GitHub record and new insights into how human roles are shifting to manage AI agents. In research, multimodal intelligence advances through Thinking With Images (TWI) for grounded visual reasoning, while Amnesic Orchestration offers multi-model agentic mathematical discovery on small token budgets. Streaming 3D reconstruction progresses via Delta3R for bounded memory video processing. Notable model releases include nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4, unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF, and the Rust-based coding-agent harness ftooling/fcode. Finally, analyses highlight Y Combinator's reinvention for AI startups hitting high ARR during batches and the profound operational changes driven by frontier models like Opus 5.6.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "7686e777aa8296aa",
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50990964",
+     "sourceIds": [
+      "openai",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "Hacker News"
+     ],
+     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+     "why": "Shows how generative models drastically accelerate end-to-end game production timelines from scratch.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T05:44:00.000Z",
+     "category": "labs",
+     "score": 15.63,
+     "readMinutes": 1
+    },
+    {
+     "id": "3375bd44f8c685f8",
+     "title": "Opus 5.6 and Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50995718",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Marks major frontier model releases capturing immense community attention and discussion.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T19:36:02.000Z",
+     "category": "news",
+     "score": 15.38
+    },
+    {
+     "id": "5242d934cb07b302",
+     "title": "I hope Anthropic don’t bring an end to our luck",
+     "url": "https://simmsreeve.com/blog/lucky/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Reflects community sentiment on the rapid pace and unpredictable impact of recent releases.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T14:47:45.000Z",
+     "category": "news",
+     "score": 13.55
+    },
+    {
+     "id": "c4a09bbe00e8fdee",
+     "title": "Anthropic's developer backlash has officially broken a GitHub record",
+     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights significant developer friction and record-breaking engagement regarding Anthropic's ecosystem.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:50:08.000Z",
+     "category": "news",
+     "score": 12.57
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.12272",
+     "title": "Demystifying Thinking With Images",
+     "url": "https://arxiv.org/abs/2612.12272",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence.",
+     "why": "Establishes region grounding and cropped view referencing as a standard multimodal reasoning component.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "category": "research",
+     "score": 12.11
+    },
+    {
+     "id": "arxiv:2612.29781",
+     "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+     "url": "https://arxiv.org/abs/2612.29781",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns.",
+     "why": "Introduces an alternative multi-model agentic mathematical discovery approach avoiding long continuous reasoning traces.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T00:00:00.000Z",
+     "category": "research",
+     "score": 11.54
+    },
+    {
+     "id": "arxiv:2612.31363",
+     "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+     "url": "https://arxiv.org/abs/2612.31363",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences.",
+     "why": "Solves online camera pose and scene geometry recovery with bounded memory and computation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T00:00:00.000Z",
+     "category": "research",
+     "score": 11.39
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "5ac80c669cadec6f",
+     "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "vllm · 482 likes · 4,033 downloads",
+     "why": "Provides a new decision-focused open model optimized for efficient vLLM deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-11-12T12:51:49.000Z",
+     "category": "releases",
+     "score": 8.46
+    },
+    {
+     "id": "13d722a7a4cc9ffc",
+     "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+     "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "404 likes · 2,414,194 downloads",
+     "why": "Offers a heavily downloaded quantized preview model for local execution workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T11:27:26.000Z",
+     "category": "releases",
+     "score": 8.33
+    },
+    {
+     "id": "6a3fe99e219302a0",
+     "title": "ftooling/fcode",
+     "url": "https://github.com/ftooling/fcode",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm · Rust",
+     "why": "Delivers a native Rust coding-agent harness with multi-interface support and built-in swarm capabilities.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T20:32:54.000Z",
+     "category": "releases",
+     "score": 7.84
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "bd3259b0d7189ae0",
+     "title": "How AI is changing AI research",
+     "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+     "sourceIds": [
+      "anthropic"
+     ],
+     "sourceNames": [
+      "Anthropic"
+     ],
+     "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+     "why": "Provides internal data on how human researchers increasingly manage AI agents instead of coding directly.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "category": "labs",
+     "score": 5.03
+    },
+    {
+     "id": "36abcb2e27cffa71",
+     "title": "Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "sourceIds": [
+      "anthropic"
+     ],
+     "sourceNames": [
+      "Anthropic"
+     ],
+     "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+     "why": "Examines the practical outcomes and lessons from artificially restricting frontier model self-improvement capabilities.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "category": "labs",
+     "score": 5.03
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "0502edb11becaad6",
+     "title": "Write Wedding",
+     "url": "https://thezvi.substack.com/p/write-wedding",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Something strange and wonderful happened on the way to doing chip design work.",
+     "why": "Explores unexpected intersections and outcomes emerging during chip design workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T20:02:03.000Z",
+     "category": "blogs",
+     "score": 4.63,
+     "readMinutes": 32
+    },
+    {
+     "id": "ee5146fb78421f96",
+     "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+     "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+     "sourceIds": [
+      "latentspace"
+     ],
+     "sourceNames": [
+      "Latent Space"
+     ],
+     "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+     "why": "Details how startup accelerators and software markets have rapidly pivoted toward agent-first architectures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T19:58:55.000Z",
+     "category": "blogs",
+     "score": 4.62,
+     "readMinutes": 92
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "be7c7225db5500d2",
+     "title": "Machines I Built in My Sleep",
+     "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+     "sourceIds": [
+      "oneusefulthing"
+     ],
+     "sourceNames": [
+      "One Useful Thing"
+     ],
+     "summary": "Led by Opus 5.6, things are changing fast",
+     "why": "Analyzes the accelerating pace of capability shifts led by frontier systems like Opus 5.6.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T19:38:51.000Z",
+     "category": "blogs",
+     "score": 3.68,
+     "readMinutes": 16
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "7686e777aa8296aa",
+  "3375bd44f8c685f8",
+  "5242d934cb07b302",
+  "c4a09bbe00e8fdee",
+  "arxiv:2612.12272",
+  "arxiv:2612.29781",
+  "arxiv:2612.31363",
+  "5ac80c669cadec6f",
+  "13d722a7a4cc9ffc",
+  "6a3fe99e219302a0",
+  "bd3259b0d7189ae0",
+  "36abcb2e27cffa71",
+  "0502edb11becaad6",
+  "ee5146fb78421f96",
+  "be7c7225db5500d2"
+ ],
+ "deepReadId": "be7c7225db5500d2",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
