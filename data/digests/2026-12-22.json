@@ -1,10 +1,10 @@
 {
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T00:02:54.860Z",
- "wordCount": 719,
+ "generatedAt": "2026-12-22T13:29:05.717Z",
+ "wordCount": 811,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments showcase major shifts across industry, research, and infrastructure. OpenAI demonstrated rapid game development by building two titles in two weeks using GPT-Ada, adapting CRITTERZ and constructing Bite Size Town from scratch. Concurrently, Anthropic dominated discussions with extensive community interest surrounding Opus 5.6 and Sonnet 5.6, alongside developer backlash that broke a GitHub record and new insights into how human roles are shifting to manage AI agents. In research, multimodal intelligence advances through Thinking With Images (TWI) for grounded visual reasoning, while Amnesic Orchestration offers multi-model agentic mathematical discovery on small token budgets. Streaming 3D reconstruction progresses via Delta3R for bounded memory video processing. Notable model releases include nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4, unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF, and the Rust-based coding-agent harness ftooling/fcode. Finally, analyses highlight Y Combinator's reinvention for AI startups hitting high ARR during batches and the profound operational changes driven by frontier models like Opus 5.6.",
+  "text": "Today's developments showcase significant advancements across models, agents, and application tooling. Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, bringing major capability upgrades at previous price points alongside an updated training constitution. In coding and development, OpenAI leveraged GPT-Ada to build complete games, while MiaodaBench emerged to evaluate end-to-end application construction by agents. Concurrently, new research introduces Self-Managing Agent Teams to achieve collective intelligence and StateFlow for modeling out-of-sight state evolution in video world models. Finally, open-source releases like t3code enable remote control of coding assistants, reflecting a broader industry shift toward agentic workflows and advanced system design.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,68 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "96f349ad0804e67b",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
+     "sourceIds": [
+      "hn-front",
+      "hn-top",
+      "simonw"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News",
+      "Simon Willison"
+     ],
+     "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities.",
+     "why": "Major capability upgrades from Anthropic at previous price points offer researchers new performance baselines.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T23:47:39.000Z",
+     "category": "blogs",
+     "score": 16.69,
+     "readMinutes": 6
+    },
+    {
+     "id": "2d83cc92713d29fb",
+     "title": "\"I can't give you that tokenizer\"",
+     "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50999227",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Tokenizer availability and access spark critical community discussions for model developers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T23:34:20.000Z",
+     "category": "news",
+     "score": 15.07
+    },
+    {
+     "id": "arxiv:2612.32326",
+     "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+     "url": "https://arxiv.org/abs/2612.32326",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed…",
+     "why": "Provides a rigorous benchmark for evaluating end-to-end application construction by coding agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "category": "research",
+     "score": 14.88
+    },
     {
      "id": "7686e777aa8296aa",
      "title": "The next generation of game development",
@@ -27,70 +89,12 @@
       "Hacker News"
      ],
      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-     "why": "Shows how generative models drastically accelerate end-to-end game production timelines from scratch.",
+     "why": "Demonstrates practical game development capabilities using specialized models like GPT-Ada.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T05:44:00.000Z",
      "category": "labs",
-     "score": 15.63,
+     "score": 14.6,
      "readMinutes": 1
-    },
-    {
-     "id": "3375bd44f8c685f8",
-     "title": "Opus 5.6 and Sonnet 5.6",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50995718",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Marks major frontier model releases capturing immense community attention and discussion.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T19:36:02.000Z",
-     "category": "news",
-     "score": 15.38
-    },
-    {
-     "id": "5242d934cb07b302",
-     "title": "I hope Anthropic don’t bring an end to our luck",
-     "url": "https://simmsreeve.com/blog/lucky/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
-     "sourceIds": [
-      "hn-top"
-     ],
-     "sourceNames": [
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Reflects community sentiment on the rapid pace and unpredictable impact of recent releases.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T14:47:45.000Z",
-     "category": "news",
-     "score": 13.55
-    },
-    {
-     "id": "c4a09bbe00e8fdee",
-     "title": "Anthropic's developer backlash has officially broken a GitHub record",
-     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-     "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Highlights significant developer friction and record-breaking engagement regarding Anthropic's ecosystem.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T00:50:08.000Z",
-     "category": "news",
-     "score": 12.57
     }
    ]
   },
@@ -99,57 +103,59 @@
    "title": "Research",
    "entries": [
     {
-     "id": "arxiv:2612.12272",
-     "title": "Demystifying Thinking With Images",
-     "url": "https://arxiv.org/abs/2612.12272",
+     "id": "arxiv:2612.34628",
+     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+     "url": "https://arxiv.org/abs/2612.34628",
      "sourceIds": [
       "hf-papers"
      ],
      "sourceNames": [
       "HF Daily Papers"
      ],
-     "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence.",
-     "why": "Establishes region grounding and cropped view referencing as a standard multimodal reasoning component.",
+     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it.",
+     "why": "Explores how teams of language model agents achieve collective intelligence through organized workflows.",
      "whySource": "llm",
-     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
      "category": "research",
-     "score": 12.11
+     "score": 13.17
     },
     {
-     "id": "arxiv:2612.29781",
-     "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-     "url": "https://arxiv.org/abs/2612.29781",
+     "id": "arxiv:2612.32063",
+     "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+     "url": "https://arxiv.org/abs/2612.32063",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.AI"
+      "arxiv-cs.CV"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.AI"
+      "arXiv cs.CV"
      ],
-     "summary": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns.",
-     "why": "Introduces an alternative multi-model agentic mathematical discovery approach avoiding long continuous reasoning traces.",
+     "summary": "Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision.",
+     "why": "Reframes GUI grounding to improve spatial understanding and intent-level object detection in VLM agents.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T00:00:00.000Z",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
      "category": "research",
-     "score": 11.54
+     "score": 13.12
     },
     {
-     "id": "arxiv:2612.31363",
-     "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-     "url": "https://arxiv.org/abs/2612.31363",
+     "id": "arxiv:2612.31529",
+     "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+     "url": "https://arxiv.org/abs/2612.31529",
      "sourceIds": [
-      "hf-papers"
+      "hf-papers",
+      "arxiv-cs.CV"
      ],
      "sourceNames": [
-      "HF Daily Papers"
+      "HF Daily Papers",
+      "arXiv cs.CV"
      ],
-     "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences.",
-     "why": "Solves online camera pose and scene geometry recovery with bounded memory and computation.",
+     "summary": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight.",
+     "why": "Improves video world models by explicitly modeling out-of-sight state evolution in dynamic environments.",
      "whySource": "llm",
      "publishedAt": "2026-12-18T00:00:00.000Z",
      "category": "research",
-     "score": 11.39
+     "score": 13.12
     }
    ]
   },
@@ -158,55 +164,55 @@
    "title": "Releases & tools",
    "entries": [
     {
-     "id": "5ac80c669cadec6f",
-     "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "vllm · 482 likes · 4,033 downloads",
-     "why": "Provides a new decision-focused open model optimized for efficient vLLM deployment.",
-     "whySource": "llm",
-     "publishedAt": "2026-11-12T12:51:49.000Z",
-     "category": "releases",
-     "score": 8.46
-    },
-    {
-     "id": "13d722a7a4cc9ffc",
-     "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "404 likes · 2,414,194 downloads",
-     "why": "Offers a heavily downloaded quantized preview model for local execution workflows.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-18T11:27:26.000Z",
-     "category": "releases",
-     "score": 8.33
-    },
-    {
-     "id": "6a3fe99e219302a0",
-     "title": "ftooling/fcode",
-     "url": "https://github.com/ftooling/fcode",
+     "id": "48d68978b1ea6ff6",
+     "title": "yushu-ing/MacOverseas",
+     "url": "https://github.com/yushu-ing/MacOverseas",
      "sourceIds": [
       "gh-trending-llm"
      ],
      "sourceNames": [
       "GitHub new repos: llm"
      ],
-     "summary": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm · Rust",
-     "why": "Delivers a native Rust coding-agent harness with multi-interface support and built-in swarm capabilities.",
+     "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN) · Swift",
+     "why": "Offers native macOS tools to unlock advanced AI features and cross-region agent companions.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T20:32:54.000Z",
+     "publishedAt": "2026-12-16T07:40:07.000Z",
      "category": "releases",
-     "score": 7.84
+     "score": 9.2
+    },
+    {
+     "id": "5aedd2e12f57a080",
+     "title": "GeneralReasoning/Relic-Y2K-20B-Chat",
+     "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · transformers · 394 likes · 2,840 downloads",
+     "why": "Provides a new open model checkpoint for text generation research and deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-17T10:34:34.000Z",
+     "category": "releases",
+     "score": 8.31
+    },
+    {
+     "id": "5f54d3ad2eda285f",
+     "title": "bharinosha/t3code",
+     "url": "https://github.com/bharinosha/t3code",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds. · Python",
+     "why": "Enables remote mobile control of coding assistants for rapid session takeover.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T20:07:26.000Z",
+     "category": "releases",
+     "score": 8.31
     }
    ]
   },
@@ -215,38 +221,42 @@
    "title": "From the labs",
    "entries": [
     {
-     "id": "bd3259b0d7189ae0",
-     "title": "How AI is changing AI research",
-     "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+     "id": "c9b1768c3a2e7fd1",
+     "title": "Updating Claude’s constitution",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "discussionUrl": "https://news.ycombinator.com/item?id=50994192",
      "sourceIds": [
-      "anthropic"
+      "anthropic",
+      "hn-top"
      ],
      "sourceNames": [
-      "Anthropic"
+      "Anthropic",
+      "Hacker News"
      ],
-     "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
-     "why": "Provides internal data on how human researchers increasingly manage AI agents instead of coding directly.",
+     "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+     "why": "Updates character and behavioral guidelines for training future iterations of Claude.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T00:00:00.000Z",
      "category": "labs",
-     "score": 5.03
+     "score": 13.45
     },
     {
-     "id": "36abcb2e27cffa71",
-     "title": "Piloting a speed limit on AI self-improvement",
-     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "id": "33203439d49b8a58",
+     "title": "Muse Network: Connect Your Muses and Get More Done Together",
+     "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
      "sourceIds": [
-      "anthropic"
+      "meta-newsroom-ai"
      ],
      "sourceNames": [
-      "Anthropic"
+      "Meta Newsroom (AI)"
      ],
-     "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-     "why": "Examines the practical outcomes and lessons from artificially restricting frontier model self-improvement capabilities.",
+     "summary": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom.",
+     "why": "Connects multi-agent systems to coordinate plans and handle collaborative tasks automatically.",
      "whySource": "llm",
-     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "publishedAt": "2026-12-21T20:20:58.000Z",
      "category": "labs",
-     "score": 5.03
+     "score": 3.59,
+     "readMinutes": 5
     }
    ]
   },
@@ -265,11 +275,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Something strange and wonderful happened on the way to doing chip design work.",
-     "why": "Explores unexpected intersections and outcomes emerging during chip design workflows.",
+     "why": "Highlights unexpected cross-domain applications emerging from modern chip design workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T20:02:03.000Z",
      "category": "blogs",
-     "score": 4.63,
+     "score": 3.57,
      "readMinutes": 32
     },
     {
@@ -283,11 +293,11 @@
       "Latent Space"
      ],
      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-     "why": "Details how startup accelerators and software markets have rapidly pivoted toward agent-first architectures.",
+     "why": "Examines how modern AI startups rapidly scale revenue and build software tailored for agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T19:58:55.000Z",
      "category": "blogs",
-     "score": 4.62,
+     "score": 3.57,
      "readMinutes": 92
     }
    ]
@@ -307,29 +317,29 @@
       "One Useful Thing"
      ],
      "summary": "Led by Opus 5.6, things are changing fast",
-     "why": "Analyzes the accelerating pace of capability shifts led by frontier systems like Opus 5.6.",
+     "why": "Analyzes the rapid acceleration of AI capabilities led by advanced models like Opus 5.6.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T19:38:51.000Z",
      "category": "blogs",
-     "score": 3.68,
+     "score": 2.84,
      "readMinutes": 16
     }
    ]
   }
  ],
  "itemIds": [
+  "96f349ad0804e67b",
+  "2d83cc92713d29fb",
+  "arxiv:2612.32326",
   "7686e777aa8296aa",
-  "3375bd44f8c685f8",
-  "5242d934cb07b302",
-  "c4a09bbe00e8fdee",
-  "arxiv:2612.12272",
-  "arxiv:2612.29781",
-  "arxiv:2612.31363",
-  "5ac80c669cadec6f",
-  "13d722a7a4cc9ffc",
-  "6a3fe99e219302a0",
-  "bd3259b0d7189ae0",
-  "36abcb2e27cffa71",
+  "arxiv:2612.34628",
+  "arxiv:2612.32063",
+  "arxiv:2612.31529",
+  "48d68978b1ea6ff6",
+  "5aedd2e12f57a080",
+  "5f54d3ad2eda285f",
+  "c9b1768c3a2e7fd1",
+  "33203439d49b8a58",
   "0502edb11becaad6",
   "ee5146fb78421f96",
   "be7c7225db5500d2"
