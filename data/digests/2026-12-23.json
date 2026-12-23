@@ -1,10 +1,10 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T13:05:46.864Z",
- "wordCount": 856,
+ "generatedAt": "2026-12-23T22:34:20.203Z",
+ "wordCount": 833,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments span desktop agents, humanoid robotics, model safety, and new architectural releases. Desktop agents are pushing toward privacy-first, cost-efficient, and real-time human-AI interaction, as seen in systems addressing local execution and full-duplex desktop collaboration. In robotics, agentic learning frameworks and real-time harnesses are advancing motion synthesis and concurrent human interaction. Meanwhile, research on language models explores improving self-assessment through looping and measuring shared divergence in LLM judge panels to better understand alignment versus mere agreement. In lab releases and updates, OpenAI introduced financial reasoning enhancements with GPT-6.3 Astra and detailed safety case approaches for training runs, while Anthropic released system cards for Claude Opus 5.6 and Sonnet 5.6 alongside independent METR alignment assessments. Additional open releases include new GGUF models, MLX text-to-speech weights, and baremetal LLM implementations running without traditional operating systems.",
+  "text": "Today's key developments span open-source model releases, hardware efficiency tools, and novel architectural research. The release of GLM-5.4 weights provides new resources for practitioners working with text-generation transformers. In infrastructure and agentic tooling, Anthropic shared early results from its OSS Scanner tool designed to find vulnerabilities and suggest patches in open-source projects, while projects like WorkX and MiniSkydive advance privacy-first desktop agents and real-time computer-use capabilities. Meanwhile, new inference engines such as erfanzar/inferrax enable running large models efficiently on consumer hardware like Apple Silicon. In research, studies show that explicit looping can improve large language model self-assessment, and new evaluations question whether agreement among LLM judge panels truly reflects human alignment. Finally, labs and policy analysts report on safety case methodologies and sweeping export control packages, highlighting ongoing governance efforts across the ecosystem.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,46 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "76db316bfc8eb9d9",
+     "title": "GLM-5.4 Weights Released",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51023701",
+     "sourceIds": [
+      "hn-top",
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "Hacker News",
+      "HF trending models"
+     ],
+     "summary": "text-generation · transformers · 496 likes · 328 downloads",
+     "why": "New model weights give researchers direct access to the latest text-generation capabilities for experimentation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T12:44:53.000Z",
+     "category": "releases",
+     "score": 20.89
+    },
+    {
+     "id": "6e1cce29a51fe2fc",
+     "title": "OSS Scanner: Early results and updates",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51025439",
+     "sourceIds": [
+      "anthropic",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Anthropic",
+      "Hacker News"
+     ],
+     "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+     "why": "Founders and engineers can leverage automated vulnerability scanning and patch suggestions for open-source software security.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "labs",
+     "score": 16.4
+    },
     {
      "id": "arxiv:2612.36899",
      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
@@ -26,11 +66,11 @@
       "arXiv cs.CL"
      ],
      "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks.",
-     "why": "Provides a privacy-first and cost-efficient approach for desktop agents relying on on-device models.",
+     "why": "On-device desktop agents reduce reliance on cloud infrastructure, addressing key data privacy and inference cost concerns.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T00:00:00.000Z",
      "category": "research",
-     "score": 17.35
+     "score": 16.27
     },
     {
      "id": "arxiv:2612.35593",
@@ -45,12 +85,18 @@
       "arXiv cs.CL"
      ],
      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration.",
-     "why": "Explores open-source full-duplex agents enabling real-time computer use and human-AI desktop collaboration.",
+     "why": "Real-time full-duplex agents advance human-AI desktop collaboration for interactive computer-use workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T00:00:00.000Z",
      "category": "research",
-     "score": 17.17
-    },
+     "score": 16.11
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.36998",
      "title": "Looping Can Improve LLM Self-Assessment",
@@ -64,11 +110,11 @@
       "arXiv cs.CL"
      ],
      "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it.",
-     "why": "Shows how looping can improve LLM self-assessment by mitigating overconfidence issues.",
+     "why": "Explicit looping techniques help mitigate overconfidence and improve trustworthiness in large language model self-assessments.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T00:00:00.000Z",
      "category": "research",
-     "score": 15.93
+     "score": 14.91
     },
     {
      "id": "arxiv:2612.36271",
@@ -83,34 +129,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel.",
-     "why": "Recovers high-resolution features from arbitrary vision foundation models without reconstruction loss.",
+     "why": "Universal feature upsamplers recover high-resolution features from arbitrary vision foundation models without reconstruction loss.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T00:00:00.000Z",
      "category": "research",
-     "score": 15.55
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.35514",
-     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-     "url": "https://arxiv.org/abs/2612.35514",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning.",
-     "why": "Advances humanoid robot learning via agentic self-improving motion synthesis and tool use.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T00:00:00.000Z",
-     "category": "research",
-     "score": 12.45
+     "score": 14.4
     },
     {
      "id": "arxiv:2612.36354",
@@ -125,28 +148,11 @@
       "arXiv cs.CL"
      ],
      "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment.",
-     "why": "Measures shared divergence in LLM judge panels to test whether agreement tracks human judgment.",
+     "why": "Evaluating shared divergence in LLM judge panels proves that high agreement does not guarantee true human alignment.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T00:00:00.000Z",
      "category": "research",
-     "score": 12.43
-    },
-    {
-     "id": "arxiv:2612.30173",
-     "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-     "url": "https://arxiv.org/abs/2612.30173",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining.",
-     "why": "Pairs foundation models with structured runtime harnesses for real-time agentic robotics.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-18T00:00:00.000Z",
-     "category": "research",
-     "score": 11.94
+     "score": 12.29
     }
    ]
   },
@@ -154,6 +160,23 @@
    "key": "releases",
    "title": "Releases & tools",
    "entries": [
+    {
+     "id": "c45e0648b2b76cfc",
+     "title": "erfanzar/inferrax",
+     "url": "https://github.com/erfanzar/inferrax",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM · Rust",
+     "why": "Independent inference engines optimized for Apple Silicon let developers run massive mixture-of-experts models locally.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T23:17:36.000Z",
+     "category": "releases",
+     "score": 8.14
+    },
     {
      "id": "3eee294636340dc8",
      "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
@@ -165,28 +188,11 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · gguf · 275 likes · 304,744 downloads",
-     "why": "Offers a new image-text-to-text GGUF model release for researchers and developers.",
+     "why": "Trending model releases expand accessible options for image-text-to-text tasks across community deployments.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T21:54:26.000Z",
      "category": "releases",
-     "score": 8.05
-    },
-    {
-     "id": "d0fe86f569d52003",
-     "title": "naklecha/caramel-2",
-     "url": "https://huggingface.co/naklecha/caramel-2",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "text-to-speech · mlx · 451 likes · 6,879 downloads",
-     "why": "Delivers an updated text-to-speech model utilizing the MLX framework.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T01:37:18.000Z",
-     "category": "releases",
-     "score": 7.47
+     "score": 7.49
     },
     {
      "id": "8871aa0833f7e90b",
@@ -199,11 +205,11 @@
       "GitHub new repos: llm"
      ],
      "summary": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android.",
-     "why": "Demonstrates running an LLM directly on baremetal hardware without Linux or Android.",
+     "why": "Running large language models directly on bare metal without traditional operating systems pushes hardware efficiency limits.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T03:59:04.000Z",
      "category": "releases",
-     "score": 7.39
+     "score": 7.15
     }
    ]
   },
@@ -227,29 +233,29 @@
       "Hacker News"
      ],
      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-     "why": "Explains how safety cases decide training run pauses and assess alignment and containment.",
+     "why": "Structured safety cases provide rigorous frameworks for teams to decide when to start or pause training runs.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T12:00:00.000Z",
      "category": "labs",
-     "score": 14.92,
+     "score": 14.12,
      "readMinutes": 1
     },
     {
-     "id": "485b3725f878d0a2",
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "id": "52cf3ca1129d8ab5",
+     "title": "Transforming raw NMR spectra into precise molecular structures",
+     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
      "sourceIds": [
-      "openai"
+      "google-research"
      ],
      "sourceNames": [
-      "OpenAI"
+      "Google Research"
      ],
-     "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-     "why": "Introduces GPT-6.3 Astra with stronger financial reasoning and expanded screening tools.",
+     "summary": "General Science",
+     "why": "Transforming raw scientific data into precise structures accelerates automated discovery in general science.",
      "whySource": "llm",
-     "publishedAt": "2026-12-22T19:00:00.000Z",
+     "publishedAt": "2026-12-23T15:21:10.000Z",
      "category": "labs",
-     "score": 4.94,
+     "score": 5.22,
      "readMinutes": 1
     }
    ]
@@ -257,6 +263,48 @@
   {
    "key": "analysis",
    "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "ff2b33b4c3239e4b",
+     "title": "Congress Is Sleepwalking Into War With China",
+     "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "sourceIds": [
+      "semianalysis"
+     ],
+     "sourceNames": [
+      "SemiAnalysis"
+     ],
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "why": "Major export control packages impact global semiconductor supply chains and geopolitical technology strategies.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T14:03:11.000Z",
+     "category": "blogs",
+     "score": 5.94,
+     "readMinutes": 38
+    },
+    {
+     "id": "a58c9b0e9cd2f8a7",
+     "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+     "url": "https://latent.space/p/openai-agentic-modes/",
+     "sourceIds": [
+      "latentspace"
+     ],
+     "sourceNames": [
+      "Latent Space"
+     ],
+     "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+     "why": "Developer best practices for new interaction modes offer practical guidance for agentic coding workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T15:00:00.000Z",
+     "category": "blogs",
+     "score": 4.32,
+     "readMinutes": 9
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
    "entries": [
     {
      "id": "2192cb1cca4e0798",
@@ -269,76 +317,34 @@
       "Don't Worry About the Vase"
      ],
      "summary": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
-     "why": "Details the system card for Claude Opus 5.6 and Sonnet 5.6 releases.",
+     "why": "System cards for flagship models provide critical transparency into the capabilities and safety profiles of advanced assistants.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T21:29:01.000Z",
      "category": "blogs",
-     "score": 3.7,
+     "score": 3.08,
      "readMinutes": 72
-    },
-    {
-     "id": "91b97c303b194cd6",
-     "title": "My personal takes on METR’s alignment assessment of Anthropic models",
-     "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
-     "sourceIds": [
-      "alignmentforum"
-     ],
-     "sourceNames": [
-      "Alignment Forum"
-     ],
-     "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted.",
-     "why": "Discusses unredacted evidence from METR alignment and control assessments of Anthropic models.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-23T03:38:42.000Z",
-     "category": "blogs",
-     "score": 3.33,
-     "readMinutes": 23
-    }
-   ]
-  },
-  {
-   "key": "deep-read",
-   "title": "One deep read",
-   "entries": [
-    {
-     "id": "5021c9323e26ef13",
-     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
-     "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
-     "sourceIds": [
-      "alignmentforum"
-     ],
-     "sourceNames": [
-      "Alignment Forum"
-     ],
-     "summary": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of…",
-     "why": "Provides an independent assessment of Anthropic agent control and monitoring systems by METR.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-23T00:45:09.000Z",
-     "category": "blogs",
-     "score": 3.15,
-     "readMinutes": 18
     }
    ]
   }
  ],
  "itemIds": [
+  "76db316bfc8eb9d9",
+  "6e1cce29a51fe2fc",
   "arxiv:2612.36899",
   "arxiv:2612.35593",
   "arxiv:2612.36998",
   "arxiv:2612.36271",
-  "arxiv:2612.35514",
   "arxiv:2612.36354",
-  "arxiv:2612.30173",
+  "c45e0648b2b76cfc",
   "3eee294636340dc8",
-  "d0fe86f569d52003",
   "8871aa0833f7e90b",
   "bcb138e2775990be",
-  "485b3725f878d0a2",
-  "2192cb1cca4e0798",
-  "91b97c303b194cd6",
-  "5021c9323e26ef13"
+  "52cf3ca1129d8ab5",
+  "ff2b33b4c3239e4b",
+  "a58c9b0e9cd2f8a7",
+  "2192cb1cca4e0798"
  ],
- "deepReadId": "5021c9323e26ef13",
+ "deepReadId": "2192cb1cca4e0798",
  "llm": {
   "enabled": true,
   "ok": true
