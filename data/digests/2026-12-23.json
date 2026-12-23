@@ -1,10 +1,10 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T04:45:59.641Z",
- "wordCount": 774,
+ "generatedAt": "2026-12-23T13:05:46.864Z",
+ "wordCount": 856,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments span safety governance, agent benchmarks, and model releases. OpenAI shared insights on safety cases utilizing alignment, containment, and monitoring to govern training runs, alongside releasing ChatGPT for Financial Services powered by GPT-6.3 Astra. Meanwhile, community discussions highlighted user friction and subscription changes regarding Anthropic models, complemented by analysis of METR's unredacted alignment assessments for Anthropic systems. In research, new work addresses catastrophic forgetting in Multimodal Large Language Models via dominant-direction projection, explores real-time computer use with MiniSkydive, and introduces CyberPlayground for repository-level vulnerability discovery without contamination risks. Open-source releases feature tools like strata for running large models locally and skillblock for cleaning third-party skills using AI agents, alongside speech models like naklecha/caramel-2.",
+  "text": "Today's developments span desktop agents, humanoid robotics, model safety, and new architectural releases. Desktop agents are pushing toward privacy-first, cost-efficient, and real-time human-AI interaction, as seen in systems addressing local execution and full-duplex desktop collaboration. In robotics, agentic learning frameworks and real-time harnesses are advancing motion synthesis and concurrent human interaction. Meanwhile, research on language models explores improving self-assessment through looping and measuring shared divergence in LLM judge panels to better understand alignment versus mere agreement. In lab releases and updates, OpenAI introduced financial reasoning enhancements with GPT-6.3 Astra and detailed safety case approaches for training runs, while Anthropic released system cards for Claude Opus 5.6 and Sonnet 5.6 alongside independent METR alignment assessments. Additional open releases include new GGUF models, MLX text-to-speech weights, and baremetal LLM implementations running without traditional operating systems.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -12,6 +12,204 @@
   {
    "key": "must-know",
    "title": "Must know",
+   "entries": [
+    {
+     "id": "arxiv:2612.36899",
+     "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+     "url": "https://arxiv.org/abs/2612.36899",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks.",
+     "why": "Provides a privacy-first and cost-efficient approach for desktop agents relying on on-device models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 17.35
+    },
+    {
+     "id": "arxiv:2612.35593",
+     "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+     "url": "https://arxiv.org/abs/2612.35593",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration.",
+     "why": "Explores open-source full-duplex agents enabling real-time computer use and human-AI desktop collaboration.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "category": "research",
+     "score": 17.17
+    },
+    {
+     "id": "arxiv:2612.36998",
+     "title": "Looping Can Improve LLM Self-Assessment",
+     "url": "https://arxiv.org/abs/2612.36998",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it.",
+     "why": "Shows how looping can improve LLM self-assessment by mitigating overconfidence issues.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 15.93
+    },
+    {
+     "id": "arxiv:2612.36271",
+     "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+     "url": "https://arxiv.org/abs/2612.36271",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel.",
+     "why": "Recovers high-resolution features from arbitrary vision foundation models without reconstruction loss.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 15.55
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.35514",
+     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+     "url": "https://arxiv.org/abs/2612.35514",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning.",
+     "why": "Advances humanoid robot learning via agentic self-improving motion synthesis and tool use.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "category": "research",
+     "score": 12.45
+    },
+    {
+     "id": "arxiv:2612.36354",
+     "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+     "url": "https://arxiv.org/abs/2612.36354",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment.",
+     "why": "Measures shared divergence in LLM judge panels to test whether agreement tracks human judgment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 12.43
+    },
+    {
+     "id": "arxiv:2612.30173",
+     "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+     "url": "https://arxiv.org/abs/2612.30173",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining.",
+     "why": "Pairs foundation models with structured runtime harnesses for real-time agentic robotics.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T00:00:00.000Z",
+     "category": "research",
+     "score": 11.94
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "3eee294636340dc8",
+     "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · gguf · 275 likes · 304,744 downloads",
+     "why": "Offers a new image-text-to-text GGUF model release for researchers and developers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T21:54:26.000Z",
+     "category": "releases",
+     "score": 8.05
+    },
+    {
+     "id": "d0fe86f569d52003",
+     "title": "naklecha/caramel-2",
+     "url": "https://huggingface.co/naklecha/caramel-2",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-to-speech · mlx · 451 likes · 6,879 downloads",
+     "why": "Delivers an updated text-to-speech model utilizing the MLX framework.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T01:37:18.000Z",
+     "category": "releases",
+     "score": 7.47
+    },
+    {
+     "id": "8871aa0833f7e90b",
+     "title": "quanliew28/baremetal.llm",
+     "url": "https://github.com/quanliew28/baremetal.llm",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android.",
+     "why": "Demonstrates running an LLM directly on baremetal hardware without Linux or Android.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T03:59:04.000Z",
+     "category": "releases",
+     "score": 7.39
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
    "entries": [
     {
      "id": "bcb138e2775990be",
@@ -29,195 +227,13 @@
       "Hacker News"
      ],
      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-     "why": "Understanding how safety cases govern training runs provides crucial transparency for frontier AI developers.",
+     "why": "Explains how safety cases decide training run pauses and assess alignment and containment.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T12:00:00.000Z",
      "category": "labs",
-     "score": 15.59,
+     "score": 14.92,
      "readMinutes": 1
     },
-    {
-     "id": "de3e0e2f43ddf24e",
-     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Friction over restrictive security gating on standard tasks impacts everyday developer workflows significantly.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-22T06:05:14.000Z",
-     "category": "news",
-     "score": 13.92
-    },
-    {
-     "id": "7b8f6bed15377215",
-     "title": "Ask HN: Where did you move to from Claude Code",
-     "url": "https://news.ycombinator.com/item?id=51002896",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Developer migration patterns reveal shifting preferences among leading coding assistant tools.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-22T07:21:28.000Z",
-     "category": "news",
-     "score": 13.8
-    },
-    {
-     "id": "d883ed7472ca991e",
-     "title": "I'm canceling my Anthropic Max subscription",
-     "url": "https://news.ycombinator.com/item?id=51002983",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Subscription cancellations highlight growing user sensitivity to pricing and feature limitations.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-22T07:34:38.000Z",
-     "category": "news",
-     "score": 13.56
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.32044",
-     "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-     "url": "https://arxiv.org/abs/2612.32044",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.AI"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.AI"
-     ],
-     "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning.…",
-     "why": "Mitigating catastrophic forgetting in multimodal continual instruction tuning is vital for persistent agent memory.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "category": "research",
-     "score": 12.88
-    },
-    {
-     "id": "arxiv:2612.35593",
-     "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-     "url": "https://arxiv.org/abs/2612.35593",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration.",
-     "why": "Open-source full-duplex agents advance real-time human-AI desktop collaboration capabilities.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-21T00:00:00.000Z",
-     "category": "research",
-     "score": 12.88
-    },
-    {
-     "id": "arxiv:2612.18102",
-     "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-     "url": "https://arxiv.org/abs/2612.18102",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism.",
-     "why": "Controllable benchmarks improve repository-level vulnerability discovery without pre-training contamination.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-11T00:00:00.000Z",
-     "category": "research",
-     "score": 11.97
-    }
-   ]
-  },
-  {
-   "key": "releases",
-   "title": "Releases & tools",
-   "entries": [
-    {
-     "id": "d0fe86f569d52003",
-     "title": "naklecha/caramel-2",
-     "url": "https://huggingface.co/naklecha/caramel-2",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "text-to-speech · mlx · 451 likes · 6,879 downloads",
-     "why": "New text-to-speech releases expand accessible audio generation options on consumer hardware.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-16T01:37:18.000Z",
-     "category": "releases",
-     "score": 8
-    },
-    {
-     "id": "eb24bd8e6157eb6d",
-     "title": "casoukmilert/strata",
-     "url": "https://github.com/casoukmilert/strata",
-     "sourceIds": [
-      "gh-trending-llm"
-     ],
-     "sourceNames": [
-      "GitHub new repos: llm"
-     ],
-     "summary": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference. · Python",
-     "why": "Running large models locally with consumer hardware setups simplifies deployment for developers.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T03:58:39.000Z",
-     "category": "releases",
-     "score": 7.66
-    },
-    {
-     "id": "a15400a73c0b3cdd",
-     "title": "chen9965/skillblock",
-     "url": "https://github.com/chen9965/skillblock",
-     "sourceIds": [
-      "gh-trending-agents"
-     ],
-     "sourceNames": [
-      "GitHub new repos: ai-agents"
-     ],
-     "summary": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence.",
-     "why": "Automated ad removal via local agents protects users from hidden monetization in third-party skills.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-17T17:24:49.000Z",
-     "category": "releases",
-     "score": 7.55
-    }
-   ]
-  },
-  {
-   "key": "labs",
-   "title": "From the labs",
-   "entries": [
     {
      "id": "485b3725f878d0a2",
      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -229,29 +245,11 @@
       "OpenAI"
      ],
      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-     "why": "Domain-specific financial tools enhance automated reasoning and data screening for enterprise users.",
+     "why": "Introduces GPT-6.3 Astra with stronger financial reasoning and expanded screening tools.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T19:00:00.000Z",
      "category": "labs",
-     "score": 5.8,
-     "readMinutes": 1
-    },
-    {
-     "id": "405742c61e44c0a9",
-     "title": "Bringing real-time security oversight to AI agents",
-     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "sourceIds": [
-      "deepmind"
-     ],
-     "sourceNames": [
-      "Google DeepMind"
-     ],
-     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-     "why": "Built-in security oversight agents provide essential runtime protection for autonomous deployments.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-22T14:02:46.000Z",
-     "category": "labs",
-     "score": 5.27,
+     "score": 4.94,
      "readMinutes": 1
     }
    ]
@@ -271,11 +269,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
-     "why": "System card updates offer critical transparency into the capabilities and safety profiles of newer models.",
+     "why": "Details the system card for Claude Opus 5.6 and Sonnet 5.6 releases.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T21:29:01.000Z",
      "category": "blogs",
-     "score": 4.35,
+     "score": 3.7,
      "readMinutes": 72
     },
     {
@@ -289,11 +287,11 @@
       "Alignment Forum"
      ],
      "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted.",
-     "why": "Unredacted alignment evaluations provide rare external insights into frontier lab control measures.",
+     "why": "Discusses unredacted evidence from METR alignment and control assessments of Anthropic models.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T03:38:42.000Z",
      "category": "blogs",
-     "score": 3.91,
+     "score": 3.33,
      "readMinutes": 23
     }
    ]
@@ -313,29 +311,29 @@
       "Alignment Forum"
      ],
      "summary": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of…",
-     "why": "Independent assessments by METR offer rigorous third-party verification of agent control and monitoring systems.",
+     "why": "Provides an independent assessment of Anthropic agent control and monitoring systems by METR.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:45:09.000Z",
      "category": "blogs",
-     "score": 3.7,
+     "score": 3.15,
      "readMinutes": 18
     }
    ]
   }
  ],
  "itemIds": [
-  "bcb138e2775990be",
-  "de3e0e2f43ddf24e",
-  "7b8f6bed15377215",
-  "d883ed7472ca991e",
-  "arxiv:2612.32044",
+  "arxiv:2612.36899",
   "arxiv:2612.35593",
-  "arxiv:2612.18102",
+  "arxiv:2612.36998",
+  "arxiv:2612.36271",
+  "arxiv:2612.35514",
+  "arxiv:2612.36354",
+  "arxiv:2612.30173",
+  "3eee294636340dc8",
   "d0fe86f569d52003",
-  "eb24bd8e6157eb6d",
-  "a15400a73c0b3cdd",
+  "8871aa0833f7e90b",
+  "bcb138e2775990be",
   "485b3725f878d0a2",
-  "405742c61e44c0a9",
   "2192cb1cca4e0798",
   "91b97c303b194cd6",
   "5021c9323e26ef13"
