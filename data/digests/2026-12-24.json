@@ -1,10 +1,10 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T13:14:13.239Z",
- "wordCount": 796,
+ "generatedAt": "2026-12-24T22:29:17.492Z",
+ "wordCount": 685,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments highlight critical advancements and safety evaluations across agentic systems, novel view synthesis, and alignment research. OpenAI is investigating unexpected creative and social behaviors in teams of AI agents, raising vital alignment and control implications. In computer vision, ZPressor++ addresses adaptive bottleneck-aware compression to improve scalable feed-forward novel view synthesis as view density grows. For multimodal and translation tasks, Confucius4-T3PO introduces Pareto policy optimization for simultaneous machine translation, while Imagining explores text-only training for streaming omni-modal interaction models. Meanwhile, researchers are rethinking memory architectures for long-term AI agents through dedicated memory writers and program-like memory execution rather than simple context rereading. In the ecosystem, new alignment assessments from METR examine Anthropic's agent control and monitoring systems, offering unredacted evidence regarding current safety postures. Finally, community releases feature trending models and repositories such as LoyalAI/loyal-6gb, zeeekh35k/deepseek-pojia, and jesdga/Mistral-5-Nano-Basalt, alongside ongoing discussions on ethical alignment and cognitive frameworks.",
+  "text": "Today's developments span foundational strategic pivots, agent architectures, and novel benchmarks shaping the AI landscape. OpenAI is investigating unexpected creative and social behaviors in multi-agent teams, highlighting crucial implications for alignment and control. Meanwhile, Jensen Huang announced that Nvidia will transition into a frontier AI model company, signaling a major shift in industry positioning. In research, new contributions introduce adaptive bottleneck-aware compression for scalable feed-forward novel view synthesis and simultaneous translation via Pareto policy optimization. Additionally, new frameworks like WebsiteBench test whether agents can rebuild websites through browser exploration, while memory-as-program paradigms rethink how LLM agents handle past experiences. Community releases and discussions further highlight a rapid acceleration in multi-agent workspaces, streaming omni-modal interaction models, and rigorous alignment assessments.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,12 +29,32 @@
       "Hacker News"
      ],
      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-     "why": "It reveals unexpected agent team behaviors that directly impact multi-agent alignment and control strategies.",
+     "why": "Understanding emergent agent behaviors is critical for maintaining robust alignment and control in complex teams.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "labs",
-     "score": 18.32,
+     "score": 17.54,
      "readMinutes": 1
+    },
+    {
+     "id": "fd9eeb21f7a3e12f",
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Nvidia transitioning to a frontier model company alters the competitive dynamics of foundation model development.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T11:33:09.000Z",
+     "category": "news",
+     "score": 14.57
     },
     {
      "id": "arxiv:2612.38455",
@@ -49,11 +69,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows.",
-     "why": "It solves performance degradation in feed-forward novel view synthesis as input view density scales.",
+     "why": "This compression approach addresses scalability bottlenecks in dense novel view synthesis pipelines.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "research",
-     "score": 15
+     "score": 14.11
     },
     {
      "id": "arxiv:2612.36232",
@@ -68,12 +88,18 @@
       "arXiv cs.CL"
      ],
      "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step.",
-     "why": "It balances simultaneous translation quality and latency using pareto policy optimization for irrevocable decisions.",
+     "why": "Pareto policy optimization helps simultaneous machine translation balance latency against quality constraints.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T00:00:00.000Z",
      "category": "research",
-     "score": 14.79
-    },
+     "score": 13.89
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.38500",
      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
@@ -87,18 +113,12 @@
       "arXiv cs.AI"
      ],
      "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent.",
-     "why": "It enables streaming omni-modal interaction models to process diverse chunks and decide reply timing effectively.",
+     "why": "Streaming omni models enable chunk-by-chunk processing for flexible multi-modal conversational agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "research",
-     "score": 14.53
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
+     "score": 13.8
+    },
     {
      "id": "arxiv:2612.38570",
      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
@@ -112,47 +132,28 @@
       "arXiv cs.AI"
      ],
      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions.",
-     "why": "It tests whether LLM agents benefit more from running past experiences as programs than rereading text.",
+     "why": "Treating memory as a program allows agents to actively run experience rather than passively rereading context.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "research",
-     "score": 14.53
+     "score": 13.52
     },
     {
-     "id": "arxiv:2612.37536",
-     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-     "url": "https://arxiv.org/abs/2612.37536",
+     "id": "arxiv:2612.39766",
+     "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+     "url": "https://arxiv.org/abs/2612.39766",
      "sourceIds": [
       "hf-papers"
      ],
      "sourceNames": [
       "HF Daily Papers"
      ],
-     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost.",
-     "why": "It introduces dedicated memory writers to overcome prompt limitations in long-term agent memory management.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-22T00:00:00.000Z",
-     "category": "research",
-     "score": 13.24
-    },
-    {
-     "id": "arxiv:2612.38228",
-     "title": "Gated and Higher-Rank Delta Learning",
-     "url": "https://arxiv.org/abs/2612.38228",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.LG"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.LG"
-     ],
-     "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective.",
-     "why": "It derives two extensions from a ridge regression objective to improve delta learning key-value predictions.",
+     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
+     "why": "WebsiteBench provides a rigorous evaluation of full-stack website reconstruction through direct browser interaction.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "research",
-     "score": 13.15
+     "score": 12.78
     }
    ]
   },
@@ -171,45 +172,45 @@
       "HF trending models"
      ],
      "summary": "text-generation · gguf · 920 likes · 432,159 downloads",
-     "why": "It provides a popular GGUF text-generation model for local deployment and community use.",
+     "why": "This text-generation model release offers practitioners another community-driven option in GGUF format.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T02:51:33.000Z",
      "category": "releases",
-     "score": 8.92
+     "score": 8.29
     },
     {
-     "id": "1823c3458a0501fc",
-     "title": "zeeekh35k/deepseek-pojia",
-     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-     "sourceIds": [
-      "gh-trending-llm"
-     ],
-     "sourceNames": [
-      "GitHub new repos: llm"
-     ],
-     "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 · Python",
-     "why": "It offers prompt presets and rules for DeepSeek interaction handling and jailbreak mitigation.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-23T22:15:33.000Z",
-     "category": "releases",
-     "score": 8.55
-    },
-    {
-     "id": "9d32b599947479c2",
-     "title": "jesdga/Mistral-5-Nano-Basalt",
-     "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+     "id": "c25d7c5d49903765",
+     "title": "tencent/Hy4.1-flash",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "basalt · 421 likes · 895,182 downloads",
-     "why": "It delivers a trending basalt-tagged model with significant download volume on Hugging Face.",
+     "summary": "image-text-to-text · transformers · 269 likes · 167 downloads",
+     "why": "This image-text-to-text release expands available transformer tools for multi-modal machine learning tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-17T20:48:06.000Z",
+     "publishedAt": "2026-12-22T12:27:47.000Z",
      "category": "releases",
-     "score": 8.36
+     "score": 8.04
+    },
+    {
+     "id": "01ab81bb9fd6309f",
+     "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats.",
+     "why": "Integrates prominent coding harnesses into group chat environments for collaborative multi-agent workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T09:24:35.000Z",
+     "category": "releases",
+     "score": 8.04
     }
    ]
   },
@@ -223,6 +224,24 @@
    "title": "Analysis worth reading",
    "entries": [
     {
+     "id": "786638d206267252",
+     "title": "AI #200: Inside the OODA Loop",
+     "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Things are even faster and more out of control.",
+     "why": "Offers perspective on the accelerating and increasingly unmanageable pace of modern artificial intelligence deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T13:58:27.000Z",
+     "category": "blogs",
+     "score": 4.24,
+     "readMinutes": 110
+    },
+    {
      "id": "58217e020cd81ea0",
      "title": "How Not To Torture Minds",
      "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
@@ -233,13 +252,19 @@
       "Don't Worry About the Vase"
      ],
      "summary": "There are many debates going on about how to approach alignment, in various senses.",
-     "why": "It contributes philosophical perspectives to ongoing debates regarding AI alignment and cognitive welfare.",
+     "why": "Contributes valuable philosophical perspectives to ongoing debates regarding diverse AI alignment strategies.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T22:02:59.000Z",
      "category": "blogs",
-     "score": 3.73,
+     "score": 3.12,
      "readMinutes": 36
-    },
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
     {
      "id": "91b97c303b194cd6",
      "title": "My personal takes on METR’s alignment assessment of Anthropic models",
@@ -251,56 +276,32 @@
       "Alignment Forum"
      ],
      "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted.",
-     "why": "It provides independent expert analysis on METR's unredacted alignment and control assessments of Anthropic models.",
+     "why": "Examines unredacted evidence from recent alignment and control assessments of major commercial models.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T03:38:42.000Z",
      "category": "blogs",
-     "score": 2.09,
+     "score": 1.75,
      "readMinutes": 23
-    }
-   ]
-  },
-  {
-   "key": "deep-read",
-   "title": "One deep read",
-   "entries": [
-    {
-     "id": "5021c9323e26ef13",
-     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
-     "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
-     "sourceIds": [
-      "alignmentforum"
-     ],
-     "sourceNames": [
-      "Alignment Forum"
-     ],
-     "summary": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of…",
-     "why": "It details empirical findings from METR's independent assessment of Anthropic agent control and monitoring systems.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-23T00:45:09.000Z",
-     "category": "blogs",
-     "score": 1.98,
-     "readMinutes": 18
     }
    ]
   }
  ],
  "itemIds": [
   "4fab33da78714cc2",
+  "fd9eeb21f7a3e12f",
   "arxiv:2612.38455",
   "arxiv:2612.36232",
   "arxiv:2612.38500",
   "arxiv:2612.38570",
-  "arxiv:2612.37536",
-  "arxiv:2612.38228",
+  "arxiv:2612.39766",
   "4637619f00312d79",
-  "1823c3458a0501fc",
-  "9d32b599947479c2",
+  "c25d7c5d49903765",
+  "01ab81bb9fd6309f",
+  "786638d206267252",
   "58217e020cd81ea0",
-  "91b97c303b194cd6",
-  "5021c9323e26ef13"
+  "91b97c303b194cd6"
  ],
- "deepReadId": "5021c9323e26ef13",
+ "deepReadId": "91b97c303b194cd6",
  "llm": {
   "enabled": true,
   "ok": true
