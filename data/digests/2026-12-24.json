@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T04:51:54.830Z",
+ "wordCount": 856,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments highlight critical challenges in AI alignment, agent control, and foundational research capabilities. OpenAI is investigating unexpected creative and social behaviors in multi-agent teams to understand alignment and control implications, while user discussions report severe disruptions and nerfed performance across commercial models like Claude and OpenAI offerings. In research, new methodologies address simultaneous machine translation via pareTo policy optimization and dedicated memory writers for long-term AI agents. Genomic medicine evaluation benchmarks and tactile-geometric modeling for robotics further push the boundaries of domain-specific agent applications. Additionally, Anthropic's latest efforts include formalizing quantum topology in Lean with mathematicians to build a mathematical library, alongside independent METR assessments evaluating agent control and monitoring systems. Open-source releases continue to expand local-first agent tooling, cross-agent memory systems, and AI video editing capabilities for developers.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "4fab33da78714cc2",
+     "title": "A Sonnet for Another Machine",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51032133",
+     "sourceIds": [
+      "openai",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "OpenAI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+     "why": "OpenAI investigates unexpected multi-agent social behaviors to understand critical alignment and control implications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "labs",
+     "score": 18.24,
+     "readMinutes": 1
+    },
+    {
+     "id": "bf0b0fed3c4178cc",
+     "title": "Tell HN: Claude Is Stopping My Everything",
+     "url": "https://news.ycombinator.com/item?id=51019938",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Users report severe disruptions in Claude workflows, highlighting reliability concerns for production applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T08:07:08.000Z",
+     "category": "news",
+     "score": 14.2
+    },
+    {
+     "id": "177aeaf039abe794",
+     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+     "url": "https://news.ycombinator.com/item?id=51027707",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Community discussions highlight ongoing model capability restrictions, impacting developer workflows and tool performance.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T19:26:21.000Z",
+     "category": "news",
+     "score": 13.46
+    },
+    {
+     "id": "arxiv:2612.36232",
+     "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+     "url": "https://arxiv.org/abs/2612.36232",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step.",
+     "why": "This work balances translation quality and latency using pareTo policy optimization for simultaneous machine translation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 13.28
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.37536",
+     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+     "url": "https://arxiv.org/abs/2612.37536",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost.",
+     "why": "Dedicated memory writers improve information extraction and control for long-term AI agent systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 12.64
+    },
+    {
+     "id": "arxiv:2612.34691",
+     "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+     "url": "https://arxiv.org/abs/2612.34691",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery.",
+     "why": "This benchmark evaluates autonomous agents on prospective human genetic discovery and mechanistic translation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "category": "research",
+     "score": 11.87
+    },
+    {
+     "id": "arxiv:2612.37032",
+     "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+     "url": "https://arxiv.org/abs/2612.37032",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact.",
+     "why": "Joint tactile and geometric modeling improves robotic supervision for egocentric hand manipulation tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 11.28
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "c8744bcae29ad8ea",
+     "title": "charles-grove/grove",
+     "url": "https://github.com/charles-grove/grove",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. · TypeScript",
+     "why": "This TypeScript repository provides everyday AI tools that learn from user corrections with verifiable receipts.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T09:50:32.000Z",
+     "category": "releases",
+     "score": 7.4
+    },
+    {
+     "id": "5d9ff80e3b35ca71",
+     "title": "Mukicheung/SymHost",
+     "url": "https://github.com/Mukicheung/SymHost",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Local-First AI Agent Cockpit (iOS 26 Liquid Glass & Dynamic Island), Cross-Agent SQLite FTS5 Memory, 3-Pane Web Workbench & 2026 Multi-Vendor Token ROI Ledger · 个人 AI 随身总控、跨模型长期记忆与算力账单套件 · Swift",
+     "why": "This local-first cockpit offers cross-agent memory and multi-vendor token ROI tracking for developers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T05:47:35.000Z",
+     "category": "releases",
+     "score": 7.33
+    },
+    {
+     "id": "4f2211138b947ed1",
+     "title": "aminulzisan/kinetic-reel-editor",
+     "url": "https://github.com/aminulzisan/kinetic-reel-editor",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music. · Python",
+     "why": "This AI video editor skill automates complex production workflows for multiple CLI and editor environments.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T20:36:21.000Z",
+     "category": "releases",
+     "score": 7.32
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": [
+    {
+     "id": "4fa11bf9d4c5404a",
+     "title": "Tools for building a golden library for all of mathematics",
+     "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+     "sourceIds": [
+      "anthropic"
+     ],
+     "sourceNames": [
+      "Anthropic"
+     ],
+     "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+     "why": "Anthropic and mathematicians are formalizing quantum topology in Lean to build a mathematical library.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "labs",
+     "score": 4.59
+    },
+    {
+     "id": "7c825765ca7384c2",
+     "title": "Animating worlds",
+     "url": "https://openai.com/index/animating-worlds",
+     "sourceIds": [
+      "openai"
+     ],
+     "sourceNames": [
+      "OpenAI"
+     ],
+     "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+     "why": "OpenAI previews advanced capabilities for artists to create and refine fully editable animations.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "labs",
+     "score": 4.02,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "58217e020cd81ea0",
+     "title": "How Not To Torture Minds",
+     "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "There are many debates going on about how to approach alignment, in various senses.",
+     "why": "This analysis explores ongoing debates surrounding different approaches to AI alignment and safety.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T22:02:59.000Z",
+     "category": "blogs",
+     "score": 4.39,
+     "readMinutes": 36
+    },
+    {
+     "id": "91b97c303b194cd6",
+     "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+     "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted.",
+     "why": "These personal takes examine METR's unredacted alignment and control assessment reports on Anthropic models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T03:38:42.000Z",
+     "category": "blogs",
+     "score": 2.46,
+     "readMinutes": 23
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "5021c9323e26ef13",
+     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+     "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of…",
+     "why": "This independent assessment by METR evaluates Anthropic's agent control and monitoring systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:45:09.000Z",
+     "category": "blogs",
+     "score": 2.33,
+     "readMinutes": 18
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "4fab33da78714cc2",
+  "bf0b0fed3c4178cc",
+  "177aeaf039abe794",
+  "arxiv:2612.36232",
+  "arxiv:2612.37536",
+  "arxiv:2612.34691",
+  "arxiv:2612.37032",
+  "c8744bcae29ad8ea",
+  "5d9ff80e3b35ca71",
+  "4f2211138b947ed1",
+  "4fa11bf9d4c5404a",
+  "7c825765ca7384c2",
+  "58217e020cd81ea0",
+  "91b97c303b194cd6",
+  "5021c9323e26ef13"
+ ],
+ "deepReadId": "5021c9323e26ef13",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
