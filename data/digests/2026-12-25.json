@@ -1,10 +1,10 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T13:02:21.317Z",
- "wordCount": 728,
+ "generatedAt": "2026-12-25T22:28:56.933Z",
+ "wordCount": 793,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments feature notable model releases, architecture studies, and benchmarks across the artificial intelligence landscape. Nvidia Nemotron Dory2.0 4B demonstrates that looped architectures can compete with much larger models. In architectural research, ReSink examines how retaining recurrent state breaks attention sinks in hybrid language models, while The 2KB Token introduces a shared cross-layer KV cache to address long-context memory bottlenecks during inference. Additionally, Spatial Coding First Exam provides a new benchmark for evaluating native spatial coding capabilities of vision-language models in metric space. Finally, new open releases such as mistralai/NemoChonk-Nano-95B-A7B-Preview and mistralai/NemoChonk-Flash-422B-A24B-Preview continue to expand multimodal options for practitioners.",
+  "text": "Today's AI landscape is marked by notable releases, architectural analyses, and agent frameworks. Nvidia Nemotron Dory2.0 4B demonstrates that looped architectures can compete with much larger models. In hybrid language models, ReSink explains why retaining recurrent state breaks attention sinks, while The 2KB Token addresses long-context KV cache bottlenecks by attending directly to a shared cross-layer cache. Research into Organizational AGI explores how self-evolving organizations can be built from autonomous agents, contrasting with studies on how natural language reshapes work across LLM agent handoffs. Additionally, evaluations like Spatial Coding First Exam measure the native spatial coding of vision-language models in metric space, and releases such as pingdotgg/t3os provide new environments for managing agents. Finally, safety and control analyses examine the findings from METR's independent assessment of Anthropic's agent monitoring systems.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -27,11 +27,11 @@
       "HF trending models"
      ],
      "summary": "text-generation · llama.cpp · 300 likes · 26,381 downloads",
-     "why": "Proves looped architectures achieve competitive performance against significantly larger baseline models.",
+     "why": "This looped model offers competitive performance relative to much larger models, offering efficient local deployment.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T16:14:25.000Z",
      "category": "releases",
-     "score": 19.21
+     "score": 18.43
     },
     {
      "id": "arxiv:2612.31967",
@@ -46,11 +46,11 @@
       "arXiv cs.AI"
      ],
      "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member.",
-     "why": "Explores shifting autonomous agents into self-evolving organizations mimicking human structured enterprises.",
+     "why": "This framework shifts agent design from isolated tools to structured organizations with persistent roles and memory.",
      "whySource": "llm",
      "publishedAt": "2026-12-22T05:00:00.000Z",
      "category": "research",
-     "score": 16.29
+     "score": 15.47
     },
     {
      "id": "arxiv:2612.32186",
@@ -65,11 +65,11 @@
       "arXiv cs.AI"
      ],
      "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving.",
-     "why": "Analyzes how retaining recurrent state disrupts attention sinks in hybrid language models.",
+     "why": "Understanding recurrent state interactions helps researchers optimize long-context memory handling in hybrid architectures.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T00:00:00.000Z",
      "category": "research",
-     "score": 16.08
+     "score": 15.38
     },
     {
      "id": "arxiv:2612.39846",
@@ -84,11 +84,11 @@
       "arXiv cs.CV"
      ],
      "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space.",
-     "why": "Introduces a dedicated benchmark for evaluating native spatial coding of vision-language models in metric space.",
+     "why": "This benchmark tests the metric space spatial awareness of vision-language models for advanced reasoning tasks.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "research",
-     "score": 14.31
+     "score": 13.17
     }
    ]
   },
@@ -109,11 +109,30 @@
       "arXiv cs.CV"
      ],
      "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning.",
-     "why": "Enables bottom-up autoregressive generation of sim-ready three-dimensional assets for physical simulation.",
+     "why": "Bottom-up autoregressive generation creates sim-ready 3D assets useful for physical simulation and embodied learning pipelines.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "research",
-     "score": 14.17
+     "score": 13.04
+    },
+    {
+     "id": "arxiv:2612.40097",
+     "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+     "url": "https://arxiv.org/abs/2612.40097",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages.",
+     "why": "Natural language working states facilitate task resumption and collaboration during multi-stage LLM agent handoffs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 13.04
     },
     {
      "id": "arxiv:2612.40502",
@@ -128,30 +147,11 @@
       "arXiv cs.LG"
      ],
      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B).",
-     "why": "Tackles long-context inference memory bottlenecks by attending directly to a shared cross-layer cache.",
+     "why": "Shared cross-layer KV caching mitigates severe memory bottlenecks during long-context LLM inference on standard GPUs.",
      "whySource": "llm",
      "publishedAt": "2026-12-24T00:00:00.000Z",
      "category": "research",
-     "score": 13.85
-    },
-    {
-     "id": "arxiv:2612.32047",
-     "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-     "url": "https://arxiv.org/abs/2612.32047",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings.",
-     "why": "Advances human-centric image and video understanding for complex social and expressive settings.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "category": "research",
-     "score": 13.68
+     "score": 13.04
     }
    ]
   },
@@ -159,6 +159,23 @@
    "key": "releases",
    "title": "Releases & tools",
    "entries": [
+    {
+     "id": "27146d459031ce21",
+     "title": "pingdotgg/t3os",
+     "url": "https://github.com/pingdotgg/t3os",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "An OS for your agents. Pretty sloppy.",
+     "why": "This new operating system specifically targets the execution and management needs of autonomous AI agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T09:14:37.000Z",
+     "category": "releases",
+     "score": 8.55
+    },
     {
      "id": "ecfe77bc504013b9",
      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -170,45 +187,28 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · 2,705 likes · 38,728 downloads",
-     "why": "Expands open multimodal model options for image-text tasks with high community interest.",
+     "why": "This new model release provides an image-text-to-text architecture with significant community download interest.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T13:29:19.000Z",
      "category": "releases",
-     "score": 9.11
+     "score": 8.55
     },
     {
-     "id": "85d0a198e9daa68c",
-     "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "id": "d5504b3b4e32a7f2",
+     "title": "DataifyResearch/Minimax-h3_Singularity_V3",
+     "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "image-text-to-text · 981 likes · 9,847 downloads",
-     "why": "Provides a large preview model for advanced image-text-to-text processing workflows.",
+     "summary": "image-to-video · minimax-h3 · 417 likes · 594,836 downloads",
+     "why": "This image-to-video model release expands open options for high-volume visual generation tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-16T13:27:53.000Z",
+     "publishedAt": "2026-12-19T02:54:32.000Z",
      "category": "releases",
-     "score": 8.97
-    },
-    {
-     "id": "3c63ba83a67a5423",
-     "title": "Octobersama/android-jailbreak-skills",
-     "url": "https://github.com/Octobersama/android-jailbreak-skills",
-     "sourceIds": [
-      "gh-trending-agents"
-     ],
-     "sourceNames": [
-      "GitHub new repos: ai-agents"
-     ],
-     "summary": "安卓设备内核漏洞提权技能集 · Python",
-     "why": "Provides a specialized skills collection focused on Android device kernel vulnerability exploitation.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-23T01:02:09.000Z",
-     "category": "releases",
-     "score": 7.57
+     "score": 8.35
     }
    ]
   },
@@ -222,39 +222,39 @@
    "title": "Analysis worth reading",
    "entries": [
     {
-     "id": "ab31e03bd1d23021",
-     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+     "id": "df27a9b111bd5484",
+     "title": "METR at Anthropic: The Control Report",
+     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
      "sourceIds": [
-      "simonw"
+      "zvi"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Don't Worry About the Vase"
      ],
-     "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.",
-     "why": "Offers a practical guide for building and releasing plugins using automated tooling.",
+     "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11.",
+     "why": "Embedded evaluator reporting offers rare empirical insight into safety controls within frontier AI labs.",
      "whySource": "llm",
-     "publishedAt": "2026-12-25T11:31:54.000Z",
+     "publishedAt": "2026-12-25T12:57:06.000Z",
      "category": "blogs",
-     "score": 3.89,
-     "readMinutes": 1
+     "score": 4.16,
+     "readMinutes": 61
     },
     {
-     "id": "8fa5dc6547451b69",
-     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-     "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+     "id": "6808078777b57734",
+     "title": "Pelican brass band Christmas carols",
+     "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
      "sourceIds": [
       "simonw"
      ],
      "sourceNames": [
       "Simon Willison"
      ],
-     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.",
-     "why": "Demonstrates sharing SQLite databases publicly using the AT Protocol backing Bluesky.",
+     "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene!",
+     "why": "This creative experiment highlights practical multimodal animation capabilities built using current assistant models.",
      "whySource": "llm",
-     "publishedAt": "2026-12-24T22:58:15.000Z",
+     "publishedAt": "2026-12-25T15:45:33.000Z",
      "category": "blogs",
-     "score": 3.05,
+     "score": 3.51,
      "readMinutes": 1
     }
    ]
@@ -274,11 +274,11 @@
       "Alignment Forum"
      ],
      "summary": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of…",
-     "why": "Provides an independent assessment of agent control and monitoring systems from safety researchers.",
+     "why": "Independent evaluations of agent monitoring systems provide critical transparency regarding autonomous AI safety protocols.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T00:45:09.000Z",
      "category": "blogs",
-     "score": 1.25,
+     "score": 1.04,
      "readMinutes": 18
     }
    ]
@@ -290,13 +290,13 @@
   "arxiv:2612.32186",
   "arxiv:2612.39846",
   "arxiv:2612.39800",
+  "arxiv:2612.40097",
   "arxiv:2612.40502",
-  "arxiv:2612.32047",
+  "27146d459031ce21",
   "ecfe77bc504013b9",
-  "85d0a198e9daa68c",
-  "3c63ba83a67a5423",
-  "ab31e03bd1d23021",
-  "8fa5dc6547451b69",
+  "d5504b3b4e32a7f2",
+  "df27a9b111bd5484",
+  "6808078777b57734",
   "5021c9323e26ef13"
  ],
  "deepReadId": "5021c9323e26ef13",
