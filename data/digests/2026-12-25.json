@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T04:37:53.445Z",
+ "wordCount": 716,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments span novel architectural analyses, agent frameworks, policy shifts, and open-weight model releases. In hybrid language models, ReSink investigates why retaining recurrent state breaks attention sinks, while Gated and Higher-Rank Delta Learning derives two extensions from a common weighted ridge regression objective. For long-term autonomy, research introduces dedicated memory writers to overcome prompt limitations, and Organizational AGI models self-evolving organizations. In tooling and policy, OpenAI Codex now refuses to compose original music, and Mistral releases mistralai/NemoChonk-Nano-95B-A7B-Preview alongside FermionResearch/Neutrino-2. Additionally, new agent utilities like native-kit emerge on GitHub, while Simon Willison highlights SQLite publishing tools such as dbshare.town and Datasette Edit. Finally, METR published an independent assessment of Anthropic's agent control and monitoring systems, offering critical oversight for safety researchers and developers building autonomous workflows.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "arxiv:2612.32186",
+     "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+     "url": "https://arxiv.org/abs/2612.32186",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving.",
+     "why": "Explains why retaining recurrent state breaks attention sinks in hybrid language models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "category": "research",
+     "score": 16.32
+    },
+    {
+     "id": "arxiv:2612.31967",
+     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+     "url": "https://arxiv.org/abs/2612.31967",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member.",
+     "why": "Bridges autonomous agents to self-evolving organizations mirroring human civilizational breakthroughs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T05:00:00.000Z",
+     "category": "research",
+     "score": 15.32
+    },
+    {
+     "id": "arxiv:2612.32047",
+     "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+     "url": "https://arxiv.org/abs/2612.32047",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings.",
+     "why": "Advances vision-language modeling for human-centric image and video understanding in complex settings.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "category": "research",
+     "score": 13.9
+    },
+    {
+     "id": "99c1cc26f3ee8195",
+     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Signals new generative restrictions as OpenAI Codex refuses to compose original music.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T20:02:13.000Z",
+     "category": "news",
+     "score": 13.48
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.37536",
+     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+     "url": "https://arxiv.org/abs/2612.37536",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost.",
+     "why": "Introduces dedicated memory writers to improve long-term AI agent information management.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "research",
+     "score": 12.28
+    },
+    {
+     "id": "arxiv:2612.39578",
+     "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+     "url": "https://arxiv.org/abs/2612.39578",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes.",
+     "why": "Transforms limited observations into coherent 3D worlds for multi-route traversal.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "research",
+     "score": 11.9
+    },
+    {
+     "id": "arxiv:2612.38228",
+     "title": "Gated and Higher-Rank Delta Learning",
+     "url": "https://arxiv.org/abs/2612.38228",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.LG"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.LG"
+     ],
+     "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective.",
+     "why": "Derives two advanced extensions for deep delta learning from a weighted ridge regression objective.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "research",
+     "score": 11.4
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "ecfe77bc504013b9",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 2,705 likes · 38,728 downloads",
+     "why": "Provides new open capabilities with the mistralai/NemoChonk-Nano-95B-A7B-Preview model release.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T13:29:19.000Z",
+     "category": "releases",
+     "score": 9.7
+    },
+    {
+     "id": "d40e14f8f813f467",
+     "title": "FermionResearch/Neutrino-2",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · 248 likes · 802 downloads",
+     "why": "Expands text-generation options via the FermionResearch/Neutrino-2 model release.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T13:48:21.000Z",
+     "category": "releases",
+     "score": 7.7
+    },
+    {
+     "id": "1ac6c729e8e4e261",
+     "title": "danielwh2/native-kit",
+     "url": "https://github.com/danielwh2/native-kit",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. · Rust",
+     "why": "Delivers a zero-distraction native macOS background browser-use agent utility built in Rust.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T23:44:10.000Z",
+     "category": "releases",
+     "score": 7.64
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "8fa5dc6547451b69",
+     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+     "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.",
+     "why": "Enables SQLite database sharing via the AT Protocol backing Bluesky.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T22:58:15.000Z",
+     "category": "blogs",
+     "score": 3.59,
+     "readMinutes": 1
+    },
+    {
+     "id": "61805c940f9adc71",
+     "title": "Datasette Edit (Datasette Advent Day 23)",
+     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.",
+     "why": "Provides new workflows to create, modify, and clean SQLite database files.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T23:55:15.000Z",
+     "category": "blogs",
+     "score": 2.3,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "5021c9323e26ef13",
+     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+     "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+     "sourceIds": [
+      "alignmentforum"
+     ],
+     "sourceNames": [
+      "Alignment Forum"
+     ],
+     "summary": "Authors: David Rein, Asa Cooper Stickland, and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of…",
+     "why": "Offers crucial independent oversight of Anthropic's agent control and monitoring systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:45:09.000Z",
+     "category": "blogs",
+     "score": 1.47,
+     "readMinutes": 18
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "arxiv:2612.32186",
+  "arxiv:2612.31967",
+  "arxiv:2612.32047",
+  "99c1cc26f3ee8195",
+  "arxiv:2612.37536",
+  "arxiv:2612.39578",
+  "arxiv:2612.38228",
+  "ecfe77bc504013b9",
+  "d40e14f8f813f467",
+  "1ac6c729e8e4e261",
+  "8fa5dc6547451b69",
+  "61805c940f9adc71",
+  "5021c9323e26ef13"
+ ],
+ "deepReadId": "5021c9323e26ef13",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
