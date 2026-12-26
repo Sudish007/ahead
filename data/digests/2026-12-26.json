@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T04:34:53.714Z",
+ "wordCount": 545,
+ "readingMinutes": 3,
+ "overview": {
+  "text": "Today's developments highlight critical shifts across model architecture, agent evaluation, and industry compliance. An Anthropic employee confirmed observations regarding Opus 5.6's strict adherence to rules and guardrails, while discussions also questioned whether opted-out Claude traces are utilized for building reinforcement learning environments. In research, new benchmarks test coding agents under dynamic game requirements with 3DGameAgentBench and examine recursive self-improvement loops through RSIBench alongside the Human-Venus vision-language model for human-centric understanding. Model releases feature apple/FLiTo for image-to-3d tasks and mistralai/NemoChonk-Flash-422B-A24B-Preview. Additionally, analyses cover plugin release workflows and a major year in review, while deep-read coverage highlights extensive export control packages concerning international trade and policy.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "1259f653ad5863e4",
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Reveals internal behavioral traits of Opus 5.6 regarding rules and guardrails enforcement.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-25T19:58:31.000Z",
+     "category": "news",
+     "score": 12.84
+    },
+    {
+     "id": "977dd5f6b313084e",
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Raises important privacy and training methodology questions regarding opted-out Claude traces.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-25T15:34:21.000Z",
+     "category": "news",
+     "score": 12.55
+    },
+    {
+     "id": "62f77d4ddf9d91aa",
+     "title": "Inference Cooperative",
+     "url": "https://docs.inference.coop/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Explores collaborative infrastructure for model inference workloads across the community.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-25T15:49:54.000Z",
+     "category": "news",
+     "score": 12.41
+    },
+    {
+     "id": "d1759aa06c1c8265",
+     "title": "Evil Attractor States in LLMs",
+     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Examines undesirable attractor states that emerge during large language model generation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-25T23:17:07.000Z",
+     "category": "news",
+     "score": 12.25
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.32047",
+     "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+     "url": "https://arxiv.org/abs/2612.32047",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings.",
+     "why": "Advances human-centric image and video understanding via nuanced expression and posture analysis.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "category": "research",
+     "score": 12.07
+    },
+    {
+     "id": "arxiv:2612.41291",
+     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+     "url": "https://arxiv.org/abs/2612.41291",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones.",
+     "why": "Tests coding agents on building playable 3D games through evolving requirements.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 11.66
+    },
+    {
+     "id": "arxiv:2612.41450",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "url": "https://arxiv.org/abs/2612.41450",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+     "why": "Investigates recursive self-improvement loops where AI systems iteratively update their own harnesses.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 11.3
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "3505a9f189f93772",
+     "title": "apple/FLiTo",
+     "url": "https://huggingface.co/apple/FLiTo",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-to-3d · ml-flito · 1,031 likes · 91,089 downloads",
+     "why": "Provides a new open image-to-3d model for spatial machine learning tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-14T20:22:01.000Z",
+     "category": "releases",
+     "score": 9.01
+    },
+    {
+     "id": "85d0a198e9daa68c",
+     "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 990 likes · 10,702 downloads",
+     "why": "Introduces a large preview model blending image and text capabilities from Mistral.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T13:27:53.000Z",
+     "category": "releases",
+     "score": 7.94
+    },
+    {
+     "id": "08ed59069cfeaab7",
+     "title": "inclusionAI/Ling-3.3-flash",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 230 likes · 0 downloads",
+     "why": "Adds a new multimodal image-text-to-text model release for developer experimentation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T06:30:25.000Z",
+     "category": "releases",
+     "score": 7.93
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "cd7e939efe951b0f",
+     "title": "2026 Year in Review",
+     "url": "https://eugeneyan.com/writing/2026-review",
+     "sourceIds": [
+      "eugeneyan"
+     ],
+     "sourceNames": [
+      "Eugene Yan"
+     ],
+     "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+     "why": "Offers personal and professional reflections from industry practitioners transitioning roles.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-26T00:00:00.000Z",
+     "category": "blogs",
+     "score": 4.58,
+     "readMinutes": 1
+    },
+    {
+     "id": "ab31e03bd1d23021",
+     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.",
+     "why": "Shares practical tooling and automation strategies for building and releasing ecosystem plugins.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-25T11:31:54.000Z",
+     "category": "blogs",
+     "score": 2.88,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "ff2b33b4c3239e4b",
+     "title": "Congress Is Sleepwalking Into War With China",
+     "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+     "sourceIds": [
+      "semianalysis"
+     ],
+     "sourceNames": [
+      "SemiAnalysis"
+     ],
+     "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
+     "why": "Analyzes massive export control packages and geopolitical tensions impacting semiconductor supply chains.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T14:03:11.000Z",
+     "category": "blogs",
+     "score": 2.1,
+     "readMinutes": 38
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "1259f653ad5863e4",
+  "977dd5f6b313084e",
+  "62f77d4ddf9d91aa",
+  "d1759aa06c1c8265",
+  "arxiv:2612.32047",
+  "arxiv:2612.41291",
+  "arxiv:2612.41450",
+  "3505a9f189f93772",
+  "85d0a198e9daa68c",
+  "08ed59069cfeaab7",
+  "cd7e939efe951b0f",
+  "ab31e03bd1d23021",
+  "ff2b33b4c3239e4b"
+ ],
+ "deepReadId": "ff2b33b4c3239e4b",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
