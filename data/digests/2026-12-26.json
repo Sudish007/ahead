@@ -1,10 +1,10 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T12:25:48.380Z",
- "wordCount": 589,
+ "generatedAt": "2026-12-26T21:23:22.228Z",
+ "wordCount": 510,
  "readingMinutes": 3,
  "overview": {
-  "text": "Today's developments center on foundational model behavior, ecosystem infrastructure, and regulatory pressures. Anthropic's latest release faces scrutiny regarding its extreme paranoia around rules and guardrails, which internal discussions highlight as a major bottleneck for productivity, alongside community questions concerning data usage for reinforcement learning environments. In research, new evaluations explore visual simile canonicity in text-to-image models, search agent reasoning strategies where agents write partial answers before fetching results, and multi-agent systems designed to verify technical compliance with building codes. Model releases include trending repositories such as Muse-Glimmer-1.5-30B, Apple's FLiTo for image-to-3d tasks, and neuphonic/neutts-mini-1 for text-to-speech. Additionally, macro-level analyses address significant upcoming export controls affecting technology competition and international policy, while community discussions continue around inference cooperatives and systemic attractor states in large language models.",
+  "text": "Today's developments highlight significant shifts in frontier AI capabilities, model accessibility, and safety evaluations. The release of Superintelligence 1 introduces a compact, seventy-two point nine million parameter reasoning language model. Meanwhile, research from Epoch AI reveals that open-weight models under forty billion parameters match frontier capability an average of eleven point two months later. In safety and alignment, an Anthropic employee confirmed Opus 5.6's paranoia regarding rules and guardrails, while METR shared findings from placing embedded evaluators inside Anthropic for two and a half months. New open-source releases include the image-text-to-text model meta-models/Muse-Glimmer-1.5-30B, apple/FLiTo for image-to-3d tasks, and a local proxy featuring refusal detection tested on DeepSeek V4.1 Flash 1214 Ultra-fast. Additionally, policy concerns emerged with discussions surrounding sweeping export control packages and AI business strategies on Hacker News.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,71 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "40037b89e1eddda8",
+     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+     "url": "https://github.com/CyberTofue/Superintelligence-1",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
+     "sourceIds": [
+      "hn-front",
+      "hn-top",
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News",
+      "GitHub new repos: llm"
+     ],
+     "summary": "Superintelligence 1: 72.9M SOTA frontier reasoning language model · Python",
+     "why": "This compact reasoning model provides state-of-the-art frontier performance in a lightweight package for researchers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T21:48:18.000Z",
+     "category": "releases",
+     "score": 21.11
+    },
+    {
+     "id": "45cdc552181d9f31",
+     "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
+     "sourceIds": [
+      "epoch",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Epoch AI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+     "why": "This finding quantifies the predictable lag between proprietary frontier models and accessible open-weight alternatives.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "blogs",
+     "score": 18.04,
+     "readMinutes": 1
+    },
+    {
+     "id": "a1b953cc9c440dc0",
+     "title": "Ask HN: How are you hoping to build a business in the AI era?",
+     "url": "https://news.ycombinator.com/item?id=51063812",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "This discussion captures how founders and developers are currently strategizing viable businesses in the AI era.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-26T17:23:59.000Z",
+     "category": "news",
+     "score": 12.53
+    },
     {
      "id": "1259f653ad5863e4",
      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -27,130 +92,18 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "An employee confirms Opus 5.6's strict guardrails hinder internal developer productivity.",
+     "why": "This confirmation reveals unexpected behavioral quirks in advanced models regarding strict safety guardrail enforcement.",
      "whySource": "llm",
      "publishedAt": "2026-12-25T19:58:31.000Z",
      "category": "news",
-     "score": 12.79
-    },
-    {
-     "id": "d1759aa06c1c8265",
-     "title": "Evil Attractor States in LLMs",
-     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Understanding evil attractor states helps researchers mitigate unwanted behavior in large language models.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-25T23:17:07.000Z",
-     "category": "news",
-     "score": 12.17
-    },
-    {
-     "id": "977dd5f6b313084e",
-     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-     "url": "https://news.ycombinator.com/item?id=51050528",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Community questions data privacy and usage practices regarding opted-out Claude traces.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-25T15:34:21.000Z",
-     "category": "news",
-     "score": 12.13
-    },
-    {
-     "id": "62f77d4ddf9d91aa",
-     "title": "Inference Cooperative",
-     "url": "https://docs.inference.coop/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51050669",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Inference cooperatives offer new approaches for scaling and managing distributed model workloads.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-25T15:49:54.000Z",
-     "category": "news",
-     "score": 12.02
+     "score": 12.1
     }
    ]
   },
   {
    "key": "research",
    "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.39991",
-     "title": "\"Draw Me the Moon that Looks Like a Boat\": Evaluating Visual Simile Canonicity in Text-to-Image Models",
-     "url": "https://arxiv.org/abs/2612.39991",
-     "sourceIds": [
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "arXiv cs.CV"
-     ],
-     "summary": "When a text-to-image (T2I) model is asked for \"a curved moon\", it will draw a crescent with ease.",
-     "why": "Evaluates how text-to-image models handle complex visual similes and conceptual requests.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-25T05:00:00.000Z",
-     "category": "research",
-     "score": 1.64
-    },
-    {
-     "id": "arxiv:2612.40000",
-     "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
-     "url": "https://arxiv.org/abs/2612.40000",
-     "sourceIds": [
-      "arxiv-cs.CL"
-     ],
-     "sourceNames": [
-      "arXiv cs.CL"
-     ],
-     "summary": "A search agent is expected to look up what it does not know. Often it arrives with a good hunch: a number from the answer.",
-     "why": "Demonstrates search agents writing partial answers in advance using internal hunches.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-25T05:00:00.000Z",
-     "category": "research",
-     "score": 1.64
-    },
-    {
-     "id": "arxiv:2612.40338",
-     "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes",
-     "url": "https://arxiv.org/abs/2612.40338",
-     "sourceIds": [
-      "arxiv-cs.AI"
-     ],
-     "sourceNames": [
-      "arXiv cs.AI"
-     ],
-     "summary": "Building codes and standards express design requirements through clauses, tables, figures and equations that engineers are expected to apply as written.",
-     "why": "Applies multi-agent methods to detect technical flaws and verify building code compliance.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-25T05:00:00.000Z",
-     "category": "research",
-     "score": 1.64
-    }
-   ]
+   "entries": []
   },
   {
    "key": "releases",
@@ -167,11 +120,11 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 1,971 likes · 74,938 downloads",
-     "why": "New image-text-to-text model providing strong open-weights capabilities on Hugging Face.",
+     "why": "This trending multimodal model offers new capabilities for image-text-to-text applications using standard transformers.",
      "whySource": "llm",
      "publishedAt": "2026-12-10T21:32:05.000Z",
      "category": "releases",
-     "score": 9.47
+     "score": 8.85
     },
     {
      "id": "3505a9f189f93772",
@@ -184,28 +137,28 @@
       "HF trending models"
      ],
      "summary": "image-to-3d · ml-flito · 1,031 likes · 91,089 downloads",
-     "why": "Apple releases a new image-to-3d model gaining rapid adoption among developers.",
+     "why": "This trending repository provides practitioners with dedicated tools for image-to-3d generation workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-14T20:22:01.000Z",
      "category": "releases",
-     "score": 8.45
+     "score": 7.91
     },
     {
-     "id": "51e38eb615e7e991",
-     "title": "neuphonic/neutts-mini-1",
-     "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+     "id": "a8a900a248434b4f",
+     "title": "wellmade-play/deepseek-jailbreak-proxy",
+     "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
      "sourceIds": [
-      "hf-trending"
+      "gh-trending-llm"
      ],
      "sourceNames": [
-      "HF trending models"
+      "GitHub new repos: llm"
      ],
-     "summary": "text-to-speech · 294 likes · 7,353 downloads",
-     "why": "Neuphonic releases a compact text-to-speech model for efficient audio generation tasks.",
+     "summary": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast. · Python",
+     "why": "This local proxy tool helps developers manage refusal detection and retries for specific models efficiently.",
      "whySource": "llm",
-     "publishedAt": "2026-12-15T14:57:55.000Z",
+     "publishedAt": "2026-12-25T09:04:29.000Z",
      "category": "releases",
-     "score": 8.1
+     "score": 7.61
     }
    ]
   },
@@ -219,6 +172,24 @@
    "title": "Analysis worth reading",
    "entries": [
     {
+     "id": "bcb07c8138fff013",
+     "title": "METR at Anthropic: The Misalignment Report",
+     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+     "why": "This report details insights gathered from embedded evaluators monitoring alignment inside a leading AI lab.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-26T17:48:47.000Z",
+     "category": "blogs",
+     "score": 4.67,
+     "readMinutes": 59
+    },
+    {
      "id": "cd7e939efe951b0f",
      "title": "2026 Year in Review",
      "url": "https://eugeneyan.com/writing/2026-review",
@@ -229,29 +200,11 @@
       "Eugene Yan"
      ],
      "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
-     "why": "Personal reflections offering a unique perspective on industry milestones and career shifts.",
+     "why": "This personal retrospective offers a practitioner's perspective on career transitions and milestones within the industry.",
      "whySource": "llm",
      "publishedAt": "2026-12-26T00:00:00.000Z",
      "category": "blogs",
-     "score": 3.94,
-     "readMinutes": 1
-    },
-    {
-     "id": "6cd86eead6df6077",
-     "title": "Quoting Sholto Douglas, Anthropic",
-     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-     "sourceIds": [
-      "simonw"
-     ],
-     "sourceNames": [
-      "Simon Willison"
-     ],
-     "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet.",
-     "why": "Details how strict rule adherence limits the practical utility of advanced AI models.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-26T05:10:47.000Z",
-     "category": "blogs",
-     "score": 3.48,
+     "score": 3.31,
      "readMinutes": 1
     }
    ]
@@ -271,29 +224,26 @@
       "SemiAnalysis"
      ],
      "summary": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
-     "why": "Examines massive export control packages impacting global semiconductor and AI development.",
+     "why": "This analysis details massive export control packages that impact global semiconductor supply chains and research.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T14:03:11.000Z",
      "category": "blogs",
-     "score": 1.81,
+     "score": 1.52,
      "readMinutes": 38
     }
    ]
   }
  ],
  "itemIds": [
+  "40037b89e1eddda8",
+  "45cdc552181d9f31",
+  "a1b953cc9c440dc0",
   "1259f653ad5863e4",
-  "d1759aa06c1c8265",
-  "977dd5f6b313084e",
-  "62f77d4ddf9d91aa",
-  "arxiv:2612.39991",
-  "arxiv:2612.40000",
-  "arxiv:2612.40338",
   "ff6a9d3ae94fffbf",
   "3505a9f189f93772",
-  "51e38eb615e7e991",
+  "a8a900a248434b4f",
+  "bcb07c8138fff013",
   "cd7e939efe951b0f",
-  "6cd86eead6df6077",
   "ff2b33b4c3239e4b"
  ],
  "deepReadId": "ff2b33b4c3239e4b",
