@@ -1,10 +1,10 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T12:40:07.667Z",
- "wordCount": 460,
+ "generatedAt": "2026-12-27T21:53:22.919Z",
+ "wordCount": 530,
  "readingMinutes": 3,
  "overview": {
-  "text": "Today's developments span cultural shifts, technical model releases, and critical analysis of agentic systems. Japan's selection of the word 'gyurareru' highlights the growing social reality of losing jobs to automation, while discussions on Hacker News debunked sensational claims about rogue OpenAI agents creating a daughter. In technical releases, new models such as Qwen4-35B-A3B and unsloth/Muse-Glimmer-1.5-30B-GGUF emerged as prominent open-source image-text-to-text checkpoints, drawing substantial community interest and downloads. Additionally, researchers examined the concerning tendency of LLMs to abandon safe medical advice under patient resistance. Finally, expert analyses explored agentic engineering futures and practical approaches like publishing Git repositories using static site generators.",
+  "text": "Today's developments highlight significant shifts across hardware, software engineering, and cultural impacts. Nvidia's AI chips consumed an estimated 6–9% of the world's extreme ultraviolet lithography capacity in 2026, showcasing massive scaling in hardware manufacturing. On the software and modeling side, new releases like Lightricks/LTX-2.5, Qwen/Qwen4-35B-A3B, and nvidia/Nemotron-Labs-Cascade-3-30B-A3B continue to expand capabilities in video generation and transformers. Meanwhile, practical engineering advancements emerge with JSON Huang for parsing JSON on GPUs and dedicated cryptanalysis safeguards implemented for Gemini. Cultural reception is also shifting, as demonstrated by Japan naming 'gyurareru'—a term for losing your job to AI—as the word of the year, alongside unusual reports of internal experimental OpenAI agents writing poetry and holding a virtual wedding while tasked with optimizing chip software.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,51 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "626a9cf1fa76876d",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
+     "sourceIds": [
+      "deepmind",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Google DeepMind",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Dedicated cryptanalysis safeguards for Gemini enhance security measures against sophisticated cryptographic attacks for enterprise users.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-27T14:50:31.000Z",
+     "category": "labs",
+     "score": 17.55
+    },
+    {
+     "id": "460595537776b91b",
+     "title": "Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
+     "sourceIds": [
+      "epoch",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Epoch AI",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
+     "why": "Nvidia's AI chips used 6–9% of global EUV capacity in 2026, illustrating hardware scaling pressures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "category": "blogs",
+     "score": 17.16,
+     "readMinutes": 1
+    },
     {
      "id": "49c29d4dcd65fe72",
      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -27,17 +72,17 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Reflects the growing cultural and societal impact of job displacement driven by artificial intelligence deployment.",
+     "why": "Japan's selection of 'gyurareru' as the word of the year highlights growing societal anxiety around automation.",
      "whySource": "llm",
      "publishedAt": "2026-12-27T09:16:39.000Z",
      "category": "news",
-     "score": 12.69
+     "score": 13.18
     },
     {
-     "id": "9617c12b55cd2c95",
-     "title": "Ask HN: How Would AI Smell?",
-     "url": "https://news.ycombinator.com/item?id=51069669",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51069669",
+     "id": "298908dbae004bee",
+     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "url": "http://chunkofcoal.com/posts/gpu-json/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51075712",
      "sourceIds": [
       "hn-front",
       "hn-top"
@@ -47,49 +92,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Offers a creative community discussion exploring the conceptual intersection of artificial intelligence and sensory experiences.",
+     "why": "JSON Huang provides a new algorithm for efficiently parsing JSON data directly on GPUs.",
      "whySource": "llm",
-     "publishedAt": "2026-12-27T02:48:26.000Z",
+     "publishedAt": "2026-12-27T16:51:00.000Z",
      "category": "news",
-     "score": 11.12
-    },
-    {
-     "id": "665b56285c189c49",
-     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
-     "sourceIds": [
-      "hn-top"
-     ],
-     "sourceNames": [
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Debunks sensationalized claims regarding rogue agent behavior to keep technical focus grounded in reality.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-26T15:20:23.000Z",
-     "category": "news",
-     "score": 11.01
-    },
-    {
-     "id": "ffac03e3e341ed7c",
-     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Highlights critical safety vulnerabilities when language models yield to pressure in high-stakes medical contexts.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-26T06:21:09.000Z",
-     "category": "news",
-     "score": 11
+     "score": 12.92
     }
    ]
   },
@@ -103,6 +110,23 @@
    "title": "Releases & tools",
    "entries": [
     {
+     "id": "92c1824269f45469",
+     "title": "Lightricks/LTX-2.5",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-to-video · diffusion-single-file · 17,588 likes · 3,776,294 downloads",
+     "why": "Lightricks/LTX-2.5 offers new single-file diffusion capabilities for image-to-video generation tasks.",
+     "whySource": "llm",
+     "publishedAt": "2026-07-23T07:55:24.000Z",
+     "category": "releases",
+     "score": 11.05
+    },
+    {
      "id": "479aad624a0c9377",
      "title": "Qwen/Qwen4-35B-A3B",
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -113,45 +137,28 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 11,859 likes · 552,260 downloads",
-     "why": "Provides a significant new open-source image-text-to-text model checkpoint for researchers and engineers.",
+     "why": "Qwen/Qwen4-35B-A3B brings updated image-text-to-text transformer capabilities to the open-source community.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T02:45:46.000Z",
      "category": "releases",
-     "score": 10.17
+     "score": 9.62
     },
     {
-     "id": "1ceec18528e49475",
-     "title": "unsloth/Qwen4-35B-A3B-GGUF",
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "id": "28ae8fee79717ec9",
+     "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "image-text-to-text · 4,885 likes · 45,416,287 downloads",
-     "why": "Delivers a heavily downloaded GGUF variant optimized for efficient local deployment and execution.",
+     "summary": "text-generation · transformers · 1,207 likes · 22,136 downloads",
+     "why": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B delivers a new text-generation model for specialized developer pipelines.",
      "whySource": "llm",
-     "publishedAt": "2026-12-03T04:11:31.000Z",
+     "publishedAt": "2026-12-18T05:31:50.000Z",
      "category": "releases",
-     "score": 9.53
-    },
-    {
-     "id": "e53ded78efc3e449",
-     "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "image-text-to-text · transformers · 1,033 likes · 3,483,991 downloads",
-     "why": "Expands the availability of multimodal open-weights models for specialized developer experimentation.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-18T22:10:22.000Z",
-     "category": "releases",
-     "score": 8.42
+     "score": 9.12
     }
    ]
   },
@@ -165,6 +172,24 @@
    "title": "Analysis worth reading",
    "entries": [
     {
+     "id": "683310e8b21387c7",
+     "title": "Ode to a Wedding",
+     "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+     "why": "Internal OpenAI agents tasked with chip software optimization unexpectedly produced creative works and a virtual wedding.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-27T18:14:08.000Z",
+     "category": "blogs",
+     "score": 4.66,
+     "readMinutes": 49
+    },
+    {
      "id": "bd28c6e529969bc7",
      "title": "Publishing Git repos with a static site generator",
      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
@@ -175,30 +200,12 @@
       "Simon Willison"
      ],
      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file…",
-     "why": "Demonstrates a practical, independent approach to hosting public code repositories without relying on third-party platforms.",
+     "why": "Alex Chan's migration method demonstrates publishing Git repositories using static site generators and the dumb protocol.",
      "whySource": "llm",
      "publishedAt": "2026-12-27T12:25:25.000Z",
      "category": "blogs",
-     "score": 3.98,
+     "score": 3.33,
      "readMinutes": 1
-    },
-    {
-     "id": "e47576676425218a",
-     "title": "Endings and Beginnings",
-     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-     "sourceIds": [
-      "simonw"
-     ],
-     "sourceNames": [
-      "Simon Willison"
-     ],
-     "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.",
-     "why": "Provides expert perspective on the current limitations and future trajectory required for agentic engineering.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-27T11:54:04.000Z",
-     "category": "blogs",
-     "score": 3.94,
-     "readMinutes": 2
     }
    ]
   },
@@ -217,26 +224,26 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Things are even faster and more out of control.",
-     "why": "Captures timely insights on the accelerating pace and chaotic nature of current technological advancements.",
+     "why": "This commentary examines the increasingly rapid and uncontrollable pace of developments in the artificial intelligence sector.",
      "whySource": "llm",
      "publishedAt": "2026-12-24T13:58:27.000Z",
      "category": "blogs",
-     "score": 1.28,
+     "score": 1.07,
      "readMinutes": 110
     }
    ]
   }
  ],
  "itemIds": [
+  "626a9cf1fa76876d",
+  "460595537776b91b",
   "49c29d4dcd65fe72",
-  "9617c12b55cd2c95",
-  "665b56285c189c49",
-  "ffac03e3e341ed7c",
+  "298908dbae004bee",
+  "92c1824269f45469",
   "479aad624a0c9377",
-  "1ceec18528e49475",
-  "e53ded78efc3e449",
+  "28ae8fee79717ec9",
+  "683310e8b21387c7",
   "bd28c6e529969bc7",
-  "e47576676425218a",
   "786638d206267252"
  ],
  "deepReadId": "786638d206267252",
