@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T04:45:36.630Z",
+ "wordCount": 714,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments highlight major shifts across formal verification, model deployment, and AI infrastructure risk. First, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, featuring a massive library in Lean. Second, an Anthropic engineer confirmed placing a trojan in Claude Desktop, raising security concerns. Third, AI debt insurance costs surged to record levels, reflecting growing financial exposure. Additionally, new research introduces Angle-Scheduled Muon to improve optimization by replacing implicit step decay with an explicit schedule, while a native MLLM unifies streaming spatial reasoning and reconstruction to make video geometry explicit. Finally, practical releases like the Rust-based local inference engine oy-ai/konyok and new GGUF variants expand local deployment options, while operational analyses from Armin Ronacher and Colin Percival examine the realities of agentic engineering and technical debt.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "arxiv:2612.32252",
+     "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+     "url": "https://arxiv.org/abs/2612.32252",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51080492",
+     "sourceIds": [
+      "hf-papers",
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean.",
+     "why": "Demonstrates the practical capability of Claude to help solve a major historical math problem using Lean.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "category": "research",
+     "score": 20.62
+    },
+    {
+     "id": "arxiv:2612.40074",
+     "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+     "url": "https://arxiv.org/abs/2612.40074",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait.",
+     "why": "Examines how hidden statistical traces in data carry semantic meaning about language model traits.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "research",
+     "score": 14.47
+    },
+    {
+     "id": "35cba165aeed50bd",
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights significant security and supply-chain vulnerabilities involving desktop AI applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T02:32:15.000Z",
+     "category": "news",
+     "score": 13.89
+    },
+    {
+     "id": "97a6de335c6064b0",
+     "title": "AI debt insurance cost surges to record level",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Signals growing enterprise and financial risk associated with mounting AI technical debt.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-27T19:28:49.000Z",
+     "category": "news",
+     "score": 12.51
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.41456",
+     "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+     "url": "https://arxiv.org/abs/2612.41456",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit.",
+     "why": "Unifies streaming spatial reasoning and geometry reconstruction in a single native MLLM architecture.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 12.3
+    },
+    {
+     "id": "arxiv:2612.34357",
+     "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+     "url": "https://arxiv.org/abs/2612.34357",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.",
+     "why": "Replaces implicit step decay with an explicit schedule to improve Muon momentum optimization.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "category": "research",
+     "score": 11.94
+    },
+    {
+     "id": "arxiv:2612.39241",
+     "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+     "url": "https://arxiv.org/abs/2612.39241",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls.",
+     "why": "Introduces data-temporal policies to steer LLM agents across complex multi-step tool calls.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "research",
+     "score": 10.88
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "f3cbf77cada1bcf1",
+     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · gguf · 5,149 likes · 19,971,665 downloads",
+     "why": "Provides a widely downloaded uncensored model variant for flexible local deployment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-04T06:23:33.000Z",
+     "category": "releases",
+     "score": 10.17
+    },
+    {
+     "id": "1ceec18528e49475",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 4,885 likes · 45,416,287 downloads",
+     "why": "Offers high-demand GGUF weights supporting efficient image-text-to-text workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-03T04:11:31.000Z",
+     "category": "releases",
+     "score": 8.63
+    },
+    {
+     "id": "4de6340f33d3a43b",
+     "title": "oy-ai/konyok",
+     "url": "https://github.com/oy-ai/konyok",
+     "sourceIds": [
+      "gh-trending-ml",
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: machine-learning",
+      "GitHub new repos: llm"
+     ],
+     "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests.",
+     "why": "Delivers a fast Rust-based local inference engine optimized for Apple silicon hardware.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-22T11:17:45.000Z",
+     "category": "releases",
+     "score": 8.19
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "e47576676425218a",
+     "title": "Endings and Beginnings",
+     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.",
+     "why": "Provides an end-of-year review analyzing the current state and future needs of agentic engineering.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-27T11:54:04.000Z",
+     "category": "blogs",
+     "score": 2.89,
+     "readMinutes": 2
+    },
+    {
+     "id": "57aa2403c8e75b79",
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.",
+     "why": "Explores how coding agents shift developer tolerance and perspectives on technical debt.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-27T10:05:56.000Z",
+     "category": "blogs",
+     "score": 2.79,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "df27a9b111bd5484",
+     "title": "METR at Anthropic: The Control Report",
+     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11.",
+     "why": "Details months of embedded evaluator oversight and control testing inside Anthropic systems.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-25T12:57:06.000Z",
+     "category": "blogs",
+     "score": 1.46,
+     "readMinutes": 61
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "arxiv:2612.32252",
+  "arxiv:2612.40074",
+  "35cba165aeed50bd",
+  "97a6de335c6064b0",
+  "arxiv:2612.41456",
+  "arxiv:2612.34357",
+  "arxiv:2612.39241",
+  "f3cbf77cada1bcf1",
+  "1ceec18528e49475",
+  "4de6340f33d3a43b",
+  "e47576676425218a",
+  "57aa2403c8e75b79",
+  "df27a9b111bd5484"
+ ],
+ "deepReadId": "df27a9b111bd5484",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
