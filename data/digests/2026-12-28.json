@@ -1,10 +1,10 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T04:45:36.630Z",
- "wordCount": 714,
+ "generatedAt": "2026-12-28T15:33:53.210Z",
+ "wordCount": 712,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments highlight major shifts across formal verification, model deployment, and AI infrastructure risk. First, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, featuring a massive library in Lean. Second, an Anthropic engineer confirmed placing a trojan in Claude Desktop, raising security concerns. Third, AI debt insurance costs surged to record levels, reflecting growing financial exposure. Additionally, new research introduces Angle-Scheduled Muon to improve optimization by replacing implicit step decay with an explicit schedule, while a native MLLM unifies streaming spatial reasoning and reconstruction to make video geometry explicit. Finally, practical releases like the Rust-based local inference engine oy-ai/konyok and new GGUF variants expand local deployment options, while operational analyses from Armin Ronacher and Colin Percival examine the realities of agentic engineering and technical debt.",
+  "text": "Today's key developments span formal mathematical verification, AI safety, hardware infrastructure, and optimization research. Notably, Levent Alpöge released a formal proof of the Riemann hypothesis developed with Claude, accompanied by a massive library of Lean. In safety and infrastructure, an Anthropic engineer confirmed placing a trojan in Claude Desktop, while METR completed an extensive control evaluation at Anthropic spanning multiple months. Additionally, NumericBridge emerged to address numerical discrepancies when moving large language models between GPU and NPU stacks at scale, and Angle-Scheduled Muon introduced an explicit schedule to replace implicit step decay by orthogonalizing momentum. These milestones highlight critical ongoing progress in verifiable reasoning, model security, infrastructure reliability, and training stability that directly impact researchers and infrastructure engineers.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,30 +29,30 @@
       "Hacker News"
      ],
      "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean.",
-     "why": "Demonstrates the practical capability of Claude to help solve a major historical math problem using Lean.",
+     "why": "This proof of the Riemann hypothesis using Claude and Lean provides a massive verified training dataset.",
      "whySource": "llm",
      "publishedAt": "2026-12-19T00:00:00.000Z",
      "category": "research",
-     "score": 20.62
+     "score": 20.64
     },
     {
-     "id": "arxiv:2612.40074",
-     "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-     "url": "https://arxiv.org/abs/2612.40074",
+     "id": "arxiv:2612.41456",
+     "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+     "url": "https://arxiv.org/abs/2612.41456",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.AI"
+      "arxiv-cs.CV"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.AI"
+      "arXiv cs.CV"
      ],
-     "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait.",
-     "why": "Examines how hidden statistical traces in data carry semantic meaning about language model traits.",
+     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit.",
+     "why": "Unifying streaming spatial reasoning and reconstruction enables explicit geometry understanding for video streams.",
      "whySource": "llm",
-     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
      "category": "research",
-     "score": 14.47
+     "score": 16.27
     },
     {
      "id": "35cba165aeed50bd",
@@ -68,31 +68,32 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Highlights significant security and supply-chain vulnerabilities involving desktop AI applications.",
+     "why": "This confirmation of a trojan in Claude Desktop highlights critical real-world software security risks for desktop AI.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T02:32:15.000Z",
      "category": "news",
-     "score": 13.89
+     "score": 14.94
     },
     {
-     "id": "97a6de335c6064b0",
-     "title": "AI debt insurance cost surges to record level",
-     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
+     "id": "arxiv:2612.41334",
+     "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+     "url": "https://arxiv.org/abs/2612.41334",
      "sourceIds": [
-      "hn-front",
-      "hn-top"
+      "hf-papers",
+      "arxiv-cs.AI",
+      "arxiv-cs.LG"
      ],
      "sourceNames": [
-      "HN front page",
-      "Hacker News"
+      "HF Daily Papers",
+      "arXiv cs.AI",
+      "arXiv cs.LG"
      ],
-     "summary": "",
-     "why": "Signals growing enterprise and financial risk associated with mounting AI technical debt.",
+     "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming.",
+     "why": "This tool helps engineers diagnose and fix numerical discrepancies when moving models between GPU and NPU stacks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-27T19:28:49.000Z",
-     "category": "news",
-     "score": 12.51
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 13.74
     }
    ]
   },
@@ -101,23 +102,23 @@
    "title": "Research",
    "entries": [
     {
-     "id": "arxiv:2612.41456",
-     "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-     "url": "https://arxiv.org/abs/2612.41456",
+     "id": "arxiv:2612.40074",
+     "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+     "url": "https://arxiv.org/abs/2612.40074",
      "sourceIds": [
       "hf-papers",
-      "arxiv-cs.CV"
+      "arxiv-cs.AI"
      ],
      "sourceNames": [
       "HF Daily Papers",
-      "arXiv cs.CV"
+      "arXiv cs.AI"
      ],
-     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit.",
-     "why": "Unifies streaming spatial reasoning and geometry reconstruction in a single native MLLM architecture.",
+     "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait.",
+     "why": "Understanding how models leave hidden traces of traits helps researchers decode internal semantic representations.",
      "whySource": "llm",
-     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
      "category": "research",
-     "score": 12.3
+     "score": 13.25
     },
     {
      "id": "arxiv:2612.34357",
@@ -130,28 +131,30 @@
       "HF Daily Papers"
      ],
      "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape.",
-     "why": "Replaces implicit step decay with an explicit schedule to improve Muon momentum optimization.",
+     "why": "Angle-Scheduled Muon provides an explicit schedule to replace implicit step decay by orthogonalizing momentum.",
      "whySource": "llm",
      "publishedAt": "2026-12-21T00:00:00.000Z",
      "category": "research",
-     "score": 11.94
+     "score": 11.6
     },
     {
-     "id": "arxiv:2612.39241",
-     "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-     "url": "https://arxiv.org/abs/2612.39241",
+     "id": "arxiv:2612.40707",
+     "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+     "url": "https://arxiv.org/abs/2612.40707",
      "sourceIds": [
-      "hf-papers"
+      "hf-papers",
+      "arxiv-cs.CL"
      ],
      "sourceNames": [
-      "HF Daily Papers"
+      "HF Daily Papers",
+      "arXiv cs.CL"
      ],
-     "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls.",
-     "why": "Introduces data-temporal policies to steer LLM agents across complex multi-step tool calls.",
+     "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand.",
+     "why": "BenchSage automates the creation of executable agent benchmarks from plain-language requests to reduce manual overhead.",
      "whySource": "llm",
-     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
      "category": "research",
-     "score": 10.88
+     "score": 11.51
     }
    ]
   },
@@ -170,11 +173,28 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · gguf · 5,149 likes · 19,971,665 downloads",
-     "why": "Provides a widely downloaded uncensored model variant for flexible local deployment.",
+     "why": "This uncensored GGUF release provides an image-text-to-text model option for local deployment workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-04T06:23:33.000Z",
      "category": "releases",
-     "score": 10.17
+     "score": 9.42
+    },
+    {
+     "id": "09fca61342bb1057",
+     "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · gguf · 1,279 likes · 4,997,045 downloads",
+     "why": "This trending uncensored GGUF model offers image-text-to-text capabilities for community developers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-18T22:33:28.000Z",
+     "category": "releases",
+     "score": 9.16
     },
     {
      "id": "1ceec18528e49475",
@@ -187,30 +207,11 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · 4,885 likes · 45,416,287 downloads",
-     "why": "Offers high-demand GGUF weights supporting efficient image-text-to-text workflows.",
+     "why": "This popular GGUF model release offers high download volumes for local image-text-to-text use cases.",
      "whySource": "llm",
      "publishedAt": "2026-12-03T04:11:31.000Z",
      "category": "releases",
-     "score": 8.63
-    },
-    {
-     "id": "4de6340f33d3a43b",
-     "title": "oy-ai/konyok",
-     "url": "https://github.com/oy-ai/konyok",
-     "sourceIds": [
-      "gh-trending-ml",
-      "gh-trending-llm"
-     ],
-     "sourceNames": [
-      "GitHub new repos: machine-learning",
-      "GitHub new repos: llm"
-     ],
-     "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests.",
-     "why": "Delivers a fast Rust-based local inference engine optimized for Apple silicon hardware.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-22T11:17:45.000Z",
-     "category": "releases",
-     "score": 8.19
+     "score": 8.17
     }
    ]
   },
@@ -224,40 +225,40 @@
    "title": "Analysis worth reading",
    "entries": [
     {
-     "id": "e47576676425218a",
-     "title": "Endings and Beginnings",
-     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "id": "60a6b5d2a2d1a114",
+     "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+     "url": "https://latent.space/p/ai-media-2026/",
      "sourceIds": [
-      "simonw"
+      "latentspace"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Latent Space"
      ],
-     "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.",
-     "why": "Provides an end-of-year review analyzing the current state and future needs of agentic engineering.",
+     "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+     "why": "This analysis tracks the rise of viral AI songs, microdramas, and real-time interactive world generation.",
      "whySource": "llm",
-     "publishedAt": "2026-12-27T11:54:04.000Z",
+     "publishedAt": "2026-12-28T15:00:00.000Z",
      "category": "blogs",
-     "score": 2.89,
-     "readMinutes": 2
+     "score": 4.95,
+     "readMinutes": 11
     },
     {
-     "id": "57aa2403c8e75b79",
-     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "id": "b4b1fbe27c3dc09a",
+     "title": "Claude Opus 5.6 Is Capable But Troubled",
+     "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
      "sourceIds": [
-      "simonw"
+      "zvi"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Don't Worry About the Vase"
      ],
-     "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.",
-     "why": "Explores how coding agents shift developer tolerance and perspectives on technical debt.",
+     "summary": "I am a fan of both Opus 5.6 and Astra 6.3.",
+     "why": "This practitioner review discusses the capabilities and reliability challenges of Claude Opus 5.6.",
      "whySource": "llm",
-     "publishedAt": "2026-12-27T10:05:56.000Z",
+     "publishedAt": "2026-12-28T12:49:35.000Z",
      "category": "blogs",
-     "score": 2.79,
-     "readMinutes": 1
+     "score": 4.74,
+     "readMinutes": 50
     }
    ]
   },
@@ -276,11 +277,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11.",
-     "why": "Details months of embedded evaluator oversight and control testing inside Anthropic systems.",
+     "why": "This control report details findings from METR embedding evaluators inside Anthropic for over two months.",
      "whySource": "llm",
      "publishedAt": "2026-12-25T12:57:06.000Z",
      "category": "blogs",
-     "score": 1.46,
+     "score": 1.19,
      "readMinutes": 61
     }
    ]
@@ -288,17 +289,17 @@
  ],
  "itemIds": [
   "arxiv:2612.32252",
-  "arxiv:2612.40074",
-  "35cba165aeed50bd",
-  "97a6de335c6064b0",
   "arxiv:2612.41456",
+  "35cba165aeed50bd",
+  "arxiv:2612.41334",
+  "arxiv:2612.40074",
   "arxiv:2612.34357",
-  "arxiv:2612.39241",
+  "arxiv:2612.40707",
   "f3cbf77cada1bcf1",
+  "09fca61342bb1057",
   "1ceec18528e49475",
-  "4de6340f33d3a43b",
-  "e47576676425218a",
-  "57aa2403c8e75b79",
+  "60a6b5d2a2d1a114",
+  "b4b1fbe27c3dc09a",
   "df27a9b111bd5484"
  ],
  "deepReadId": "df27a9b111bd5484",
