@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T01:29:22.236Z",
+ "wordCount": 524,
+ "readingMinutes": 3,
+ "overview": {
+  "text": "Today's developments center around major industry discussions and technical releases impacting AI research and deployment. First, discussions highlight community concerns regarding Anthropic and account bans alongside evaluations by METR embedded at Anthropic. Second, new research addresses critical multimodal and 3D generation challenges, introducing HOI-World for joint video and 4D geometry generation, UniLatent for scalable latent alignment across heterogeneous image and video VAEs, and approaches for CAD agents handling thin-walled parts. Finally, open-source releases such as graphify and anthropics-skills provide new tools for developers building AI agents and workflows. These updates collectively offer crucial insights into current industry governance, safety evaluations, and cutting-edge generative architectures for researchers and founders alike.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "cd9c7ff0f350464f",
+     "title": "Anthropic is stealing researchers' work and banning their accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights growing community friction regarding account management and researcher policies at major AI labs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T12:36:17.000Z",
+     "category": "news",
+     "score": 14.8
+    },
+    {
+     "id": "931d6efb6b79b3f4",
+     "title": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Raises critical security and verification questions regarding model execution integrity on local client devices.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T20:36:56.000Z",
+     "category": "news",
+     "score": 14.2
+    },
+    {
+     "id": "c19d15a226293268",
+     "title": "Fraude – Anthropic Wall of Shame",
+     "url": "https://edison-land.github.io/fraude/?lang=en",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Reflects ongoing public scrutiny and ethical debates surrounding corporate practices in the AI industry.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T20:39:57.000Z",
+     "category": "news",
+     "score": 13.17
+    },
+    {
+     "id": "b7d6340070ba9924",
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Provides rare engineering culture insights from leading high-performance AI development teams.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T19:51:59.000Z",
+     "category": "news",
+     "score": 13.14
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.40471",
+     "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+     "url": "https://arxiv.org/abs/2612.40471",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone.",
+     "why": "Overcomes severe occlusion and sparse data challenges in forecasting complex 4D hand-object interactions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 10.48
+    },
+    {
+     "id": "arxiv:2612.40750",
+     "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+     "url": "https://arxiv.org/abs/2612.40750",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos.",
+     "why": "Unlocks cross-tokenizer compatibility by aligning latent spaces across heterogeneous image and video VAEs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 10.48
+    },
+    {
+     "id": "arxiv:2612.40423",
+     "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+     "url": "https://arxiv.org/abs/2612.40423",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing.",
+     "why": "Improves CAD coding agents by addressing fine-grained junction and feature accuracy on thin-walled parts.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "category": "research",
+     "score": 10.48
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "cca88c815fa2c7a6",
+     "title": "hawerjamon/graphify",
+     "url": "https://github.com/hawerjamon/graphify",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "What is graphify? · Python",
+     "why": "Offers a new Python utility repository for graph-based data handling and LLM workflows.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-26T20:20:47.000Z",
+     "category": "releases",
+     "score": 7.86
+    },
+    {
+     "id": "178c6a4809d3aa84",
+     "title": "binkljinokef/anthropics-skills",
+     "url": "https://github.com/binkljinokef/anthropics-skills",
+     "sourceIds": [
+      "gh-trending-agents",
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents",
+      "GitHub new repos: llm"
+     ],
+     "summary": "What are Agent Skills? · Python",
+     "why": "Introduces new open-source patterns and tools for structuring modular agent skills in Python.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-26T20:20:26.000Z",
+     "category": "releases",
+     "score": 7.85
+    },
+    {
+     "id": "6756405e9fbdc5c7",
+     "title": "joranemla/system-prompts-ai-tools",
+     "url": "https://github.com/joranemla/system-prompts-ai-tools",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "What is this archive? · Python",
+     "why": "Provides an archive of system prompts used across various AI tools for comparative analysis.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-26T20:20:05.000Z",
+     "category": "releases",
+     "score": 7.85
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": []
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "bcb07c8138fff013",
+     "title": "METR at Anthropic: The Misalignment Report",
+     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+     "why": "Offers empirical insights from METR evaluators embedded directly inside an enterprise AI lab.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-26T17:48:47.000Z",
+     "category": "blogs",
+     "score": 1.71,
+     "readMinutes": 59
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "cd9c7ff0f350464f",
+  "931d6efb6b79b3f4",
+  "c19d15a226293268",
+  "b7d6340070ba9924",
+  "arxiv:2612.40471",
+  "arxiv:2612.40750",
+  "arxiv:2612.40423",
+  "cca88c815fa2c7a6",
+  "178c6a4809d3aa84",
+  "6756405e9fbdc5c7",
+  "bcb07c8138fff013"
+ ],
+ "deepReadId": "bcb07c8138fff013",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
