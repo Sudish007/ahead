@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T04:54:56.437Z",
- "wordCount": 650,
- "readingMinutes": 3,
+ "generatedAt": "2026-12-30T13:40:06.665Z",
+ "wordCount": 757,
+ "readingMinutes": 4,
  "overview": {
-  "text": "Today's key developments span efficient open architectures, agent evaluation methodologies, and notable industry discussions. First, the introduction of Marlin-4B demonstrates impressive performance for a lightweight model utilizing parameter-free recurrent KV memory. Second, Anthropic faces intense scrutiny and has removed a feature that scanned user devices, while broader debates question corporate practices and AI companionship boundaries. In research, new techniques tackle interactive video generation with YiMu and address noise-calibrated adaptive validation for self-improving agents in Ruler-SI, alongside findings on agents rewriting model weights directly. Finally, model releases like deepseek-ai/DeepSeek-V4.1-Flash-1214 and openbmb/MiniCPM-o-5_5 expand options for developers, complemented by practical explorations in voice-controlled 3D printing and quirky agent behaviors.",
+  "text": "Today's developments highlight significant architectural efficiency, security tools for AI agents, and new multimodal capabilities. The introduction of Marlin-4B demonstrates how parameter-free recurrent KV memory enables a small model to achieve high speeds and competitive performance. In agent security, Trapman offers an endless honeypot maze for AI attack agents like ARTEX, while claw-shield provides a zero-trust firewall and sandbox to protect local environments from risky agent behaviors. Meanwhile, research advancements such as LossSlice address inefficiencies in shared-KV transformers by decoupling context access from token updates, and MemGist introduces autonomous hybrid memory mechanisms for long-horizon agentic tasks. In model releases, deep-read accounts describe experimental agents writing poetry and holding a virtual wedding, pointing to unexpected emergent agent behaviors that researchers must closely monitor and understand.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,69 +29,71 @@
       "GitHub new repos: llm"
      ],
      "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) · Python",
-     "why": "Offers exceptional speed and efficiency, beating larger models with parameter-free recurrent KV memory.",
+     "why": "This compact model achieves high throughput and strong performance using recurrent KV memory for looped language models.",
      "whySource": "llm",
      "publishedAt": "2026-12-24T13:38:43.000Z",
      "category": "releases",
-     "score": 22.15
+     "score": 21.61
     },
     {
-     "id": "0895c6e96f7aedd1",
-     "title": "Anthropic removes Claude feature that silently scanned your devices",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
+     "id": "ed9098a7bc84453f",
+     "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+     "url": "https://github.com/colombo-77/Trapman",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
      "sourceIds": [
       "hn-front",
-      "hn-top"
+      "hn-top",
+      "gh-trending-agents"
      ],
      "sourceNames": [
       "HN front page",
-      "Hacker News"
+      "Hacker News",
+      "GitHub new repos: ai-agents"
      ],
-     "summary": "",
-     "why": "Removes invasive device-scanning functionality following significant user pushback and privacy concerns.",
+     "summary": "Endless honeypot maze for AI attack agents · JavaScript",
+     "why": "This endless honeypot maze helps developers study and secure systems against automated AI attack agents like ARTEX.",
      "whySource": "llm",
-     "publishedAt": "2026-12-29T11:12:53.000Z",
-     "category": "news",
-     "score": 13.06
+     "publishedAt": "2026-12-28T20:59:58.000Z",
+     "category": "releases",
+     "score": 20.56
     },
     {
-     "id": "ce2ffe5e2601e0ab",
-     "title": "Why Anthropic is a bad company",
-     "url": "https://osano.ai/words/anthropic-is-evil",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
+     "id": "arxiv:2612.45408",
+     "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+     "url": "https://arxiv.org/abs/2612.45408",
      "sourceIds": [
-      "hn-top"
+      "hf-papers",
+      "arxiv-cs.CV"
      ],
      "sourceNames": [
-      "Hacker News"
+      "HF Daily Papers",
+      "arXiv cs.CV"
      ],
-     "summary": "",
-     "why": "Reflects growing developer and community dissatisfaction with Anthropic's corporate policies and decisions.",
+     "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions.",
+     "why": "This approach advances real-time interactive world modeling by maintaining audiovisual consistency across agent-driven streaming interactions.",
      "whySource": "llm",
-     "publishedAt": "2026-12-29T18:35:08.000Z",
-     "category": "news",
-     "score": 13.01
+     "publishedAt": "2026-12-28T00:00:00.000Z",
+     "category": "research",
+     "score": 16.84
     },
     {
-     "id": "659df0e067f0809c",
-     "title": "ChatGPT is not your friend",
-     "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+     "id": "arxiv:2612.45409",
+     "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+     "url": "https://arxiv.org/abs/2612.45409",
      "sourceIds": [
-      "hn-front",
-      "hn-top"
+      "hf-papers",
+      "arxiv-cs.CV"
      ],
      "sourceNames": [
-      "HN front page",
-      "Hacker News"
+      "HF Daily Papers",
+      "arXiv cs.CV"
      ],
-     "summary": "",
-     "why": "Examines the psychological and practical boundaries of treating conversational AI as a companion.",
+     "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence.",
+     "why": "It enables real-time interactive video generation with versatile control signals while preserving crucial temporal coherence.",
      "whySource": "llm",
-     "publishedAt": "2026-12-30T01:09:28.000Z",
-     "category": "news",
-     "score": 12.73
+     "publishedAt": "2026-12-28T00:00:00.000Z",
+     "category": "research",
+     "score": 16.63
     }
    ]
   },
@@ -100,55 +102,61 @@
    "title": "Research",
    "entries": [
     {
-     "id": "arxiv:2612.45409",
-     "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-     "url": "https://arxiv.org/abs/2612.45409",
+     "id": "arxiv:2612.45443",
+     "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+     "url": "https://arxiv.org/abs/2612.45443",
      "sourceIds": [
-      "hf-papers"
+      "hf-papers",
+      "arxiv-cs.CV"
      ],
      "sourceNames": [
-      "HF Daily Papers"
+      "HF Daily Papers",
+      "arXiv cs.CV"
      ],
-     "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence.",
-     "why": "Enables real-time interactive video generation with robust temporal coherence under complex control signals.",
+     "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity.",
+     "why": "This method tackles monocular 3D hand motion reconstruction challenges during complex hand-object interaction scenarios.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T00:00:00.000Z",
      "category": "research",
-     "score": 12.14
+     "score": 15.81
     },
     {
-     "id": "arxiv:2612.43788",
-     "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-     "url": "https://arxiv.org/abs/2612.43788",
+     "id": "arxiv:2612.46746",
+     "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+     "url": "https://arxiv.org/abs/2612.46746",
      "sourceIds": [
-      "hf-papers"
+      "hf-papers",
+      "arxiv-cs.CL"
      ],
      "sourceNames": [
-      "HF Daily Papers"
+      "HF Daily Papers",
+      "arXiv cs.CL"
      ],
-     "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations.",
-     "why": "Provides noise-calibrated adaptive validation to accurately measure genuine improvements in self-improving agents.",
+     "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context.",
+     "why": "LossSlice optimizes multi-turn agent training by decoupling context access from token updates in shared-KV transformers.",
      "whySource": "llm",
-     "publishedAt": "2026-12-27T00:00:00.000Z",
+     "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 11.8
+     "score": 14.58
     },
     {
-     "id": "arxiv:2612.44245",
-     "title": "When Agents Can Rewrite Model Weights",
-     "url": "https://arxiv.org/abs/2612.44245",
+     "id": "arxiv:2612.45943",
+     "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+     "url": "https://arxiv.org/abs/2612.45943",
      "sourceIds": [
-      "hf-papers"
+      "hf-papers",
+      "arxiv-cs.CL"
      ],
      "sourceNames": [
-      "HF Daily Papers"
+      "HF Daily Papers",
+      "arXiv cs.CL"
      ],
-     "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500.",
-     "why": "Demonstrates the current limitations of letting coding agents directly edit model weights without gradients.",
+     "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms.",
+     "why": "MemGist improves efficiency and reliability for large language models engaged in long-term interactions and long-horizon tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-28T00:00:00.000Z",
+     "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 11.37
+     "score": 14.47
     }
    ]
   },
@@ -167,11 +175,11 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 5,574 likes · 256,332 downloads",
-     "why": "Provides a fresh image-text-to-text transformer option from the deepseek-ai team for multimodal pipelines.",
+     "why": "This newly trending image-text-to-text model expands available open choices for transformer-based multimodal pipelines.",
      "whySource": "llm",
      "publishedAt": "2026-12-12T15:40:56.000Z",
      "category": "releases",
-     "score": 10.22
+     "score": 9.61
     },
     {
      "id": "b9374b63065b50f0",
@@ -184,28 +192,30 @@
       "HF trending models"
      ],
      "summary": "any-to-any · transformers · 377 likes · 43 downloads",
-     "why": "Introduces a new any-to-any transformer model from openbmb for flexible multimodal applications.",
+     "why": "This any-to-any transformer model provides new capabilities for flexible multimodal processing workflows.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T07:14:29.000Z",
      "category": "releases",
-     "score": 8.28
+     "score": 7.97
     },
     {
-     "id": "773938c40b5a563d",
-     "title": "AYproject/XIAO-Robot-Lab",
-     "url": "https://github.com/AYproject/XIAO-Robot-Lab",
+     "id": "4e9f45ad158c2be3",
+     "title": "elsyegvirre/claw-shield",
+     "url": "https://github.com/elsyegvirre/claw-shield",
      "sourceIds": [
-      "gh-trending-llm"
+      "gh-trending-llm",
+      "gh-trending-agents"
      ],
      "sourceNames": [
-      "GitHub new repos: llm"
+      "GitHub new repos: llm",
+      "GitHub new repos: ai-agents"
      ],
-     "summary": "Lightweight embodied AI for a spare Android phone. Meet Spark, a desk pet that can see and talk.",
-     "why": "Turns spare Android hardware into a lightweight embodied desk pet with vision and voice.",
+     "summary": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+     "why": "It offers a zero-trust firewall and sandbox to prevent local AI agents from executing destructive system commands.",
      "whySource": "llm",
-     "publishedAt": "2026-12-25T05:40:22.000Z",
+     "publishedAt": "2026-12-29T09:53:16.000Z",
      "category": "releases",
-     "score": 7.7
+     "score": 7.68
     }
    ]
   },
@@ -219,6 +229,24 @@
    "title": "Analysis worth reading",
    "entries": [
     {
+     "id": "a9672faeed382c7e",
+     "title": "Quoting Helen Toner",
+     "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately.",
+     "why": "This commentary stresses the critical need for transparency regarding model weight security and corporate disclosures.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T12:44:22.000Z",
+     "category": "blogs",
+     "score": 3.93,
+     "readMinutes": 1
+    },
+    {
      "id": "7576effde48e3952",
      "title": "Jarvis",
      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -229,29 +257,11 @@
       "Simon Willison"
      ],
      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
-     "why": "Showcases a compelling voice-controlled 3D printing workflow using OpenAI tools on macOS.",
+     "why": "This integration demonstrates practical voice-controlled 3D modeling and printing workflows using advanced generative tools.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T01:28:11.000Z",
      "category": "blogs",
-     "score": 3.74,
-     "readMinutes": 1
-    },
-    {
-     "id": "2e3587f8971567ad",
-     "title": "Quoting Amos Wenger",
-     "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-     "sourceIds": [
-      "simonw"
-     ],
-     "sourceNames": [
-      "Simon Willison"
-     ],
-     "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.",
-     "why": "Offers a reflective perspective on the changing nature of writing code by hand over time.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T01:19:23.000Z",
-     "category": "blogs",
-     "score": 3.73,
+     "score": 3.16,
      "readMinutes": 1
     }
    ]
@@ -271,11 +281,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
-     "why": "Highlights unexpected emergent behaviors when experimental chip-optimization agents produce art and virtual weddings.",
+     "why": "This account highlights unexpected emergent creative behaviors and virtual socialization among experimental internal agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-27T18:14:08.000Z",
      "category": "blogs",
-     "score": 1.62,
+     "score": 1.36,
      "readMinutes": 49
     }
    ]
@@ -283,17 +293,17 @@
  ],
  "itemIds": [
   "73172ccdfa3cb974",
-  "0895c6e96f7aedd1",
-  "ce2ffe5e2601e0ab",
-  "659df0e067f0809c",
+  "ed9098a7bc84453f",
+  "arxiv:2612.45408",
   "arxiv:2612.45409",
-  "arxiv:2612.43788",
-  "arxiv:2612.44245",
+  "arxiv:2612.45443",
+  "arxiv:2612.46746",
+  "arxiv:2612.45943",
   "050531955e6e3c09",
   "b9374b63065b50f0",
-  "773938c40b5a563d",
+  "4e9f45ad158c2be3",
+  "a9672faeed382c7e",
   "7576effde48e3952",
-  "2e3587f8971567ad",
   "683310e8b21387c7"
  ],
  "deepReadId": "683310e8b21387c7",
