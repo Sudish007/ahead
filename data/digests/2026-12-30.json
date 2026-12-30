@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T04:54:56.437Z",
+ "wordCount": 650,
+ "readingMinutes": 3,
+ "overview": {
+  "text": "Today's key developments span efficient open architectures, agent evaluation methodologies, and notable industry discussions. First, the introduction of Marlin-4B demonstrates impressive performance for a lightweight model utilizing parameter-free recurrent KV memory. Second, Anthropic faces intense scrutiny and has removed a feature that scanned user devices, while broader debates question corporate practices and AI companionship boundaries. In research, new techniques tackle interactive video generation with YiMu and address noise-calibrated adaptive validation for self-improving agents in Ruler-SI, alongside findings on agents rewriting model weights directly. Finally, model releases like deepseek-ai/DeepSeek-V4.1-Flash-1214 and openbmb/MiniCPM-o-5_5 expand options for developers, complemented by practical explorations in voice-controlled 3D printing and quirky agent behaviors.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "73172ccdfa3cb974",
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
+     "sourceIds": [
+      "hn-front",
+      "hn-top",
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News",
+      "GitHub new repos: llm"
+     ],
+     "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) · Python",
+     "why": "Offers exceptional speed and efficiency, beating larger models with parameter-free recurrent KV memory.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-24T13:38:43.000Z",
+     "category": "releases",
+     "score": 22.15
+    },
+    {
+     "id": "0895c6e96f7aedd1",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Removes invasive device-scanning functionality following significant user pushback and privacy concerns.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-29T11:12:53.000Z",
+     "category": "news",
+     "score": 13.06
+    },
+    {
+     "id": "ce2ffe5e2601e0ab",
+     "title": "Why Anthropic is a bad company",
+     "url": "https://osano.ai/words/anthropic-is-evil",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
+     "sourceIds": [
+      "hn-top"
+     ],
+     "sourceNames": [
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Reflects growing developer and community dissatisfaction with Anthropic's corporate policies and decisions.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-29T18:35:08.000Z",
+     "category": "news",
+     "score": 13.01
+    },
+    {
+     "id": "659df0e067f0809c",
+     "title": "ChatGPT is not your friend",
+     "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Examines the psychological and practical boundaries of treating conversational AI as a companion.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T01:09:28.000Z",
+     "category": "news",
+     "score": 12.73
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.45409",
+     "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+     "url": "https://arxiv.org/abs/2612.45409",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence.",
+     "why": "Enables real-time interactive video generation with robust temporal coherence under complex control signals.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T00:00:00.000Z",
+     "category": "research",
+     "score": 12.14
+    },
+    {
+     "id": "arxiv:2612.43788",
+     "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+     "url": "https://arxiv.org/abs/2612.43788",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations.",
+     "why": "Provides noise-calibrated adaptive validation to accurately measure genuine improvements in self-improving agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-27T00:00:00.000Z",
+     "category": "research",
+     "score": 11.8
+    },
+    {
+     "id": "arxiv:2612.44245",
+     "title": "When Agents Can Rewrite Model Weights",
+     "url": "https://arxiv.org/abs/2612.44245",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500.",
+     "why": "Demonstrates the current limitations of letting coding agents directly edit model weights without gradients.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T00:00:00.000Z",
+     "category": "research",
+     "score": 11.37
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "050531955e6e3c09",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 5,574 likes · 256,332 downloads",
+     "why": "Provides a fresh image-text-to-text transformer option from the deepseek-ai team for multimodal pipelines.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-12T15:40:56.000Z",
+     "category": "releases",
+     "score": 10.22
+    },
+    {
+     "id": "b9374b63065b50f0",
+     "title": "openbmb/MiniCPM-o-5_5",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "any-to-any · transformers · 377 likes · 43 downloads",
+     "why": "Introduces a new any-to-any transformer model from openbmb for flexible multimodal applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-28T07:14:29.000Z",
+     "category": "releases",
+     "score": 8.28
+    },
+    {
+     "id": "773938c40b5a563d",
+     "title": "AYproject/XIAO-Robot-Lab",
+     "url": "https://github.com/AYproject/XIAO-Robot-Lab",
+     "sourceIds": [
+      "gh-trending-llm"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm"
+     ],
+     "summary": "Lightweight embodied AI for a spare Android phone. Meet Spark, a desk pet that can see and talk.",
+     "why": "Turns spare Android hardware into a lightweight embodied desk pet with vision and voice.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-25T05:40:22.000Z",
+     "category": "releases",
+     "score": 7.7
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "7576effde48e3952",
+     "title": "Jarvis",
+     "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
+     "why": "Showcases a compelling voice-controlled 3D printing workflow using OpenAI tools on macOS.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T01:28:11.000Z",
+     "category": "blogs",
+     "score": 3.74,
+     "readMinutes": 1
+    },
+    {
+     "id": "2e3587f8971567ad",
+     "title": "Quoting Amos Wenger",
+     "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.",
+     "why": "Offers a reflective perspective on the changing nature of writing code by hand over time.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T01:19:23.000Z",
+     "category": "blogs",
+     "score": 3.73,
+     "readMinutes": 1
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "683310e8b21387c7",
+     "title": "Ode to a Wedding",
+     "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+     "why": "Highlights unexpected emergent behaviors when experimental chip-optimization agents produce art and virtual weddings.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-27T18:14:08.000Z",
+     "category": "blogs",
+     "score": 1.62,
+     "readMinutes": 49
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "73172ccdfa3cb974",
+  "0895c6e96f7aedd1",
+  "ce2ffe5e2601e0ab",
+  "659df0e067f0809c",
+  "arxiv:2612.45409",
+  "arxiv:2612.43788",
+  "arxiv:2612.44245",
+  "050531955e6e3c09",
+  "b9374b63065b50f0",
+  "773938c40b5a563d",
+  "7576effde48e3952",
+  "2e3587f8971567ad",
+  "683310e8b21387c7"
+ ],
+ "deepReadId": "683310e8b21387c7",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
