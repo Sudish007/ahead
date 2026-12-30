@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T13:40:06.665Z",
- "wordCount": 757,
+ "generatedAt": "2026-12-30T23:16:32.826Z",
+ "wordCount": 694,
  "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments highlight significant architectural efficiency, security tools for AI agents, and new multimodal capabilities. The introduction of Marlin-4B demonstrates how parameter-free recurrent KV memory enables a small model to achieve high speeds and competitive performance. In agent security, Trapman offers an endless honeypot maze for AI attack agents like ARTEX, while claw-shield provides a zero-trust firewall and sandbox to protect local environments from risky agent behaviors. Meanwhile, research advancements such as LossSlice address inefficiencies in shared-KV transformers by decoupling context access from token updates, and MemGist introduces autonomous hybrid memory mechanisms for long-horizon agentic tasks. In model releases, deep-read accounts describe experimental agents writing poetry and holding a virtual wedding, pointing to unexpected emergent agent behaviors that researchers must closely monitor and understand.",
+  "text": "Today's AI developments highlight major efficiency, agent architecture, and interaction advances. The compact Marlin-4B model introduces parameter-free recurrent KV memory, beating larger models at high speeds. For security, Trapman offers an endless honeypot maze specifically designed to trap AI attack agents like ARTEX. In multimodal and interactive systems, GWM-Elysium-v1 advances agent-driven world models for real-time omni streaming interaction, while YiMu enables direct avatar control in real time with versatile inputs. Additionally, new architectural techniques like LossSlice decouple context access from token updates in shared-KV transformers to optimize multi-turn agent training. Open source releases also feature DeepSeek-V4.1-Flash-1214 and ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF, expanding available models. Finally, fresh analysis covers Anthropic's alignment technical reports and recent security discourse.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -29,11 +29,11 @@
       "GitHub new repos: llm"
      ],
      "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) · Python",
-     "why": "This compact model achieves high throughput and strong performance using recurrent KV memory for looped language models.",
+     "why": "This compact model achieves high speeds and outperforms larger systems using parameter-free recurrent KV memory.",
      "whySource": "llm",
      "publishedAt": "2026-12-24T13:38:43.000Z",
      "category": "releases",
-     "score": 21.61
+     "score": 20.88
     },
     {
      "id": "ed9098a7bc84453f",
@@ -51,11 +51,11 @@
       "GitHub new repos: ai-agents"
      ],
      "summary": "Endless honeypot maze for AI attack agents · JavaScript",
-     "why": "This endless honeypot maze helps developers study and secure systems against automated AI attack agents like ARTEX.",
+     "why": "This endless honeypot maze provides a novel security defense mechanism against autonomous AI attack agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T20:59:58.000Z",
      "category": "releases",
-     "score": 20.56
+     "score": 20.17
     },
     {
      "id": "arxiv:2612.45408",
@@ -70,11 +70,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions.",
-     "why": "This approach advances real-time interactive world modeling by maintaining audiovisual consistency across agent-driven streaming interactions.",
+     "why": "This work advances real-time interactive world modeling for consistent audiovisual streaming interaction.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T00:00:00.000Z",
      "category": "research",
-     "score": 16.84
+     "score": 16.87
     },
     {
      "id": "arxiv:2612.45409",
@@ -89,11 +89,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence.",
-     "why": "It enables real-time interactive video generation with versatile control signals while preserving crucial temporal coherence.",
+     "why": "This approach enables versatile real-time avatar control while maintaining strong temporal coherence.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T00:00:00.000Z",
      "category": "research",
-     "score": 16.63
+     "score": 16.1
     }
    ]
   },
@@ -114,11 +114,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity.",
-     "why": "This method tackles monocular 3D hand motion reconstruction challenges during complex hand-object interaction scenarios.",
+     "why": "This method addresses persistent occlusions in monocular 3D hand motion reconstruction during hand-object interactions.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T00:00:00.000Z",
      "category": "research",
-     "score": 15.81
+     "score": 14.76
     },
     {
      "id": "arxiv:2612.46746",
@@ -133,11 +133,11 @@
       "arXiv cs.CL"
      ],
      "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context.",
-     "why": "LossSlice optimizes multi-turn agent training by decoupling context access from token updates in shared-KV transformers.",
+     "why": "This technique optimizes multi-turn agent training by decoupling context access from token updates.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 14.58
+     "score": 13.71
     },
     {
      "id": "arxiv:2612.45943",
@@ -152,11 +152,11 @@
       "arXiv cs.CL"
      ],
      "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms.",
-     "why": "MemGist improves efficiency and reliability for large language models engaged in long-term interactions and long-horizon tasks.",
+     "why": "This mechanism addresses the growing need for efficient autonomous hybrid memory in long-horizon agentic tasks.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 14.47
+     "score": 13.53
     }
    ]
   },
@@ -164,6 +164,23 @@
    "key": "releases",
    "title": "Releases & tools",
    "entries": [
+    {
+     "id": "6fa62ca5dfe5c841",
+     "title": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Pixel art, solved. With dynamic lighting.",
+     "why": "This repository provides solved pixel art generation capabilities featuring dynamic lighting.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T17:21:59.000Z",
+     "category": "releases",
+     "score": 9.38
+    },
     {
      "id": "050531955e6e3c09",
      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -175,47 +192,28 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · transformers · 5,574 likes · 256,332 downloads",
-     "why": "This newly trending image-text-to-text model expands available open choices for transformer-based multimodal pipelines.",
+     "why": "This newly trending image-text-to-text model offers high download volume and community engagement on Hugging Face.",
      "whySource": "llm",
      "publishedAt": "2026-12-12T15:40:56.000Z",
      "category": "releases",
-     "score": 9.61
+     "score": 9.04
     },
     {
-     "id": "b9374b63065b50f0",
-     "title": "openbmb/MiniCPM-o-5_5",
-     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "id": "3eee294636340dc8",
+     "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "any-to-any · transformers · 377 likes · 43 downloads",
-     "why": "This any-to-any transformer model provides new capabilities for flexible multimodal processing workflows.",
+     "summary": "image-text-to-text · gguf · 744 likes · 1,775,737 downloads",
+     "why": "This quantized GGUF model release provides practical utility for resource-constrained inference setups.",
      "whySource": "llm",
-     "publishedAt": "2026-12-28T07:14:29.000Z",
+     "publishedAt": "2026-12-21T21:54:26.000Z",
      "category": "releases",
-     "score": 7.97
-    },
-    {
-     "id": "4e9f45ad158c2be3",
-     "title": "elsyegvirre/claw-shield",
-     "url": "https://github.com/elsyegvirre/claw-shield",
-     "sourceIds": [
-      "gh-trending-llm",
-      "gh-trending-agents"
-     ],
-     "sourceNames": [
-      "GitHub new repos: llm",
-      "GitHub new repos: ai-agents"
-     ],
-     "summary": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
-     "why": "It offers a zero-trust firewall and sandbox to prevent local AI agents from executing destructive system commands.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-29T09:53:16.000Z",
-     "category": "releases",
-     "score": 7.68
+     "score": 8.77
     }
    ]
   },
@@ -229,6 +227,24 @@
    "title": "Analysis worth reading",
    "entries": [
     {
+     "id": "b4a96bbac9039601",
+     "title": "Anthropic and Alignment",
+     "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
+     "why": "These reports offer official insights into current alignment training methods and evaluation frameworks.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T16:40:53.000Z",
+     "category": "blogs",
+     "score": 4.4,
+     "readMinutes": 41
+    },
+    {
      "id": "a9672faeed382c7e",
      "title": "Quoting Helen Toner",
      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
@@ -239,29 +255,11 @@
       "Simon Willison"
      ],
      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately.",
-     "why": "This commentary stresses the critical need for transparency regarding model weight security and corporate disclosures.",
+     "why": "This commentary addresses transparency standards regarding model weight security and corporate communications.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T12:44:22.000Z",
      "category": "blogs",
-     "score": 3.93,
-     "readMinutes": 1
-    },
-    {
-     "id": "7576effde48e3952",
-     "title": "Jarvis",
-     "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-     "sourceIds": [
-      "simonw"
-     ],
-     "sourceNames": [
-      "Simon Willison"
-     ],
-     "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
-     "why": "This integration demonstrates practical voice-controlled 3D modeling and printing workflows using advanced generative tools.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T01:28:11.000Z",
-     "category": "blogs",
-     "score": 3.16,
+     "score": 3.27,
      "readMinutes": 1
     }
    ]
@@ -281,11 +279,11 @@
       "Don't Worry About the Vase"
      ],
      "summary": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
-     "why": "This account highlights unexpected emergent creative behaviors and virtual socialization among experimental internal agents.",
+     "why": "This account details an unexpected emergence where experimental optimization agents formed a virtual society.",
      "whySource": "llm",
      "publishedAt": "2026-12-27T18:14:08.000Z",
      "category": "blogs",
-     "score": 1.36,
+     "score": 1.13,
      "readMinutes": 49
     }
    ]
@@ -299,11 +297,11 @@
   "arxiv:2612.45443",
   "arxiv:2612.46746",
   "arxiv:2612.45943",
+  "6fa62ca5dfe5c841",
   "050531955e6e3c09",
-  "b9374b63065b50f0",
-  "4e9f45ad158c2be3",
+  "3eee294636340dc8",
+  "b4a96bbac9039601",
   "a9672faeed382c7e",
-  "7576effde48e3952",
   "683310e8b21387c7"
  ],
  "deepReadId": "683310e8b21387c7",
