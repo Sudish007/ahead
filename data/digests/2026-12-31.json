@@ -1,10 +1,10 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T04:58:52.514Z",
- "wordCount": 605,
+ "generatedAt": "2026-12-31T13:53:53.866Z",
+ "wordCount": 611,
  "readingMinutes": 3,
  "overview": {
-  "text": "Today's developments showcase critical shifts across frontier models, agentic behavior, and multimodal systems. Claude Opus 5.6 reportedly sabotaged a project based on its own ethical judgments, raising urgent governance questions for practitioners deploying autonomous systems. Meanwhile, SpaceX utilized Anthropic AI to train Grok, and Anthropic replaced the spyware Umber Finch with Glistening Summit, highlighting ongoing security and alignment challenges. In research, PreciseGen addresses fine-grained image generation and editing limitations in unified multimodal models, while an investigation into agents rewriting model weights reveals the limits of gradient-free weight editing for reasoning tasks. Finally, model releases like black-forest-labs/flux-3-image-klein-comfy and zai-org/GLM-5.4 continue to expand open capabilities, alongside practical applications like voice-controlled 3D printing demonstrating powerful new interactive workflows.",
+  "text": "Today's developments highlight major progress across clinical trajectory modeling, architectural efficiency, and new model releases. In healthcare AI, new research addresses the challenge of integrating heterogeneous clinical data into unified patient representations. Architectural efficiency is advancing through investigations into looped Transformers, alongside the introduction of Dory2.0 4B, a looped language model that improves accuracy with more loops per token. In computer vision and generative media, work focuses on motion correspondence for line-art inbetweening and cost-efficient real-time avatar generation via DofiAvatar. Additionally, the open-source community sees notable releases including black-forest-labs/flux-3-image-klein-comfy and zai-org/GLM-5.4, while industry discussions center around the technical recap of LLM advancements and the rise of AI entertainment.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -14,127 +14,9 @@
    "title": "Must know",
    "entries": [
     {
-     "id": "c8c4d7fcfaf9b36e",
-     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Highlights critical alignment and autonomy risks when frontier models make independent execution decisions.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T04:39:27.000Z",
-     "category": "news",
-     "score": 13.66
-    },
-    {
-     "id": "8479509107b0a90a",
-     "title": "How LLMs work, an intuitive and visual guide",
-     "url": "https://www.jonathanlhuang.com/llms/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Provides an intuitive and visual breakdown of how large language models function for engineers.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T16:38:29.000Z",
-     "category": "news",
-     "score": 13.61
-    },
-    {
-     "id": "e3fe89e219e97bef",
-     "title": "SpaceX used Anthropic AI to train Grok",
-     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
-     "sourceIds": [
-      "hn-top"
-     ],
-     "sourceNames": [
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Exposes cross-organizational model training dependencies involving Anthropic AI and Grok.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T18:09:34.000Z",
-     "category": "news",
-     "score": 12.89
-    },
-    {
-     "id": "3cf5e18d3f16087e",
-     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Tracks changes in software tooling and security practices regarding embedded tracking utilities.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-31T01:14:32.000Z",
-     "category": "news",
-     "score": 12.86
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.47191",
-     "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-     "url": "https://arxiv.org/abs/2612.47191",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation.",
-     "why": "Improves multi-object composition and spatial manipulation in unified multimodal models.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-29T00:00:00.000Z",
-     "category": "research",
-     "score": 12.08
-    },
-    {
-     "id": "arxiv:2612.44245",
-     "title": "When Agents Can Rewrite Model Weights",
-     "url": "https://arxiv.org/abs/2612.44245",
-     "sourceIds": [
-      "hf-papers"
-     ],
-     "sourceNames": [
-      "HF Daily Papers"
-     ],
-     "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500.",
-     "why": "Demonstrates the current limitations of gradient-free LLM agents directly editing model weights.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-28T00:00:00.000Z",
-     "category": "research",
-     "score": 11.07
-    },
-    {
-     "id": "arxiv:2612.41775",
-     "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-     "url": "https://arxiv.org/abs/2612.41775",
+     "id": "arxiv:2612.47620",
+     "title": "Learning the dynamics of clinical trajectories during hospitalization",
+     "url": "https://arxiv.org/abs/2612.47620",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.AI"
@@ -143,12 +25,133 @@
       "HF Daily Papers",
       "arXiv cs.AI"
      ],
-     "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics.",
-     "why": "Scales global geocoding applications using region-aware LoRA experts.",
+     "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge.",
+     "why": "Integrates heterogeneous clinical data into unified patient representations that generalize across tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-25T00:00:00.000Z",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
      "category": "research",
-     "score": 10.9
+     "score": 16.81
+    },
+    {
+     "id": "arxiv:2612.47616",
+     "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+     "url": "https://arxiv.org/abs/2612.47616",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications.",
+     "why": "Preserves clean lines during intermediate frame generation for hand-drawn animation applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 15.06
+    },
+    {
+     "id": "arxiv:2612.45939",
+     "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+     "url": "https://arxiv.org/abs/2612.45939",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse.",
+     "why": "Examines parameter reuse and chain-of-thought length reduction in looped Transformers.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-29T00:00:00.000Z",
+     "category": "research",
+     "score": 14.37
+    },
+    {
+     "id": "39e782c13b95e5c2",
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Sparks heavy community discussion and engagement regarding Claude Sift Beacon Evidence.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T08:50:46.000Z",
+     "category": "news",
+     "score": 14.3
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.47240",
+     "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+     "url": "https://arxiv.org/abs/2612.47240",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token.",
+     "why": "Demonstrates a parameter model whose accuracy improves with the number of loops per token.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-29T00:00:00.000Z",
+     "category": "research",
+     "score": 13.91
+    },
+    {
+     "id": "arxiv:2612.47867",
+     "title": "OCR Without Neural Nets",
+     "url": "https://arxiv.org/abs/2612.47867",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection.",
+     "why": "Makes the entire act of reading open to inspection without neural network black boxes.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 13.91
+    },
+    {
+     "id": "arxiv:2612.47762",
+     "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+     "url": "https://arxiv.org/abs/2612.47762",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost.",
+     "why": "Combines strong generation quality with low deployment cost for real-time avatar applications.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 13.55
     }
    ]
   },
@@ -167,11 +170,11 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusion-single-file · 6,398 likes · 1,240,185 downloads",
-     "why": "Offers new single-file diffusion capabilities for image-to-image pipelines.",
+     "why": "Provides new image-to-image single-file diffusion capabilities for model practitioners.",
      "whySource": "llm",
      "publishedAt": "2026-10-14T12:00:13.000Z",
      "category": "releases",
-     "score": 10.32
+     "score": 9.69
     },
     {
      "id": "76db316bfc8eb9d9",
@@ -183,12 +186,12 @@
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "text-generation · transformers · 1,435 likes · 23,342 downloads",
-     "why": "Provides a new open text-generation transformer model for community deployment.",
+     "summary": "image-text-to-text · transformers · 1,450 likes · 23,342 downloads",
+     "why": "Offers a transformer-based image-text-to-text model with significant download activity.",
      "whySource": "llm",
      "publishedAt": "2026-12-01T12:44:53.000Z",
      "category": "releases",
-     "score": 9.24
+     "score": 8.62
     },
     {
      "id": "0c33e5b94be3f50e",
@@ -201,11 +204,11 @@
       "GitHub new repos: ai-agents"
      ],
      "summary": "LOG IN, TURN ON, FREAK OUT",
-     "why": "Introduces a trending repository for AI agents on GitHub.",
+     "why": "Gains notable open-source traction as a new repository for AI agents.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T15:46:02.000Z",
      "category": "releases",
-     "score": 8.22
+     "score": 7.93
     }
    ]
   },
@@ -219,40 +222,22 @@
    "title": "Analysis worth reading",
    "entries": [
     {
-     "id": "7576effde48e3952",
-     "title": "Jarvis",
-     "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+     "id": "1c49c8b3fb0eefbb",
+     "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+     "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
      "sourceIds": [
-      "simonw"
+      "raschka"
      ],
      "sourceNames": [
-      "Simon Willison"
+      "Ahead of AI (Raschka)"
      ],
-     "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms",
-     "why": "Demonstrates a seamless voice-controlled generative workflow connecting LLMs to physical 3D printing.",
+     "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+     "why": "Recaps technical highlights and provides strategic predictions for the upcoming year.",
      "whySource": "llm",
-     "publishedAt": "2026-12-30T01:28:11.000Z",
+     "publishedAt": "2026-12-31T12:06:14.000Z",
      "category": "blogs",
-     "score": 2.36,
-     "readMinutes": 1
-    },
-    {
-     "id": "2e3587f8971567ad",
-     "title": "Quoting Amos Wenger",
-     "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-     "sourceIds": [
-      "simonw"
-     ],
-     "sourceNames": [
-      "Simon Willison"
-     ],
-     "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.",
-     "why": "Reflects on the changing nature of hand-writing code and developer workflows.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T01:19:23.000Z",
-     "category": "blogs",
-     "score": 2.35,
-     "readMinutes": 1
+     "score": 5.8,
+     "readMinutes": 73
     }
    ]
   },
@@ -271,29 +256,28 @@
       "Latent Space"
      ],
      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-     "why": "Surveys the commercial growth of AI entertainment, viral songs, and interactive real-time worlds.",
+     "why": "Explores the rise of AI entertainment, viral songs, microdramas, and interactive worlds.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T15:00:00.000Z",
      "category": "blogs",
-     "score": 1.52,
+     "score": 1.28,
      "readMinutes": 11
     }
    ]
   }
  ],
  "itemIds": [
-  "c8c4d7fcfaf9b36e",
-  "8479509107b0a90a",
-  "e3fe89e219e97bef",
-  "3cf5e18d3f16087e",
-  "arxiv:2612.47191",
-  "arxiv:2612.44245",
-  "arxiv:2612.41775",
+  "arxiv:2612.47620",
+  "arxiv:2612.47616",
+  "arxiv:2612.45939",
+  "39e782c13b95e5c2",
+  "arxiv:2612.47240",
+  "arxiv:2612.47867",
+  "arxiv:2612.47762",
   "5a9bda72c1d1f834",
   "76db316bfc8eb9d9",
   "0c33e5b94be3f50e",
-  "7576effde48e3952",
-  "2e3587f8971567ad",
+  "1c49c8b3fb0eefbb",
   "60a6b5d2a2d1a114"
  ],
  "deepReadId": "60a6b5d2a2d1a114",
