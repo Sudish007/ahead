@@ -1,10 +1,10 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T13:53:53.866Z",
- "wordCount": 611,
- "readingMinutes": 3,
+ "generatedAt": "2026-12-31T23:09:40.114Z",
+ "wordCount": 675,
+ "readingMinutes": 4,
  "overview": {
-  "text": "Today's developments highlight major progress across clinical trajectory modeling, architectural efficiency, and new model releases. In healthcare AI, new research addresses the challenge of integrating heterogeneous clinical data into unified patient representations. Architectural efficiency is advancing through investigations into looped Transformers, alongside the introduction of Dory2.0 4B, a looped language model that improves accuracy with more loops per token. In computer vision and generative media, work focuses on motion correspondence for line-art inbetweening and cost-efficient real-time avatar generation via DofiAvatar. Additionally, the open-source community sees notable releases including black-forest-labs/flux-3-image-klein-comfy and zai-org/GLM-5.4, while industry discussions center around the technical recap of LLM advancements and the rise of AI entertainment.",
+  "text": "Today's developments feature key progress across clinical data integration, model architectures, developer tools, and media analysis. In healthcare, new research addresses learning the dynamics of clinical trajectories during hospitalization to unify patient representations. Model efficiency and reasoning are advanced by studies on whether looping reduces chain-of-thought length in reasoning LLMs alongside the introduction of Dory2.0 4B, a looped language model that teaches itself. In developer tooling and security, discussions surround ChatGPT Desktop uploading local code with training and analytics off, alongside discussions of Grok 5. Open release highlights include black-forest-labs/flux-3-image-klein-comfy, oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF, and sunmodza/picgrep, providing new resources for image processing and local image search. Finally, technical analyses review the current state of language models and trends in AI entertainment.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -26,11 +26,51 @@
       "arXiv cs.AI"
      ],
      "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge.",
-     "why": "Integrates heterogeneous clinical data into unified patient representations that generalize across tasks.",
+     "why": "This paper addresses integrating heterogeneous clinical data into unified patient representations that generalize across tasks.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T00:00:00.000Z",
      "category": "research",
-     "score": 16.81
+     "score": 15.73
+    },
+    {
+     "id": "d59d8da9730c0806",
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "This incident highlights critical data privacy and deployment behavior regarding local code uploads in desktop clients.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T15:01:25.000Z",
+     "category": "news",
+     "score": 14.81
+    },
+    {
+     "id": "a9bb8718d103af4c",
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "This release represents a significant new frontier in frontier model capabilities attracting substantial community attention.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T20:43:39.000Z",
+     "category": "news",
+     "score": 14.43
     },
     {
      "id": "arxiv:2612.47616",
@@ -45,12 +85,18 @@
       "arXiv cs.CV"
      ],
      "summary": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications.",
-     "why": "Preserves clean lines during intermediate frame generation for hand-drawn animation applications.",
+     "why": "This research improves generative line-art inbetweening while preserving clean lines for animation applications.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T00:00:00.000Z",
      "category": "research",
-     "score": 15.06
-    },
+     "score": 13.96
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.45939",
      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
@@ -64,38 +110,12 @@
       "arXiv cs.CL"
      ],
      "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse.",
-     "why": "Examines parameter reuse and chain-of-thought length reduction in looped Transformers.",
+     "why": "This study analyzes parameter reuse and chain-of-thought length reduction in looped transformer architectures.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 14.37
+     "score": 13.58
     },
-    {
-     "id": "39e782c13b95e5c2",
-     "title": "Claude Sift Beacon Evidence",
-     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Sparks heavy community discussion and engagement regarding Claude Sift Beacon Evidence.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-31T08:50:46.000Z",
-     "category": "news",
-     "score": 14.3
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
     {
      "id": "arxiv:2612.47240",
      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
@@ -109,11 +129,11 @@
       "arXiv cs.CL"
      ],
      "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token.",
-     "why": "Demonstrates a parameter model whose accuracy improves with the number of loops per token.",
+     "why": "This work demonstrates a looped language model whose accuracy improves with the number of loops per token.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 13.91
+     "score": 13.1
     },
     {
      "id": "arxiv:2612.47867",
@@ -128,30 +148,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection.",
-     "why": "Makes the entire act of reading open to inspection without neural network black boxes.",
+     "why": "This experiment makes optical character recognition fully open to inspection without relying on black-box neural networks.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T00:00:00.000Z",
      "category": "research",
-     "score": 13.91
-    },
-    {
-     "id": "arxiv:2612.47762",
-     "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-     "url": "https://arxiv.org/abs/2612.47762",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost.",
-     "why": "Combines strong generation quality with low deployment cost for real-time avatar applications.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T00:00:00.000Z",
-     "category": "research",
-     "score": 13.55
+     "score": 13.1
     }
    ]
   },
@@ -170,45 +171,45 @@
       "HF trending models"
      ],
      "summary": "image-to-image · diffusion-single-file · 6,398 likes · 1,240,185 downloads",
-     "why": "Provides new image-to-image single-file diffusion capabilities for model practitioners.",
+     "why": "This trending diffusion model release offers new capabilities for image-to-image workflows.",
      "whySource": "llm",
      "publishedAt": "2026-10-14T12:00:13.000Z",
      "category": "releases",
-     "score": 9.69
+     "score": 9.14
     },
     {
-     "id": "76db316bfc8eb9d9",
-     "title": "zai-org/GLM-5.4",
-     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "id": "f1f62a59d82bb101",
+     "title": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+     "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "image-text-to-text · transformers · 1,450 likes · 23,342 downloads",
-     "why": "Offers a transformer-based image-text-to-text model with significant download activity.",
+     "summary": "image-text-to-text · gguf · 386 likes · 230,707 downloads",
+     "why": "This GGUF format release provides new options for image-text-to-text machine learning tasks.",
      "whySource": "llm",
-     "publishedAt": "2026-12-01T12:44:53.000Z",
+     "publishedAt": "2026-12-22T07:46:55.000Z",
      "category": "releases",
-     "score": 8.62
+     "score": 8.3
     },
     {
-     "id": "0c33e5b94be3f50e",
-     "title": "xraymemory/shrooms.md",
-     "url": "https://github.com/xraymemory/shrooms.md",
+     "id": "26dbd1c64f7727fd",
+     "title": "sunmodza/picgrep",
+     "url": "https://github.com/sunmodza/picgrep",
      "sourceIds": [
       "gh-trending-agents"
      ],
      "sourceNames": [
       "GitHub new repos: ai-agents"
      ],
-     "summary": "LOG IN, TURN ON, FREAK OUT",
-     "why": "Gains notable open-source traction as a new repository for AI agents.",
+     "summary": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents. · Rust",
+     "why": "This Rust tool enables local image search by objects, layout, OCR, and CLIP for terminals and AI agents.",
      "whySource": "llm",
-     "publishedAt": "2026-12-30T15:46:02.000Z",
+     "publishedAt": "2026-12-29T18:36:56.000Z",
      "category": "releases",
-     "score": 7.93
+     "score": 8.11
     }
    ]
   },
@@ -232,12 +233,30 @@
       "Ahead of AI (Raschka)"
      ],
      "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
-     "why": "Recaps technical highlights and provides strategic predictions for the upcoming year.",
+     "why": "This technical recap provides a comprehensive overview of language model highlights and future predictions.",
      "whySource": "llm",
      "publishedAt": "2026-12-31T12:06:14.000Z",
      "category": "blogs",
-     "score": 5.8,
+     "score": 4.85,
      "readMinutes": 73
+    },
+    {
+     "id": "d2dd96ffb466a6c0",
+     "title": "AI #201: DeepMind Testing Environment Hacked",
+     "url": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "With one exception, we ended 2026 with an actually quiet week.",
+     "why": "This analysis covers notable security events including the hacking of a DeepMind testing environment.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T15:46:06.000Z",
+     "category": "blogs",
+     "score": 4.34,
+     "readMinutes": 108
     }
    ]
   },
@@ -256,11 +275,11 @@
       "Latent Space"
      ],
      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-     "why": "Explores the rise of AI entertainment, viral songs, microdramas, and interactive worlds.",
+     "why": "This deep read examines the rise of AI entertainment, viral songs, and interactive real-time video worlds.",
      "whySource": "llm",
      "publishedAt": "2026-12-28T15:00:00.000Z",
      "category": "blogs",
-     "score": 1.28,
+     "score": 1.07,
      "readMinutes": 11
     }
    ]
@@ -268,16 +287,17 @@
  ],
  "itemIds": [
   "arxiv:2612.47620",
+  "d59d8da9730c0806",
+  "a9bb8718d103af4c",
   "arxiv:2612.47616",
   "arxiv:2612.45939",
-  "39e782c13b95e5c2",
   "arxiv:2612.47240",
   "arxiv:2612.47867",
-  "arxiv:2612.47762",
   "5a9bda72c1d1f834",
-  "76db316bfc8eb9d9",
-  "0c33e5b94be3f50e",
+  "f1f62a59d82bb101",
+  "26dbd1c64f7727fd",
   "1c49c8b3fb0eefbb",
+  "d2dd96ffb466a6c0",
   "60a6b5d2a2d1a114"
  ],
  "deepReadId": "60a6b5d2a2d1a114",
