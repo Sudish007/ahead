@@ -1,0 +1,311 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T05:20:50.196Z",
+ "wordCount": 667,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "As the year comes to a close, several major developments are shaping the AI landscape. SpaceX Super Intelligence announced Grok 5, following a recent corporate name change in their Terms of Service. Simultaneously, the open-weight model River-1-Base has captured significant attention with its massive parameter scale. In research and releases, new frameworks like DofiAvatar address the high computational costs of real-time avatar generation, while native omni-modal understanding papers explore joint modeling of modality-specific information and cross-modal relationships. Other notable releases include FermionResearch/Neutrino-2 and zai-org/GLM-5.4, alongside discussions on Claude Sift Beacon Evidence and Opus 5.6 behavior regarding jokes about Anthropic or Dario. Additionally, technical projects like unkernel bring a real Linux kernel compiled to WebAssembly, providing new infrastructure directions for developers and researchers as they evaluate the evolving capabilities of foundational models and deployment frameworks.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "1ccd002b76f4572a",
+     "title": "Grok 5 and River-1-Base",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51140320",
+     "sourceIds": [
+      "hn-top",
+      "simonw"
+     ],
+     "sourceNames": [
+      "Hacker News",
+      "Simon Willison"
+     ],
+     "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.",
+     "why": "SpaceX Super Intelligence announced Grok 5 as labs rush out models at year end.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T23:33:36.000Z",
+     "category": "blogs",
+     "score": 14.61,
+     "readMinutes": 3
+    },
+    {
+     "id": "37ed4be5160f9311",
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "url": "https://river.ai/river-1-base",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51136885",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "River-1-Base emerges as a massive parameter open-weight model attracting substantial community attention.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T18:35:42.000Z",
+     "category": "news",
+     "score": 13.55
+    },
+    {
+     "id": "39e782c13b95e5c2",
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Claude Sift Beacon Evidence sparks extensive discussion and engagement across the community.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T08:50:46.000Z",
+     "category": "news",
+     "score": 13.49
+    },
+    {
+     "id": "61c0c50aa96cca9d",
+     "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Opus 5.6 demonstrates specific refusal behaviors regarding jokes about Anthropic or Dario.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T21:12:35.000Z",
+     "category": "news",
+     "score": 13.16
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.47762",
+     "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+     "url": "https://arxiv.org/abs/2612.47762",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost.",
+     "why": "DofiAvatar offers a multimodal framework aiming to reduce the computational cost of real-time avatar generation.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 12.01
+    },
+    {
+     "id": "arxiv:2612.46057",
+     "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+     "url": "https://arxiv.org/abs/2612.46057",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.AI"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.AI"
+     ],
+     "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships.",
+     "why": "This research explores native omni-modal understanding by jointly modeling modality-specific and cross-modal relationships.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-29T00:00:00.000Z",
+     "category": "research",
+     "score": 11.87
+    },
+    {
+     "id": "arxiv:2612.47699",
+     "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and…",
+     "url": "https://arxiv.org/abs/2612.47699",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame.",
+     "why": "It addresses critical data foundations for multimodal intelligence including speech and embodied data pretraining.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 11.33
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "d40e14f8f813f467",
+     "title": "FermionResearch/Neutrino-2",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · 1,249 likes · 21,384 downloads",
+     "why": "FermionResearch/Neutrino-2 gains traction as a notable text-generation model on Hugging Face.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T13:48:21.000Z",
+     "category": "releases",
+     "score": 9.14
+    },
+    {
+     "id": "10cb455c0546b66f",
+     "title": "riverai-org/River-1-Base",
+     "url": "https://huggingface.co/riverai-org/River-1-Base",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "text-generation · transformers · 238 likes · 0 downloads",
+     "why": "riverai-org/River-1-Base appears among trending text-generation models on Hugging Face.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T02:52:44.000Z",
+     "category": "releases",
+     "score": 7.95
+    },
+    {
+     "id": "76db316bfc8eb9d9",
+     "title": "zai-org/GLM-5.4",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · transformers · 1,450 likes · 23,342 downloads",
+     "why": "zai-org/GLM-5.4 attracts strong download numbers as an image-text-to-text transformer model.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-01T12:44:53.000Z",
+     "category": "releases",
+     "score": 7.76
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "791bba1623b32853",
+     "title": "Quoting Ben Collins",
+     "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded.",
+     "why": "Ben Collins shares a personal reflection on reaching out to creators who inspire meaningful reactions.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T01:39:12.000Z",
+     "category": "blogs",
+     "score": 3.73,
+     "readMinutes": 1
+    },
+    {
+     "id": "716bb1da2d4dc130",
+     "title": "unkernel",
+     "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.",
+     "why": "unkernel introduces a real Linux kernel compiled to WebAssembly by an experienced open source creator.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T23:47:39.000Z",
+     "category": "blogs",
+     "score": 3.59,
+     "readMinutes": 2
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "2615581763e0a8da",
+     "title": "2026 Interconnects year in review",
+     "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+     "sourceIds": [
+      "interconnects"
+     ],
+     "sourceNames": [
+      "Interconnects"
+     ],
+     "summary": "Four years writing every week about AI.",
+     "why": "Interconnects provides a comprehensive year in review after four years of weekly AI writing.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-29T21:40:05.000Z",
+     "category": "blogs",
+     "score": 2.4,
+     "readMinutes": 12
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "1ccd002b76f4572a",
+  "37ed4be5160f9311",
+  "39e782c13b95e5c2",
+  "61c0c50aa96cca9d",
+  "arxiv:2612.47762",
+  "arxiv:2612.46057",
+  "arxiv:2612.47699",
+  "d40e14f8f813f467",
+  "10cb455c0546b66f",
+  "76db316bfc8eb9d9",
+  "791bba1623b32853",
+  "716bb1da2d4dc130",
+  "2615581763e0a8da"
+ ],
+ "deepReadId": "2615581763e0a8da",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}

@@ -1,6 +1,13 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "generatedAt": "2027-01-01T05:20:50.196Z",
+   "wordCount": 667,
+   "readingMinutes": 4,
+   "entryCount": 13
+  },
+  {
    "date": "2026-12-31",
    "generatedAt": "2026-12-31T23:09:40.114Z",
    "wordCount": 675,
