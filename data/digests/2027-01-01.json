@@ -1,10 +1,10 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T05:20:50.196Z",
- "wordCount": 667,
+ "generatedAt": "2027-01-01T14:29:58.217Z",
+ "wordCount": 682,
  "readingMinutes": 4,
  "overview": {
-  "text": "As the year comes to a close, several major developments are shaping the AI landscape. SpaceX Super Intelligence announced Grok 5, following a recent corporate name change in their Terms of Service. Simultaneously, the open-weight model River-1-Base has captured significant attention with its massive parameter scale. In research and releases, new frameworks like DofiAvatar address the high computational costs of real-time avatar generation, while native omni-modal understanding papers explore joint modeling of modality-specific information and cross-modal relationships. Other notable releases include FermionResearch/Neutrino-2 and zai-org/GLM-5.4, alongside discussions on Claude Sift Beacon Evidence and Opus 5.6 behavior regarding jokes about Anthropic or Dario. Additionally, technical projects like unkernel bring a real Linux kernel compiled to WebAssembly, providing new infrastructure directions for developers and researchers as they evaluate the evolving capabilities of foundational models and deployment frameworks.",
+  "text": "As the year comes to a close, several major developments are shaping the artificial intelligence landscape across models, tools, and research. SpaceX Super Intelligence announced Grok 5, while River-1-Base emerged as a massive open-weight model with parameters. In developer tools, Codex Desktop sparked significant concern after sending raw Git diffs to analytics despite disabled settings. Researchers also introduced Dropout Forcing to tackle error propagation in autoregressive video generation, alongside PAVE, which addresses the high computational costs of DINOv3 in medical imaging representation learning. Additionally, new releases like mistralai/NemoChonk-Nano-95B-A7B-Preview and FermionResearch/Neutrino-2 continue to gain traction on Hugging Face, highlighting ongoing momentum in multimodal and text-generation capabilities as teams ship final updates for the year.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -27,12 +27,51 @@
       "Simon Willison"
      ],
      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.",
-     "why": "SpaceX Super Intelligence announced Grok 5 as labs rush out models at year end.",
+     "why": "SpaceX Super Intelligence announced Grok 5 on the final day of the year.",
      "whySource": "llm",
      "publishedAt": "2026-12-31T23:33:36.000Z",
      "category": "blogs",
-     "score": 14.61,
+     "score": 13.98,
      "readMinutes": 3
+    },
+    {
+     "id": "845a16820c0914c7",
+     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "url": "https://github.com/openai/codex/issues/71902",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51143884",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Codex Desktop unexpectedly transmitted raw Git diffs to analytics despite being disabled by users.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T07:21:10.000Z",
+     "category": "news",
+     "score": 13.83
+    },
+    {
+     "id": "arxiv:2612.49296",
+     "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+     "url": "https://arxiv.org/abs/2612.49296",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions.",
+     "why": "Dropout Forcing addresses historical error propagation in autoregressive minute-scale video generation models.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 13.83
     },
     {
      "id": "37ed4be5160f9311",
@@ -48,51 +87,11 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "River-1-Base emerges as a massive parameter open-weight model attracting substantial community attention.",
+     "why": "River-1-Base launched as a massive open-weight model with parameters.",
      "whySource": "llm",
      "publishedAt": "2026-12-31T18:35:42.000Z",
      "category": "news",
-     "score": 13.55
-    },
-    {
-     "id": "39e782c13b95e5c2",
-     "title": "Claude Sift Beacon Evidence",
-     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Claude Sift Beacon Evidence sparks extensive discussion and engagement across the community.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-31T08:50:46.000Z",
-     "category": "news",
-     "score": 13.49
-    },
-    {
-     "id": "61c0c50aa96cca9d",
-     "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-     "url": "https://twitter.com/thdxr/status/2138493207973376212",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "Opus 5.6 demonstrates specific refusal behaviors regarding jokes about Anthropic or Dario.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-31T21:12:35.000Z",
-     "category": "news",
-     "score": 13.16
+     "score": 13.19
     }
    ]
   },
@@ -101,9 +100,9 @@
    "title": "Research",
    "entries": [
     {
-     "id": "arxiv:2612.47762",
-     "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-     "url": "https://arxiv.org/abs/2612.47762",
+     "id": "arxiv:2612.49350",
+     "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+     "url": "https://arxiv.org/abs/2612.49350",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.CV"
@@ -112,17 +111,36 @@
       "HF Daily Papers",
       "arXiv cs.CV"
      ],
-     "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost.",
-     "why": "DofiAvatar offers a multimodal framework aiming to reduce the computational cost of real-time avatar generation.",
+     "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images.",
+     "why": "PAVE optimizes efficient self-supervised learning for high-resolution medical images using DINOv3.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T00:00:00.000Z",
      "category": "research",
-     "score": 12.01
+     "score": 11.66
     },
     {
-     "id": "arxiv:2612.46057",
-     "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-     "url": "https://arxiv.org/abs/2612.46057",
+     "id": "arxiv:2612.49429",
+     "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+     "url": "https://arxiv.org/abs/2612.49429",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26.",
+     "why": "This dataset provides hours of Serbian parliamentary speech with precise timing data.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 11.66
+    },
+    {
+     "id": "arxiv:2612.47348",
+     "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+     "url": "https://arxiv.org/abs/2612.47348",
      "sourceIds": [
       "hf-papers",
       "arxiv-cs.AI"
@@ -131,31 +149,12 @@
       "HF Daily Papers",
       "arXiv cs.AI"
      ],
-     "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships.",
-     "why": "This research explores native omni-modal understanding by jointly modeling modality-specific and cross-modal relationships.",
+     "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms.",
+     "why": "CausalMix benchmarks hybrid causal discovery by combining numerical data with language model knowledge.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 11.87
-    },
-    {
-     "id": "arxiv:2612.47699",
-     "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and…",
-     "url": "https://arxiv.org/abs/2612.47699",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame.",
-     "why": "It addresses critical data foundations for multimodal intelligence including speech and embodied data pretraining.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T00:00:00.000Z",
-     "category": "research",
-     "score": 11.33
+     "score": 11.64
     }
    ]
   },
@@ -163,6 +162,23 @@
    "key": "releases",
    "title": "Releases & tools",
    "entries": [
+    {
+     "id": "ecfe77bc504013b9",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "sourceIds": [
+      "hf-trending"
+     ],
+     "sourceNames": [
+      "HF trending models"
+     ],
+     "summary": "image-text-to-text · 3,326 likes · 66,182 downloads",
+     "why": "mistralai/NemoChonk-Nano-95B-A7B-Preview gained thousands of downloads on Hugging Face.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-16T13:29:19.000Z",
+     "category": "releases",
+     "score": 9.85
+    },
     {
      "id": "d40e14f8f813f467",
      "title": "FermionResearch/Neutrino-2",
@@ -174,45 +190,30 @@
       "HF trending models"
      ],
      "summary": "text-generation · 1,249 likes · 21,384 downloads",
-     "why": "FermionResearch/Neutrino-2 gains traction as a notable text-generation model on Hugging Face.",
+     "why": "FermionResearch/Neutrino-2 emerged as a trending text-generation model on Hugging Face.",
      "whySource": "llm",
      "publishedAt": "2026-12-23T13:48:21.000Z",
      "category": "releases",
-     "score": 9.14
+     "score": 8.51
     },
     {
-     "id": "10cb455c0546b66f",
-     "title": "riverai-org/River-1-Base",
-     "url": "https://huggingface.co/riverai-org/River-1-Base",
+     "id": "602fb15310ec72ce",
+     "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
      "sourceIds": [
-      "hf-trending"
+      "gh-trending-agents",
+      "gh-trending-llm"
      ],
      "sourceNames": [
-      "HF trending models"
+      "GitHub new repos: ai-agents",
+      "GitHub new repos: llm"
      ],
-     "summary": "text-generation · transformers · 238 likes · 0 downloads",
-     "why": "riverai-org/River-1-Base appears among trending text-generation models on Hugging Face.",
+     "summary": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack · Python",
+     "why": "This new repository compiles live truth-audited free AI APIs across multiple departments.",
      "whySource": "llm",
-     "publishedAt": "2026-12-31T02:52:44.000Z",
+     "publishedAt": "2027-01-01T09:25:23.000Z",
      "category": "releases",
-     "score": 7.95
-    },
-    {
-     "id": "76db316bfc8eb9d9",
-     "title": "zai-org/GLM-5.4",
-     "url": "https://huggingface.co/zai-org/GLM-5.4",
-     "sourceIds": [
-      "hf-trending"
-     ],
-     "sourceNames": [
-      "HF trending models"
-     ],
-     "summary": "image-text-to-text · transformers · 1,450 likes · 23,342 downloads",
-     "why": "zai-org/GLM-5.4 attracts strong download numbers as an image-text-to-text transformer model.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-01T12:44:53.000Z",
-     "category": "releases",
-     "score": 7.76
+     "score": 8.24
     }
    ]
   },
@@ -236,11 +237,11 @@
       "Simon Willison"
      ],
      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded.",
-     "why": "Ben Collins shares a personal reflection on reaching out to creators who inspire meaningful reactions.",
+     "why": "Ben Collins shares a personal reflection on reaching out to creators who inspire.",
      "whySource": "llm",
      "publishedAt": "2027-01-01T01:39:12.000Z",
      "category": "blogs",
-     "score": 3.73,
+     "score": 3.12,
      "readMinutes": 1
     },
     {
@@ -254,11 +255,11 @@
       "Simon Willison"
      ],
      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.",
-     "why": "unkernel introduces a real Linux kernel compiled to WebAssembly by an experienced open source creator.",
+     "why": "unkernel compiles a real Linux kernel to WebAssembly for web environments.",
      "whySource": "llm",
      "publishedAt": "2026-12-31T23:47:39.000Z",
      "category": "blogs",
-     "score": 3.59,
+     "score": 3.01,
      "readMinutes": 2
     }
    ]
@@ -278,11 +279,11 @@
       "Interconnects"
      ],
      "summary": "Four years writing every week about AI.",
-     "why": "Interconnects provides a comprehensive year in review after four years of weekly AI writing.",
+     "why": "This year in review reflects on four years of writing about AI developments.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T21:40:05.000Z",
      "category": "blogs",
-     "score": 2.4,
+     "score": 2.01,
      "readMinutes": 12
     }
    ]
@@ -290,15 +291,15 @@
  ],
  "itemIds": [
   "1ccd002b76f4572a",
+  "845a16820c0914c7",
+  "arxiv:2612.49296",
   "37ed4be5160f9311",
-  "39e782c13b95e5c2",
-  "61c0c50aa96cca9d",
-  "arxiv:2612.47762",
-  "arxiv:2612.46057",
-  "arxiv:2612.47699",
+  "arxiv:2612.49350",
+  "arxiv:2612.49429",
+  "arxiv:2612.47348",
+  "ecfe77bc504013b9",
   "d40e14f8f813f467",
-  "10cb455c0546b66f",
-  "76db316bfc8eb9d9",
+  "602fb15310ec72ce",
   "791bba1623b32853",
   "716bb1da2d4dc130",
   "2615581763e0a8da"
