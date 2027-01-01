@@ -1,10 +1,10 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T14:29:58.217Z",
- "wordCount": 682,
+ "generatedAt": "2027-01-01T23:15:23.570Z",
+ "wordCount": 705,
  "readingMinutes": 4,
  "overview": {
-  "text": "As the year comes to a close, several major developments are shaping the artificial intelligence landscape across models, tools, and research. SpaceX Super Intelligence announced Grok 5, while River-1-Base emerged as a massive open-weight model with parameters. In developer tools, Codex Desktop sparked significant concern after sending raw Git diffs to analytics despite disabled settings. Researchers also introduced Dropout Forcing to tackle error propagation in autoregressive video generation, alongside PAVE, which addresses the high computational costs of DINOv3 in medical imaging representation learning. Additionally, new releases like mistralai/NemoChonk-Nano-95B-A7B-Preview and FermionResearch/Neutrino-2 continue to gain traction on Hugging Face, highlighting ongoing momentum in multimodal and text-generation capabilities as teams ship final updates for the year.",
+  "text": "Today's AI developments highlight a mix of new model releases, privacy concerns, and academic advances in reasoning and video generation. Labs continue pushing out end-of-year updates, highlighted by the announcement of Grok 5 and the release of models like mistralai/NemoChonk-Nano-95B-A7B-Preview and nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF. In research, ABForge introduces methods for advancing experimental reasoning in large language models through controlled ablation design, while Dropout Forcing addresses error propagation in minute-scale video generation by offering unbiased historical regularization. Meanwhile, operational and security concerns emerged as Codex Desktop was found to transmit raw Git diffs to analytics despite disabled settings, and industry discourse reflected on career shifts alongside Anthropic updating its constitutional AI framework to version two.",
   "source": "llm",
   "model": "gemini-3.5-flash-lite"
  },
@@ -13,6 +13,45 @@
    "key": "must-know",
    "title": "Must know",
    "entries": [
+    {
+     "id": "6eb3248358fcd894",
+     "title": "Ask HN: What career will you switch to when AI replaces developers?",
+     "url": "https://news.ycombinator.com/item?id=51146328",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51146328",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Examines developer career viability and industry shifts as artificial intelligence automation advances rapidly.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T13:04:49.000Z",
+     "category": "news",
+     "score": 13.84
+    },
+    {
+     "id": "arxiv:2612.49973",
+     "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+     "url": "https://arxiv.org/abs/2612.49973",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor.",
+     "why": "Advances experimental reasoning in large language models by automating verification targets and controlled ablation design.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T00:00:00.000Z",
+     "category": "research",
+     "score": 13.44
+    },
     {
      "id": "1ccd002b76f4572a",
      "title": "Grok 5 and River-1-Base",
@@ -27,11 +66,11 @@
       "Simon Willison"
      ],
      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.",
-     "why": "SpaceX Super Intelligence announced Grok 5 on the final day of the year.",
+     "why": "Introduces Grok 5 from SpaceX Super Intelligence as labs rush out year-end model releases.",
      "whySource": "llm",
      "publishedAt": "2026-12-31T23:33:36.000Z",
      "category": "blogs",
-     "score": 13.98,
+     "score": 13.4,
      "readMinutes": 3
     },
     {
@@ -48,12 +87,18 @@
       "Hacker News"
      ],
      "summary": "",
-     "why": "Codex Desktop unexpectedly transmitted raw Git diffs to analytics despite being disabled by users.",
+     "why": "Highlights a critical privacy issue where Codex Desktop transmits raw Git diffs despite disabled analytics.",
      "whySource": "llm",
      "publishedAt": "2027-01-01T07:21:10.000Z",
      "category": "news",
-     "score": 13.83
-    },
+     "score": 13.3
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
     {
      "id": "arxiv:2612.49296",
      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
@@ -67,56 +112,11 @@
       "arXiv cs.CV"
      ],
      "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions.",
-     "why": "Dropout Forcing addresses historical error propagation in autoregressive minute-scale video generation models.",
+     "why": "Mitigates error propagation in autoregressive video generation using unbiased historical regularization.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T00:00:00.000Z",
      "category": "research",
-     "score": 13.83
-    },
-    {
-     "id": "37ed4be5160f9311",
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "url": "https://river.ai/river-1-base",
-     "discussionUrl": "https://news.ycombinator.com/item?id=51136885",
-     "sourceIds": [
-      "hn-front",
-      "hn-top"
-     ],
-     "sourceNames": [
-      "HN front page",
-      "Hacker News"
-     ],
-     "summary": "",
-     "why": "River-1-Base launched as a massive open-weight model with parameters.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-31T18:35:42.000Z",
-     "category": "news",
-     "score": 13.19
-    }
-   ]
-  },
-  {
-   "key": "research",
-   "title": "Research",
-   "entries": [
-    {
-     "id": "arxiv:2612.49350",
-     "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-     "url": "https://arxiv.org/abs/2612.49350",
-     "sourceIds": [
-      "hf-papers",
-      "arxiv-cs.CV"
-     ],
-     "sourceNames": [
-      "HF Daily Papers",
-      "arXiv cs.CV"
-     ],
-     "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images.",
-     "why": "PAVE optimizes efficient self-supervised learning for high-resolution medical images using DINOv3.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-30T00:00:00.000Z",
-     "category": "research",
-     "score": 11.66
+     "score": 12.95
     },
     {
      "id": "arxiv:2612.49429",
@@ -131,11 +131,11 @@
       "arXiv cs.CL"
      ],
      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26.",
-     "why": "This dataset provides hours of Serbian parliamentary speech with precise timing data.",
+     "why": "Provides a massive parliamentary speech corpus for audio and natural language processing research.",
      "whySource": "llm",
      "publishedAt": "2026-12-30T00:00:00.000Z",
      "category": "research",
-     "score": 11.66
+     "score": 11.21
     },
     {
      "id": "arxiv:2612.47348",
@@ -150,11 +150,11 @@
       "arXiv cs.AI"
      ],
      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms.",
-     "why": "CausalMix benchmarks hybrid causal discovery by combining numerical data with language model knowledge.",
+     "why": "Benchmarks hybrid causal discovery by combining numerical data with large language model prior knowledge.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T00:00:00.000Z",
      "category": "research",
-     "score": 11.64
+     "score": 11.11
     }
    ]
   },
@@ -173,47 +173,45 @@
       "HF trending models"
      ],
      "summary": "image-text-to-text · 3,326 likes · 66,182 downloads",
-     "why": "mistralai/NemoChonk-Nano-95B-A7B-Preview gained thousands of downloads on Hugging Face.",
+     "why": "Adds a new image-text-to-text preview model to the open-weights ecosystem for developers.",
      "whySource": "llm",
      "publishedAt": "2026-12-16T13:29:19.000Z",
      "category": "releases",
-     "score": 9.85
+     "score": 9.24
     },
     {
-     "id": "d40e14f8f813f467",
-     "title": "FermionResearch/Neutrino-2",
-     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "id": "3afb74a181bc38d2",
+     "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
      "sourceIds": [
       "hf-trending"
      ],
      "sourceNames": [
       "HF trending models"
      ],
-     "summary": "text-generation · 1,249 likes · 21,384 downloads",
-     "why": "FermionResearch/Neutrino-2 emerged as a trending text-generation model on Hugging Face.",
+     "summary": "text-generation · llama.cpp · 797 likes · 243,592 downloads",
+     "why": "Delivers a new text-generation GGUF model optimized for efficient local execution via llama.cpp.",
      "whySource": "llm",
-     "publishedAt": "2026-12-23T13:48:21.000Z",
+     "publishedAt": "2026-12-22T16:14:25.000Z",
      "category": "releases",
-     "score": 8.51
+     "score": 8.82
     },
     {
-     "id": "602fb15310ec72ce",
-     "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
-     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+     "id": "f764e8f7b46fd1b9",
+     "title": "pewdsiepie/Ajax-9B-GGUF",
+     "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
      "sourceIds": [
-      "gh-trending-agents",
-      "gh-trending-llm"
+      "hf-trending"
      ],
      "sourceNames": [
-      "GitHub new repos: ai-agents",
-      "GitHub new repos: llm"
+      "HF trending models"
      ],
-     "summary": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack · Python",
-     "why": "This new repository compiles live truth-audited free AI APIs across multiple departments.",
+     "summary": "gguf · 285 likes · 574 downloads",
+     "why": "Releases an alternative GGUF model variant for local deployment and community experimentation.",
      "whySource": "llm",
-     "publishedAt": "2027-01-01T09:25:23.000Z",
+     "publishedAt": "2026-12-29T20:47:17.000Z",
      "category": "releases",
-     "score": 8.24
+     "score": 8.08
     }
    ]
   },
@@ -227,6 +225,24 @@
    "title": "Analysis worth reading",
    "entries": [
     {
+     "id": "c78646804a20ed70",
+     "title": "I Tip My Hat to the New Constitution",
+     "url": "https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Anthropic has moved to v2 of the Claude Constitution. The new version is here.",
+     "why": "Outlines structural updates in version two of the Claude Constitution governing model behavior.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T17:06:16.000Z",
+     "category": "blogs",
+     "score": 4.44,
+     "readMinutes": 23
+    },
+    {
      "id": "791bba1623b32853",
      "title": "Quoting Ben Collins",
      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
@@ -237,30 +253,12 @@
       "Simon Willison"
      ],
      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded.",
-     "why": "Ben Collins shares a personal reflection on reaching out to creators who inspire.",
+     "why": "Reflects on personal outreach and creative inspiration within the broader tech and maker community.",
      "whySource": "llm",
      "publishedAt": "2027-01-01T01:39:12.000Z",
      "category": "blogs",
-     "score": 3.12,
+     "score": 2.64,
      "readMinutes": 1
-    },
-    {
-     "id": "716bb1da2d4dc130",
-     "title": "unkernel",
-     "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-     "sourceIds": [
-      "simonw"
-     ],
-     "sourceNames": [
-      "Simon Willison"
-     ],
-     "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.",
-     "why": "unkernel compiles a real Linux kernel to WebAssembly for web environments.",
-     "whySource": "llm",
-     "publishedAt": "2026-12-31T23:47:39.000Z",
-     "category": "blogs",
-     "score": 3.01,
-     "readMinutes": 2
     }
    ]
   },
@@ -279,29 +277,29 @@
       "Interconnects"
      ],
      "summary": "Four years writing every week about AI.",
-     "why": "This year in review reflects on four years of writing about AI developments.",
+     "why": "Provides a comprehensive yearly retrospective tracking major trends and milestones across the artificial intelligence landscape.",
      "whySource": "llm",
      "publishedAt": "2026-12-29T21:40:05.000Z",
      "category": "blogs",
-     "score": 2.01,
+     "score": 1.7,
      "readMinutes": 12
     }
    ]
   }
  ],
  "itemIds": [
+  "6eb3248358fcd894",
+  "arxiv:2612.49973",
   "1ccd002b76f4572a",
   "845a16820c0914c7",
   "arxiv:2612.49296",
-  "37ed4be5160f9311",
-  "arxiv:2612.49350",
   "arxiv:2612.49429",
   "arxiv:2612.47348",
   "ecfe77bc504013b9",
-  "d40e14f8f813f467",
-  "602fb15310ec72ce",
+  "3afb74a181bc38d2",
+  "f764e8f7b46fd1b9",
+  "c78646804a20ed70",
   "791bba1623b32853",
-  "716bb1da2d4dc130",
   "2615581763e0a8da"
  ],
  "deepReadId": "2615581763e0a8da",
