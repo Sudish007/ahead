@@ -1,0 +1,294 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T04:50:06.072Z",
+ "wordCount": 688,
+ "readingMinutes": 4,
+ "overview": {
+  "text": "Today's developments span LLM business evolution, agent-native environment design, new tooling releases, and alignment research. First, the year 2026 saw LLMs shift towards tools in a loop, driving a business model that earned Anthropic a trillion dollar IPO, while developers simultaneously discussed concerns over AI lock in, unchanging Anthropic email addresses, and the frustrations of Show HN in the AI age. Second, researchers introduced HiBlock for hierarchical block-size policy in diffusion large language models and MetaEnv to adapt world structures for agent-native environments alongside MatDuet for agentic procedural material extraction from generative video models. Third, open source releases brought hyp3rclaw/crayon-humans for browser-based 3D character creation, forgoneops/blood-craft-anything v5.0 combining reverse engineering and agent harness tools, and wenfengwang/paddock as a platform for self-improving agents. Finally, analysis covered unkernel as a real Linux kernel compiled to WebAssembly, complemented by deep reads on Anthropic alignment technical reports and training methods.",
+  "source": "llm",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "sections": [
+  {
+   "key": "must-know",
+   "title": "Must know",
+   "entries": [
+    {
+     "id": "aafb8bd68d2a675e",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51154827",
+     "sourceIds": [
+      "hn-front",
+      "hn-top",
+      "simonw"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News",
+      "Simon Willison"
+     ],
+     "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO.",
+     "why": "Highlights how LLMs evolved around tools in a loop and drove massive commercial milestones for labs.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T23:58:18.000Z",
+     "category": "blogs",
+     "score": 15.87,
+     "readMinutes": 32
+    },
+    {
+     "id": "0e36a018a7a9aeca",
+     "title": "Ask HN: What tools are you using to avoid AI lock in?",
+     "url": "https://news.ycombinator.com/item?id=51147014",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51147014",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Reflects developer community concerns regarding platform dependency and avoiding lock in.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T14:12:19.000Z",
+     "category": "news",
+     "score": 13.11
+    },
+    {
+     "id": "4d7a162c8dec8876",
+     "title": "Tell HN: You can't ever change your Anthropic email",
+     "url": "https://news.ycombinator.com/item?id=51145835",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51145835",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Highlights user friction points regarding immutable account details on major AI provider platforms.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T12:02:37.000Z",
+     "category": "news",
+     "score": 12.84
+    },
+    {
+     "id": "4db3c5b9931897c7",
+     "title": "The frustrations of Show HN in the AI age",
+     "url": "https://timjansen.id/p/feed/post/21",
+     "discussionUrl": "https://news.ycombinator.com/item?id=51147905",
+     "sourceIds": [
+      "hn-front",
+      "hn-top"
+     ],
+     "sourceNames": [
+      "HN front page",
+      "Hacker News"
+     ],
+     "summary": "",
+     "why": "Captures community sentiment and shifting dynamics of product launches during the AI era.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T15:42:20.000Z",
+     "category": "news",
+     "score": 12.74
+    }
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "entries": [
+    {
+     "id": "arxiv:2612.47860",
+     "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+     "url": "https://arxiv.org/abs/2612.47860",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CL"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CL"
+     ],
+     "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
+     "why": "Advances cross-domain generalisation in diffusion large language models via hierarchical block-size policy learning.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 10.91
+    },
+    {
+     "id": "arxiv:2612.39189",
+     "title": "MetaEnv: Learning to Build an Agent-Native World",
+     "url": "https://arxiv.org/abs/2612.39189",
+     "sourceIds": [
+      "hf-papers"
+     ],
+     "sourceNames": [
+      "HF Daily Papers"
+     ],
+     "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents.",
+     "why": "Explores redesigning the external world to better support and accommodate AI agents.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "category": "research",
+     "score": 10.12
+    },
+    {
+     "id": "arxiv:2612.49288",
+     "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+     "url": "https://arxiv.org/abs/2612.49288",
+     "sourceIds": [
+      "hf-papers",
+      "arxiv-cs.CV"
+     ],
+     "sourceNames": [
+      "HF Daily Papers",
+      "arXiv cs.CV"
+     ],
+     "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise.",
+     "why": "Enables agentic procedural material extraction from generative video models for editable surface programs.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
+     "category": "research",
+     "score": 10.06
+    }
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & tools",
+   "entries": [
+    {
+     "id": "c7407f210013ffec",
+     "title": "hyp3rclaw/crayon-humans",
+     "url": "https://github.com/hyp3rclaw/crayon-humans",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js. · JavaScript",
+     "why": "Provides a browser-based 3D character creator with AI agent scripting support and diverse asset exports.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T03:15:14.000Z",
+     "category": "releases",
+     "score": 8.01
+    },
+    {
+     "id": "066f8c156c8483ee",
+     "title": "forgoneops/blood-craft-anything",
+     "url": "https://github.com/forgoneops/blood-craft-anything",
+     "sourceIds": [
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows) · Shell",
+     "why": "Bundles reverse engineering, security, and headless agent harness tools into a compact native binary.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T14:09:41.000Z",
+     "category": "releases",
+     "score": 7.94
+    },
+    {
+     "id": "fd7746cb0b4cd81f",
+     "title": "wenfengwang/paddock",
+     "url": "https://github.com/wenfengwang/paddock",
+     "sourceIds": [
+      "gh-trending-llm",
+      "gh-trending-agents"
+     ],
+     "sourceNames": [
+      "GitHub new repos: llm",
+      "GitHub new repos: ai-agents"
+     ],
+     "summary": "#1 open-source platform for building self-improving, always-on agents at scale. · Go",
+     "why": "Offers an open-source platform designed for building self-improving and always-on agents at scale.",
+     "whySource": "llm",
+     "publishedAt": "2027-01-01T01:43:15.000Z",
+     "category": "releases",
+     "score": 7.81
+    }
+   ]
+  },
+  {
+   "key": "labs",
+   "title": "From the labs",
+   "entries": []
+  },
+  {
+   "key": "analysis",
+   "title": "Analysis worth reading",
+   "entries": [
+    {
+     "id": "716bb1da2d4dc130",
+     "title": "unkernel",
+     "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+     "sourceIds": [
+      "simonw"
+     ],
+     "sourceNames": [
+      "Simon Willison"
+     ],
+     "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.",
+     "why": "Introduces a real Linux kernel compiled to WebAssembly by a prominent open source maintainer.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-31T23:47:39.000Z",
+     "category": "blogs",
+     "score": 2.29,
+     "readMinutes": 2
+    }
+   ]
+  },
+  {
+   "key": "deep-read",
+   "title": "One deep read",
+   "entries": [
+    {
+     "id": "b4a96bbac9039601",
+     "title": "Anthropic and Alignment",
+     "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+     "sourceIds": [
+      "zvi"
+     ],
+     "sourceNames": [
+      "Don't Worry About the Vase"
+     ],
+     "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
+     "why": "Provides technical reports detailing alignment training methods and evaluations from Anthropic.",
+     "whySource": "llm",
+     "publishedAt": "2026-12-30T16:40:53.000Z",
+     "category": "blogs",
+     "score": 1.57,
+     "readMinutes": 41
+    }
+   ]
+  }
+ ],
+ "itemIds": [
+  "aafb8bd68d2a675e",
+  "0e36a018a7a9aeca",
+  "4d7a162c8dec8876",
+  "4db3c5b9931897c7",
+  "arxiv:2612.47860",
+  "arxiv:2612.39189",
+  "arxiv:2612.49288",
+  "c7407f210013ffec",
+  "066f8c156c8483ee",
+  "fd7746cb0b4cd81f",
+  "716bb1da2d4dc130",
+  "b4a96bbac9039601"
+ ],
+ "deepReadId": "b4a96bbac9039601",
+ "llm": {
+  "enabled": true,
+  "ok": true
+ }
+}
